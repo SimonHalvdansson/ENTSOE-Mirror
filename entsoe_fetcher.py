@@ -6,6 +6,7 @@ import re
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from datetime import date, datetime, time, timedelta, timezone, tzinfo
+from math import isfinite
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
@@ -15,6 +16,9 @@ from zoneinfo import ZoneInfo
 
 ENTSOE_API_URL = "https://web-api.tp.entsoe.eu/api"
 ECB_RATES_URL = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+RSD_RATES_URL = "https://api.frankfurter.dev/v2/providers/nbs/rate/EUR/RSD"
+RSD_RATE_SOURCE = "National Bank of Serbia (via Frankfurter)"
+RSD_MAX_RATE_AGE = timedelta(days=7)
 ENTSOE_PERIOD_FORMAT = "%Y%m%d%H%M"
 OUTPUT_DIR = Path("data")
 USER_AGENT = "spotprice-fetcher/1.0 (+github-actions)"
@@ -327,14 +331,36 @@ def fetch_exchange_rates() -> dict[str, float]:
     return rates
 
 
-def convert_from_eur(amount_eur: float, target_currency: str, rates: dict[str, float]) -> float:
+def fetch_rsd_rate(today: date) -> tuple[float, date]:
+    # Pin the provider rather than using Frankfurter's blended EUR/RSD rate.
+    payload = json.loads(fetch_text(url=RSD_RATES_URL, timeout=10))
+    if not isinstance(payload, dict) or (payload.get("base"), payload.get("quote")) != ("EUR", "RSD"):
+        raise ValueError("Unexpected EUR/RSD quote from Frankfurter.")
+
+    rate = payload.get("rate")
+    if type(rate) not in (int, float) or not isfinite(rate) or rate <= 0 or rate == 1:
+        raise ValueError("Invalid EUR/RSD conversion rate.")
+    rate_date = payload.get("date")
+    if not isinstance(rate_date, str):
+        raise ValueError("Missing EUR/RSD observation date.")
+    observed = date.fromisoformat(rate_date)
+    if not timedelta(0) <= today - observed <= RSD_MAX_RATE_AGE:
+        raise ValueError("EUR/RSD observation date is stale or in the future.")
+    return rate, observed
+
+
+def currency_rate(target_currency: str, rates: dict[str, float]) -> float:
     normalized = target_currency.upper()
     if normalized == "EUR":
-        return amount_eur
+        return 1.0
     rate = rates.get(normalized)
-    if not rate or rate <= 0:
-        return amount_eur
-    return amount_eur * rate
+    if rate is None or not isfinite(rate) or rate <= 0:
+        raise ValueError(f"No valid EUR/{normalized} conversion rate.")
+    return rate
+
+
+def convert_from_eur(amount_eur: float, target_currency: str, rates: dict[str, float]) -> float:
+    return amount_eur * currency_rate(target_currency, rates)
 
 
 def build_entsoe_url(api_key: str, eic_code: str, start_utc: datetime, end_utc: datetime) -> str:
@@ -586,10 +612,29 @@ def fetch_country_payload(country: CountryConfig, api_key: str, rates: dict[str,
     start_utc = start_local.astimezone(timezone.utc)
     end_utc = end_local.astimezone(timezone.utc)
 
-    rate = rates.get(country.currency.upper(), 1.0)
+    exchange_rate = None
+    rate_error = None
+    try:
+        if country.currency == "RSD":
+            rate, observed = fetch_rsd_rate(target_date)
+            rates = {**rates, "RSD": rate}
+            exchange_rate = {
+                "base": "EUR", "quote": "RSD", "rate": rate,
+                "source": RSD_RATE_SOURCE, "date": observed.isoformat(),
+            }
+        else:
+            exchange_rate = {
+                "base": "EUR", "quote": country.currency,
+                "rate": currency_rate(country.currency, rates), "source": "ECB eurofxref-daily",
+            }
+    except (URLError, TimeoutError, ValueError) as exc:
+        rate_error = str(exc)
+
     area_results: list[dict] = []
     for area in country.areas:
         try:
+            if rate_error is not None:
+                raise ValueError(rate_error)
             area_results.append(
                 fetch_area_prices(
                     api_key=api_key,
@@ -632,12 +677,7 @@ def fetch_country_payload(country: CountryConfig, api_key: str, rates: dict[str,
         "window_start_local": start_local.isoformat(),
         "window_end_local": end_local.isoformat(),
         "currency": country.currency,
-        "exchange_rate": {
-            "base": "EUR",
-            "quote": country.currency,
-            "rate": rate,
-            "source": "ECB eurofxref-daily",
-        },
+        "exchange_rate": exchange_rate,
         "default_area_code": default_area_code,
         # Backward-compatible top-level area/prices for single-area consumers.
         "area_code": default_area["area_code"],
@@ -691,6 +731,30 @@ def write_country_index() -> None:
     print(f"Wrote {destination}")
 
 
+def can_keep_previous_payload(destination: Path, country: CountryConfig) -> bool:
+    if not destination.exists():
+        return False
+    if country.currency != "RSD":
+        return True
+
+    # Older Serbia snapshots labelled unconverted euro prices as dinars.
+    # Only retain a previously converted Serbia snapshot when a refresh fails.
+    try:
+        previous = json.loads(destination.read_text(encoding="utf-8"))
+        rate = previous["exchange_rate"]
+        return bool(previous["prices"]) and (
+            rate["source"] == RSD_RATE_SOURCE
+            and rate["base"] == "EUR"
+            and rate["quote"] == "RSD"
+            and type(rate["rate"]) in (int, float)
+            and isfinite(rate["rate"])
+            and rate["rate"] > 0
+            and rate["rate"] != 1
+        )
+    except (OSError, KeyError, TypeError, ValueError):
+        return False
+
+
 def main() -> None:
     api_key = os.environ.get("ENTSOE_API_KEY", "").strip()
     if not api_key:
@@ -706,7 +770,7 @@ def main() -> None:
 
             # Avoid overwriting a previously good country file with an all-error payload.
             destination = OUTPUT_DIR / f"{country.slug}.json"
-            if payload.get("error") and destination.exists():
+            if payload.get("error") and can_keep_previous_payload(destination, country):
                 failures.append(f"{country.country_code}: {payload['error']} (kept previous file)")
                 continue
 
