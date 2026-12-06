@@ -32,6 +32,8 @@ const elements = {
 
 const chart = createPriceChart(document.getElementById("chart"));
 const STORAGE_KEY = "entsoe-selection";
+// Read refreshed data independently of the GitHub Pages deployment.
+const LIVE_DATA_BASE_URL = "https://raw.githubusercontent.com/SimonHalvdansson/ENTSOE-Mirror/refs/heads/main/data/";
 const IP_LOOKUP_URL = "https://ipapi.co/json/";
 const IP_LOOKUP_TIMEOUT_MS = 5000;
 const DEVICE_LOCATION_TIMEOUT_MS = 8000;
@@ -133,7 +135,7 @@ async function init() {
 }
 
 async function fetchCountryList() {
-  const response = await fetch("data/countries.json", { cache: "no-store" });
+  const response = await fetch(new URL("countries.json", LIVE_DATA_BASE_URL), { cache: "no-store" });
   if (!response.ok) {
     throw new Error(`Country list failed (${response.status}).`);
   }
@@ -174,7 +176,7 @@ async function loadCountryData(slug, options = {}) {
   renderUnavailable(`Loading ${market?.display_name || slugToTitle(slug)} prices…`, { loading: true });
 
   try {
-    const response = await fetch(`data/${slug}.json`, { cache: "no-store" });
+    const response = await fetch(new URL(`${encodeURIComponent(slug)}.json`, LIVE_DATA_BASE_URL), { cache: "no-store" });
     if (!response.ok) {
       throw new Error(`Data fetch failed (${response.status}).`);
     }
