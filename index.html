@@ -3,79 +3,146 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ENTSO-E Spot Prices</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Follow European electricity spot prices and find the cheapest upcoming hours with Flux.">
+  <title>Flux — Electricity spot prices</title>
+  <link rel="icon" type="image/webp" href="assets/flux-mark.webp">
+  <link rel="preload" href="assets/google-sans-flex-rounded.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-locate" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="7.5"/><path d="M12 1.5v3m0 15v3m10.5-10.5h-3m-15 0h-3"/>
+    </symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5"/><path d="M12 6.5v6l3.5 2"/>
+    </symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="icon-bar" viewBox="0 0 24 24">
+      <path d="M6 19v-6m6 6V5m6 14v-9" stroke-width="2.6"/>
+    </symbol>
+    <symbol id="icon-smooth" viewBox="0 0 24 24">
+      <path d="M2 17c2.5 0 3.5-6 6.5-6s3.5 3 6 3S18 7 22 7"/>
+    </symbol>
+    <symbol id="icon-exact" viewBox="0 0 24 24"><path d="M2 8h7v8h6v-6h7"/></symbol>
+  </svg>
+
   <div class="app-shell">
-    <header class="glass top-card">
-      <div>
-        <p class="eyebrow">ENTSO-E Mirror</p>
-        <h1>Electricity Spot Prices</h1>
-      </div>
-      <div class="controls">
-        <div class="control-grid">
-          <div class="control-field detect-field">
-            <label for="detect-country-button">Region</label>
-            <button id="detect-country-button" class="region-button" type="button">
-              Use Exact Location
-            </button>
-          </div>
-          <div class="control-field country-field">
-            <label for="country-select">Country</label>
-            <select id="country-select" aria-label="Select country"></select>
-          </div>
-          <div class="control-field area-field" id="area-field" hidden>
-            <label for="area-select">Area</label>
-            <select id="area-select" aria-label="Select area"></select>
-          </div>
+    <header class="app-header">
+      <div class="brand">
+        <img src="assets/flux-mark.webp" alt="" width="60" height="60">
+        <div>
+          <h1>Flux</h1>
+          <p>Electricity spot prices</p>
         </div>
-        <p id="selection-hint" class="control-hint" aria-live="polite"></p>
       </div>
+
+      <div class="market-controls" role="group" aria-label="Electricity market">
+        <div class="market-field">
+          <label for="country-select">Country</label>
+          <select id="country-select" disabled>
+            <option>Loading…</option>
+          </select>
+        </div>
+        <div id="area-field" class="market-field market-field--zone" hidden>
+          <label for="area-select">Price zone</label>
+          <select id="area-select" disabled></select>
+        </div>
+        <button id="detect-country-button" class="location-button" type="button" disabled>
+          <svg class="icon" aria-hidden="true"><use href="#icon-locate"/></svg>
+          <span id="location-button-label">Use my location</span>
+        </button>
+      </div>
+      <p id="selection-hint" class="market-status" role="status"></p>
     </header>
 
-    <main class="layout">
-      <section class="glass current-card">
-        <p id="price-label" class="label">Current interval</p>
-        <p id="country-name" class="country-name">Loading...</p>
-        <p id="price-value" class="price-value">--</p>
-        <p id="price-subtitle" class="muted">Waiting for data...</p>
-        <dl class="stats">
-          <div>
-            <dt>Min</dt>
-            <dd id="stat-min">--</dd>
-          </div>
-          <div>
-            <dt>Max</dt>
-            <dd id="stat-max">--</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section class="glass chart-card">
-        <h2>Price Over Time</h2>
-        <div id="chart" class="chart" role="img" aria-label="Line chart of spot prices"></div>
-      </section>
-
-      <div class="bottom-row">
-        <section class="glass avg-card">
-          <h2>Today's Average</h2>
-          <p class="avg-placeholder">Today's average</p>
+    <main class="dashboard" id="dashboard" aria-busy="true">
+      <div class="price-column">
+        <section class="current-panel" aria-labelledby="price-label">
+          <h2 id="price-label">Electricity now</h2>
+          <p class="current-value">
+            <span id="price-value">—</span>
+            <span id="price-unit" class="current-unit"></span>
+          </p>
+          <p id="price-subtitle" class="current-meta">Loading prices…</p>
         </section>
 
-        <section class="glass list-card">
-          <h2>Upcoming Prices</h2>
-          <ul id="future-list" class="future-list">
-            <li>Loading...</li>
+        <section class="panel curve-panel" aria-labelledby="curve-heading">
+          <div class="panel-heading">
+            <div>
+              <h2 id="curve-heading">Price curve</h2>
+              <p id="curve-date" class="panel-subtitle" aria-live="polite"></p>
+            </div>
+            <span id="curve-unit" class="curve-unit"></span>
+          </div>
+          <div id="chart" class="price-chart"><p class="curve-empty">Loading prices…</p></div>
+          <div id="curve-modes" class="segments segments--curve" role="group" aria-label="Chart style">
+            <button type="button" data-mode="bar" aria-pressed="true" disabled>
+              <svg class="icon" aria-hidden="true"><use href="#icon-bar"/></svg>Bar
+            </button>
+            <button type="button" data-mode="smooth" aria-pressed="false" disabled>
+              <svg class="icon" aria-hidden="true"><use href="#icon-smooth"/></svg>Smooth
+            </button>
+            <button type="button" data-mode="exact" aria-pressed="false" disabled>
+              <svg class="icon" aria-hidden="true"><use href="#icon-exact"/></svg>Exact
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <div class="summary-column">
+        <section class="panel planner-panel" aria-labelledby="planner-heading">
+          <h2 id="planner-heading" class="icon-heading">
+            <svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg>
+            Cheapest window
+          </h2>
+          <div id="planner-result" class="planner-result" aria-live="polite" aria-atomic="true">
+            <p id="planner-day" class="planner-day"></p>
+            <p id="planner-time" class="planner-time">—</p>
+            <p id="planner-average" class="panel-subtitle">Loading prices…</p>
+          </div>
+          <div id="planner-timeline" class="planner-timeline" aria-hidden="true" hidden>
+            <div id="planner-bars" class="planner-bars"></div>
+            <div class="planner-axis"><span id="planner-start"></span><span id="planner-end"></span></div>
+          </div>
+          <div id="planner-durations" class="segments segments--planner" role="group" aria-label="Duration">
+            <button type="button" data-hours="1" aria-pressed="false" disabled>1 hour</button>
+            <button type="button" data-hours="2" aria-pressed="true" disabled>2 hours</button>
+            <button type="button" data-hours="4" aria-pressed="false" disabled>4 hours</button>
+          </div>
+        </section>
+
+        <section class="panel averages-panel" aria-labelledby="averages-heading">
+          <h2 id="averages-heading">Daily averages</h2>
+          <ul id="daily-averages" class="daily-averages">
+            <li class="empty-row">Loading prices…</li>
           </ul>
         </section>
       </div>
+
+      <section class="panel upcoming-panel" aria-labelledby="upcoming-heading">
+        <div class="panel-heading">
+          <h2 id="upcoming-heading" class="icon-heading">
+            <svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg>
+            Upcoming prices
+          </h2>
+          <button id="show-intervals" class="text-button" type="button" aria-controls="future-list" aria-expanded="false" hidden>Show all</button>
+        </div>
+        <table class="interval-table">
+          <thead>
+            <tr><th id="upcoming-time" scope="col">Time</th><th scope="col">Spot price</th></tr>
+          </thead>
+          <tbody id="future-list">
+            <tr><td colspan="2">Loading prices…</td></tr>
+          </tbody>
+        </table>
+      </section>
     </main>
+
+    <footer class="app-footer">Wholesale spot prices from ENTSO-E · Excludes taxes and grid fees</footer>
   </div>
 
-  <script src="script.js" defer></script>
+  <script type="module" src="script.js"></script>
 </body>
 </html>

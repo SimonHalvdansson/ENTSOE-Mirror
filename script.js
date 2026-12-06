@@ -1,45 +1,109 @@
+import { createPriceChart } from "./chart.js";
+import { dayBounds, findCheapestWindow, localDateKey, shiftDateKey, summarizeDay } from "./prices.js";
+
 const elements = {
+  dashboard: document.getElementById("dashboard"),
   regionButton: document.getElementById("detect-country-button"),
+  regionButtonLabel: document.getElementById("location-button-label"),
   countrySelect: document.getElementById("country-select"),
   areaSelect: document.getElementById("area-select"),
   areaField: document.getElementById("area-field"),
   selectionHint: document.getElementById("selection-hint"),
   priceLabel: document.getElementById("price-label"),
-  countryName: document.getElementById("country-name"),
   priceValue: document.getElementById("price-value"),
+  priceUnit: document.getElementById("price-unit"),
   priceSubtitle: document.getElementById("price-subtitle"),
-  statMin: document.getElementById("stat-min"),
-  statMax: document.getElementById("stat-max"),
-  chart: document.getElementById("chart"),
+  curveDate: document.getElementById("curve-date"),
+  curveUnit: document.getElementById("curve-unit"),
+  curveModes: document.getElementById("curve-modes"),
+  plannerDay: document.getElementById("planner-day"),
+  plannerTime: document.getElementById("planner-time"),
+  plannerAverage: document.getElementById("planner-average"),
+  plannerTimeline: document.getElementById("planner-timeline"),
+  plannerBars: document.getElementById("planner-bars"),
+  plannerStart: document.getElementById("planner-start"),
+  plannerEnd: document.getElementById("planner-end"),
+  plannerDurations: document.getElementById("planner-durations"),
+  dailyAverages: document.getElementById("daily-averages"),
+  upcomingTime: document.getElementById("upcoming-time"),
   futureList: document.getElementById("future-list"),
+  showIntervals: document.getElementById("show-intervals"),
 };
 
+const chart = createPriceChart(document.getElementById("chart"));
 const STORAGE_KEY = "entsoe-selection";
 const IP_LOOKUP_URL = "https://ipapi.co/json/";
 const IP_LOOKUP_TIMEOUT_MS = 5000;
 const DEVICE_LOCATION_TIMEOUT_MS = 8000;
+const INTERVAL_PREVIEW_COUNT = 3;
+const ZONE_NAMES = {
+  DK1: "West", DK2: "East",
+  NO1: "Oslo", NO2: "Kristiansand", NO3: "Trondheim", NO4: "Tromsø", NO5: "Bergen",
+  SE1: "Luleå", SE2: "Sundsvall", SE3: "Stockholm", SE4: "Malmö",
+  "IT-CNOR": "Centre North", "IT-CSUD": "Centre South", "IT-NORD": "North",
+  "IT-SARD": "Sardinia", "IT-CAL": "Calabria", "IT-SICI": "Sicily", "IT-SUD": "South",
+};
 
 const state = {
   countries: [],
   selectedSlug: "",
   selectedAreaCode: "",
   data: null,
+  view: null,
+  request: 0,
+  selectionRevision: 0,
+  chartDay: "",
+  chartMode: "bar",
+  duration: 2,
+  showAllIntervals: false,
 };
 
 document.addEventListener("DOMContentLoaded", init);
 
 async function init() {
   elements.countrySelect.addEventListener("change", async (event) => {
+    state.selectionRevision += 1;
     setSelectionHint("");
     await loadCountryData(event.target.value);
   });
   elements.areaSelect.addEventListener("change", () => {
+    state.selectionRevision += 1;
     state.selectedAreaCode = elements.areaSelect.value;
+    state.showAllIntervals = false;
+    setSelectionHint("");
     persistSelection();
     renderDashboard();
   });
-  elements.regionButton.addEventListener("click", async () => {
-    await detectRegionFromLocation();
+  elements.regionButton.addEventListener("click", detectRegionFromLocation);
+  elements.curveModes.addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-mode]");
+    if (!button || !state.view) return;
+    state.chartMode = button.dataset.mode;
+    setPressedOption(elements.curveModes, button);
+    renderCurve();
+  });
+  elements.plannerDurations.addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-hours]");
+    if (!button || !state.view) return;
+    state.duration = Number(button.dataset.hours);
+    setPressedOption(elements.plannerDurations, button);
+    renderPlanner();
+  });
+  elements.dailyAverages.addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-day]");
+    if (!button || !state.view) return;
+    state.chartDay = button.dataset.day;
+    setPressedOption(elements.dailyAverages, button);
+    renderCurve();
+    const curvePanel = elements.curveDate.closest("section");
+    if (curvePanel.getBoundingClientRect().top < 0) {
+      curvePanel.scrollIntoView({ block: "start" });
+      if (event.detail === 0) document.getElementById("chart").focus({ preventScroll: true });
+    }
+  });
+  elements.showIntervals.addEventListener("click", () => {
+    state.showAllIntervals = !state.showAllIntervals;
+    renderFutureList();
   });
 
   try {
@@ -47,20 +111,24 @@ async function init() {
     renderCountryOptions(state.countries);
 
     if (!state.countries.length) {
-      renderFatal("No country JSON files found in /data.");
+      renderUnavailable("No markets are available.");
       return;
     }
 
     const initialSelection = resolveInitialSelection(state.countries);
     elements.countrySelect.value = initialSelection.slug;
+    elements.countrySelect.disabled = false;
+    elements.regionButton.disabled = false;
     await loadCountryData(initialSelection.slug, {
       preferredAreaCode: initialSelection.areaCode,
       useStoredArea: false,
     });
-    void refineSelectionFromIp(getCurrentSelection());
+    if (!initialSelection.saved && state.selectionRevision === 0) {
+      void refineSelectionFromIp(state.selectionRevision);
+    }
   } catch (error) {
     console.error(error);
-    renderFatal("Could not load country list.");
+    renderUnavailable("Could not load the market list. Reload to try again.");
   }
 }
 
@@ -91,15 +159,19 @@ async function loadCountryData(slug, options = {}) {
     return;
   }
 
+  const request = ++state.request;
   const preferredAreaCode =
     typeof options.preferredAreaCode === "string" ? options.preferredAreaCode : "";
   const useStoredArea = options.useStoredArea !== false;
   state.selectedSlug = slug;
   state.selectedAreaCode =
     preferredAreaCode || (useStoredArea ? getStoredAreaCode(slug) : "");
-  elements.priceValue.textContent = "Loading...";
-  elements.priceSubtitle.textContent = "Fetching latest values...";
-  elements.futureList.innerHTML = "<li>Loading...</li>";
+  state.data = null;
+  state.chartDay = "";
+  state.showAllIntervals = false;
+  elements.areaSelect.disabled = true;
+  const market = state.countries.find((country) => country.slug === slug);
+  renderUnavailable(`Loading ${market?.display_name || slugToTitle(slug)} prices…`, { loading: true });
 
   try {
     const response = await fetch(`data/${slug}.json`, { cache: "no-store" });
@@ -107,35 +179,34 @@ async function loadCountryData(slug, options = {}) {
       throw new Error(`Data fetch failed (${response.status}).`);
     }
 
-    state.data = await response.json();
+    const data = await response.json();
+    if (request !== state.request) return false;
+    state.data = data;
     syncAreaOptions();
     persistSelection();
     renderDashboard();
+    return true;
   } catch (error) {
+    if (request !== state.request) return false;
     console.error(error);
-    renderFatal(`Could not load data/${slug}.json.`);
+    elements.areaField.hidden = true;
+    renderUnavailable(`Could not load prices for ${market?.display_name || slugToTitle(slug)}.`);
+    return false;
   }
 }
 
 function resolveInitialSelection(countries) {
-  const browserCountry = detectCountryFromBrowser(countries);
-  if (browserCountry) {
-    setSelectionHint(`Defaulted to ${browserCountry.display_name} from browser settings.`);
-    return { slug: browserCountry.slug, areaCode: "" };
-  }
-
   const storedSelection = readStoredSelection();
   const storedCountry = countries.find(
     (country) => country.slug === storedSelection.slug
   );
   if (storedCountry) {
     const areaCode = getStoredAreaCode(storedCountry.slug);
-    setSelectionHint(`Loaded saved region: ${storedCountry.display_name}.`);
-    return { slug: storedCountry.slug, areaCode };
+    return { slug: storedCountry.slug, areaCode, saved: true };
   }
 
-  setSelectionHint("");
-  return { slug: countries[0].slug, areaCode: "" };
+  const browserCountry = detectCountryFromBrowser(countries);
+  return { slug: browserCountry?.slug || countries[0].slug, areaCode: "" };
 }
 
 function detectCountryFromBrowser(countries) {
@@ -187,42 +258,45 @@ function getBrowserTimezone() {
   }
 }
 
-async function refineSelectionFromIp(expectedSelection) {
+async function refineSelectionFromIp(revision) {
   try {
     const payload = await fetchIpLookup();
     const selection = matchSelectionFromLocationPayload(payload, state.countries);
 
     if (
       !selection.country ||
-      (expectedSelection &&
-        !selectionExactlyMatches(expectedSelection, getCurrentSelection())) ||
+      revision !== state.selectionRevision ||
       selectionMatchesCurrent(selection)
     ) {
       return;
     }
 
-    await applyDetectedSelection(selection);
-  } catch (error) {
-    console.error(error);
+    await applyDetectedSelection(selection, revision);
+  } catch {
+    // Automatic location is optional when the browser's default market is usable.
   }
 }
 
 async function detectRegionFromLocation() {
+  const revision = ++state.selectionRevision;
   setRegionButtonState(true);
 
   try {
-    setSelectionHint("Checking device GPS location...");
+    setSelectionHint("Checking your location…");
     const deviceCoords = await getDeviceCoordinates();
+    if (revision !== state.selectionRevision) return;
     const selection = matchSelectionFromCoordinates(deviceCoords, state.countries);
 
     if (!selection.country) {
-      throw new Error("No supported country match found.");
+      setSelectionHint("Location couldn’t match a price zone. Choose your market above.");
+      return;
     }
 
-    await applyDetectedSelection(selection, { sourcePrefix: "Exact location" });
-  } catch (error) {
-    console.error(error);
-    setSelectionHint("Could not determine an exact location from GPS.");
+    await applyDetectedSelection(selection, revision, "Location matched");
+  } catch {
+    if (revision === state.selectionRevision) {
+      setSelectionHint("Couldn’t access your location. Choose your market above.");
+    }
   } finally {
     setRegionButtonState(false);
   }
@@ -251,15 +325,6 @@ function selectionMatchesLoosely(left, right) {
   return left.areaCode === right.areaCode;
 }
 
-function selectionExactlyMatches(left, right) {
-  return Boolean(
-    left &&
-      right &&
-      left.slug === right.slug &&
-      (left.areaCode || "") === (right.areaCode || "")
-  );
-}
-
 function getCurrentSelection() {
   return {
     slug: state.selectedSlug,
@@ -278,7 +343,6 @@ function getDeviceCoordinates() {
         resolve({
           latitude: position.coords.latitude,
           longitude: position.coords.longitude,
-          source: "device location",
         });
       },
       reject,
@@ -322,7 +386,7 @@ function matchSelectionFromLocationPayload(payload, countries) {
     null;
 
   if (!country) {
-    return { country: null, areaCode: "", sourceLabel: "" };
+    return { country: null, areaCode: "" };
   }
 
   const areaCode = coordinates
@@ -336,7 +400,6 @@ function matchSelectionFromLocationPayload(payload, countries) {
   return {
     country,
     areaCode,
-    sourceLabel: areaCode ? "IP coordinates" : "IP lookup",
   };
 }
 
@@ -357,7 +420,7 @@ function extractCoordinates(payload) {
 
 function matchSelectionFromCoordinates(coordinates, countries) {
   if (!coordinates) {
-    return { country: null, areaCode: "", sourceLabel: "" };
+    return { country: null, areaCode: "" };
   }
 
   const countrySlug = inferCountrySlugFromCoordinates(
@@ -365,12 +428,12 @@ function matchSelectionFromCoordinates(coordinates, countries) {
     coordinates.longitude
   );
   if (!countrySlug) {
-    return { country: null, areaCode: "", sourceLabel: "" };
+    return { country: null, areaCode: "" };
   }
 
   const country = countries.find((entry) => entry.slug === countrySlug) || null;
   if (!country) {
-    return { country: null, areaCode: "", sourceLabel: "" };
+    return { country: null, areaCode: "" };
   }
 
   return {
@@ -380,7 +443,6 @@ function matchSelectionFromCoordinates(coordinates, countries) {
       coordinates.latitude,
       coordinates.longitude
     ),
-    sourceLabel: coordinates.source || "device location",
   };
 }
 
@@ -472,23 +534,13 @@ function inferSwedenAreaCode(latitude, longitude) {
   return "SE3";
 }
 
-async function applyDetectedSelection(selection, options = {}) {
-  const { country, areaCode, sourceLabel } = selection;
-  if (!country) {
-    throw new Error("No country available for detected selection.");
-  }
-
+async function applyDetectedSelection({ country, areaCode }, revision, label) {
   elements.countrySelect.value = country.slug;
-  await loadCountryData(country.slug, { preferredAreaCode: areaCode });
-
-  const sourcePrefix =
-    typeof options.sourcePrefix === "string" && options.sourcePrefix
-      ? options.sourcePrefix
-      : "Detected";
-  const label = areaCode
-    ? `${sourcePrefix}: ${country.display_name} (${areaCode}) from ${sourceLabel}.`
-    : `${sourcePrefix}: ${country.display_name} from ${sourceLabel}.`;
-  setSelectionHint(label);
+  const loaded = await loadCountryData(country.slug, { preferredAreaCode: areaCode });
+  if (loaded && label && revision === state.selectionRevision) {
+    const zone = areaCode ? ` · ${areaCode}` : "";
+    setSelectionHint(`${label} ${country.display_name}${zone}.`);
+  }
 }
 
 function findCountryByCode(countries, code) {
@@ -517,7 +569,7 @@ function findCountryByTimezone(countries, timezone) {
 
 function setRegionButtonState(isLoading) {
   elements.regionButton.disabled = isLoading;
-  elements.regionButton.textContent = isLoading ? "Locating..." : "Use Exact Location";
+  elements.regionButtonLabel.textContent = isLoading ? "Locating…" : "Use my location";
 }
 
 function readStoredSelection() {
@@ -584,7 +636,7 @@ function normalizePoints(entries) {
 
     if (
       Number.isNaN(start.getTime()) ||
-      Number.isNaN(end.getTime()) ||
+      !(end > start) ||
       !Number.isFinite(value)
     ) {
       continue;
@@ -615,268 +667,279 @@ function normalizePoints(entries) {
       start: bucket.start,
       end: bucket.end,
       value: avg(bucket.values),
-      sourceCount: bucket.values.length,
       currency: bucket.currency || "EUR",
     }))
     .sort((a, b) => a.start - b.start);
 }
 
 function renderDashboard() {
-  const selectedArea = getSelectedAreaData();
-  const points = normalizePoints(selectedArea.prices || []);
-  const countryName =
-    state.data?.display_name || slugToTitle(state.selectedSlug) || "Unknown";
-  const timezone = state.data?.timezone || "UTC";
-  const currency = state.data?.currency || "EUR";
-
-  elements.countryName.textContent = selectedArea.areaCode
-    ? `${countryName} (${selectedArea.areaCode})`
-    : countryName;
-
+  const points = normalizePoints(getSelectedAreaData().prices || []);
   if (!points.length) {
-    renderFatal(`No usable price points in ${state.selectedSlug}.json.`);
+    renderUnavailable("No prices have been published for this price zone.");
     return;
   }
 
-  const active = findActivePoint(points);
-  const activePoint = points[active.index];
-  const min = Math.min(...points.map((point) => point.value));
-  const max = Math.max(...points.map((point) => point.value));
+  const now = new Date();
+  const timezone = state.data?.timezone || "UTC";
+  const unit = formatCurrencyPerKwh(state.data?.currency || points[0].currency);
+  const today = localDateKey(now, timezone);
+  const dayFormatter = new Intl.DateTimeFormat("en-GB", {
+    weekday: "short", day: "numeric", month: "short", timeZone: timezone,
+  });
+  const timeFormatter = new Intl.DateTimeFormat("en-GB", {
+    hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZone: timezone,
+  });
+  const zoneFormatter = new Intl.DateTimeFormat("en-GB", { timeZoneName: "short", timeZone: timezone });
+  const activePoint = points.find((point) => point.start <= now && now < point.end);
+  const nextPoint = points.find((point) => point.start > now);
+  const featured = activePoint || nextPoint || points.at(-1);
+  const days = [-1, 0, 1].map((offset) => {
+    const key = shiftDateKey(today, offset);
+    const { start, end } = dayBounds(key, timezone);
+    return {
+      key,
+      label: ["Yesterday", "Today", "Tomorrow"][offset + 1],
+      hasPrices: points.some((point) => point.start < end && point.end > start),
+      summary: summarizeDay(points, key, timezone),
+    };
+  });
 
-  elements.priceLabel.textContent = active.label;
-  elements.priceValue.textContent = formatKwh(activePoint.value, currency);
-  elements.priceSubtitle.textContent = formatInterval(activePoint, timezone);
-  elements.statMin.textContent = formatKwh(min, currency);
-  elements.statMax.textContent = formatKwh(max, currency);
+  state.view = {
+    points, now, timezone, unit, today, days, dayFormatter, timeFormatter, zoneFormatter, activePoint,
+    upcoming: points.filter((point) => point.start >= now && point !== activePoint),
+  };
+  if (!state.chartDay || !days.some((day) => day.key === state.chartDay && day.hasPrices)) {
+    state.chartDay = days[1].hasPrices ? today : localDateKey(featured.start, timezone);
+  }
 
-  renderFutureList(points, active.index, timezone, currency);
-  renderChart(points, active.index, timezone);
+  elements.priceLabel.textContent = activePoint ? "Electricity now" : nextPoint ? "Next interval" : "Latest price";
+  elements.priceValue.textContent = formatPrice(featured.value);
+  elements.priceUnit.textContent = unit;
+  const featuredDay = localDateKey(featured.start, timezone);
+  const date = featuredDay === today ? "" : dayFormatter.format(featured.start) + " · ";
+  elements.priceSubtitle.textContent = date + formatInterval(featured, state.view, true);
+
+  setDashboardEnabled(true);
+  renderCurve();
+  renderPlanner();
+  renderDailyAverages();
+  renderFutureList();
+  elements.dashboard.setAttribute("aria-busy", "false");
 }
 
-function renderFutureList(points, activeIndex, timezone, currency) {
-  const start = Math.max(activeIndex, 0);
-  const upcoming = points.slice(start);
-  elements.futureList.innerHTML = "";
+function renderCurve() {
+  const { points, timezone, unit, activePoint, dayFormatter } = state.view;
+  const { start, end } = dayBounds(state.chartDay, timezone);
+  const date = dayFormatter.format(start);
+  elements.curveDate.textContent = state.chartMode === "bar" ? `${date} · Hourly averages` : date;
+  elements.curveUnit.textContent = unit;
+  chart.render(points, {
+    timezone, unit, activePoint, mode: state.chartMode, dayStart: start, dayEnd: end,
+  });
+}
+
+function renderPlanner() {
+  const view = state.view;
+  const best = findCheapestWindow(view.points, view.now, state.duration);
+  const timeline = view.upcoming;
+  elements.plannerTimeline.hidden = !timeline.length;
+  elements.plannerDay.textContent = best ? plannerDayLabel(best, view) : "";
+  elements.plannerTime.textContent = best ? formatInterval(best, view) : "—";
+  elements.plannerAverage.textContent = best
+    ? `${formatPrice(best.average)} ${view.unit} average`
+    : "No continuous prices for this duration.";
+  if (!timeline.length) return;
+
+  const first = timeline[0].start;
+  const last = timeline.at(-1).end;
+  const count = Math.min(30, timeline.length);
+  const span = (last - first) / count;
+  const min = Math.min(...timeline.map((point) => point.value));
+  const max = Math.max(...timeline.map((point) => point.value));
+  const bars = document.createDocumentFragment();
+
+  for (let index = 0; index < count; index += 1) {
+    const start = +first + index * span;
+    const end = start + span;
+    let weighted = 0;
+    let covered = 0;
+    for (const point of timeline) {
+      const duration = Math.min(end, +point.end) - Math.max(start, +point.start);
+      if (duration <= 0) continue;
+      weighted += point.value * duration;
+      covered += duration;
+    }
+    const bar = document.createElement("span");
+    const scale = max > min ? (weighted / covered - min) / (max - min) : 0.5;
+    bar.style.setProperty("--bar-height", covered ? `${32 + scale * 68}%` : "0%");
+    bar.classList.toggle("is-window", Boolean(best && best.start < end && best.end > start));
+    bars.append(bar);
+  }
+
+  elements.plannerBars.replaceChildren(bars);
+  elements.plannerStart.textContent = view.timeFormatter.format(first);
+  elements.plannerEnd.textContent = (localDateKey(last, view.timezone) === view.today
+    ? ""
+    : view.dayFormatter.format(last) + " · ") + view.timeFormatter.format(last);
+}
+
+function plannerDayLabel(window, view) {
+  const startKey = localDateKey(window.start, view.timezone);
+  const endKey = localDateKey(window.end, view.timezone);
+  const day = (key, date) => view.days.find((item) => item.key === key)?.label || view.dayFormatter.format(date);
+  const from = day(startKey, window.start);
+  const through = startKey === endKey ? "" : ` → ${day(endKey, window.end)}`;
+  const zone = zoneName(window.start, view);
+  const endZone = zoneName(window.end, view);
+  return `${from}${through} · ${zone}${zone !== endZone ? ` / ${endZone}` : ""}`;
+}
+
+function renderDailyAverages() {
+  const { days, unit, today } = state.view;
+  const items = days.map(({ key, label, hasPrices, summary }) => {
+    const item = document.createElement("li");
+    const row = document.createElement(hasPrices ? "button" : "div");
+    row.className = "day-row";
+    if (hasPrices) {
+      row.type = "button";
+      row.dataset.day = key;
+      row.setAttribute("aria-pressed", String(key === state.chartDay));
+      row.setAttribute("aria-controls", "chart");
+    } else {
+      row.dataset.empty = "";
+    }
+    const details = document.createElement("span");
+    details.append(makeText("span", "day-name", label));
+    if (summary) {
+      details.append(makeText("span", "day-range", `${formatPrice(summary.min)}–${formatPrice(summary.max)} ${unit}`));
+    }
+    row.append(makeText("span", "day-token", String(Number(key.slice(-2)))), details);
+
+    if (summary) {
+      row.append(makeText("span", "day-price", `${formatPrice(summary.average)} ${unit}`));
+    } else {
+      const status = hasPrices ? "Partial data" : key < today ? "No prices" : "Awaiting prices";
+      row.append(makeText("span", "day-status", status));
+    }
+    if (hasPrices) {
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      const use = document.createElementNS("http://www.w3.org/2000/svg", "use");
+      svg.setAttribute("class", "icon");
+      svg.setAttribute("aria-hidden", "true");
+      use.setAttribute("href", "#icon-chevron");
+      svg.append(use);
+      row.append(svg);
+    }
+    item.append(row);
+    return item;
+  });
+  elements.dailyAverages.replaceChildren(...items);
+}
+
+function renderFutureList() {
+  const view = state.view;
+  const { upcoming, timezone, today, dayFormatter, unit } = view;
+  const limit = state.showAllIntervals ? upcoming.length : INTERVAL_PREVIEW_COUNT;
+  const showDate = upcoming.length && localDateKey(upcoming.at(-1).start, timezone) !== today;
+  const zone = upcoming.length ? zoneName(upcoming[0].start, view) : zoneName(view.now, view);
+  const endZone = upcoming.length ? zoneName(upcoming.at(-1).end, view) : zone;
+  elements.upcomingTime.textContent = `Time (${zone}${zone !== endZone ? ` / ${endZone}` : ""})`;
+  elements.showIntervals.hidden = upcoming.length <= INTERVAL_PREVIEW_COUNT;
+  elements.showIntervals.setAttribute("aria-expanded", String(state.showAllIntervals));
+  elements.showIntervals.textContent = state.showAllIntervals ? "Show fewer" : "Show all";
 
   if (!upcoming.length) {
-    elements.futureList.innerHTML = "<li>No future intervals available.</li>";
+    renderEmptyIntervals("No upcoming prices are available.");
     return;
   }
 
-  for (let index = 0; index < upcoming.length; index += 1) {
-    const point = upcoming[index];
-    const item = document.createElement("li");
-    if (index === 0) {
-      item.classList.add("active");
+  const rows = upcoming.slice(0, limit).map((point) => {
+    const row = document.createElement("tr");
+    const time = document.createElement("td");
+    if (showDate && localDateKey(point.start, timezone) !== today) {
+      time.append(makeText("span", "interval-date", dayFormatter.format(point.start) + " · "));
     }
-
-    item.innerHTML = `
-      <span class="interval-time">${formatIntervalNoWeekday(point, timezone)}</span>
-      <span class="interval-price">${formatKwh(point.value, currency)}</span>
-    `;
-    elements.futureList.appendChild(item);
-  }
+    time.append(formatInterval(point, view, zone !== endZone));
+    row.append(time, makeText("td", "", `${formatPrice(point.value, true)} ${unit}`));
+    return row;
+  });
+  elements.futureList.replaceChildren(...rows);
 }
 
-function renderChart(points, activeIndex, timezone) {
-  if (points.length < 2) {
-    elements.chart.innerHTML = "<p class='muted'>Not enough points to draw chart.</p>";
-    return;
-  }
-
-  const width = 980;
-  const height = 320;
-  const margin = { top: 16, right: 20, bottom: 46, left: 58 };
-  const drawWidth = width - margin.left - margin.right;
-  const drawHeight = height - margin.top - margin.bottom;
-
-  const values = points.map((point) => point.value);
-  const rawMin = Math.min(...values);
-  const rawMax = Math.max(...values);
-  const spread = Math.max(rawMax - rawMin, Math.max(Math.abs(rawMax), 0.01) * 0.05);
-  const min = rawMin >= 0 ? 0 : rawMin - spread * 0.1;
-  let max = rawMax + spread * 0.1;
-  if (max <= min) {
-    max = min + 1;
-  }
-
-  const xAt = (index) => {
-    if (points.length === 1) {
-      return margin.left;
-    }
-    return margin.left + (index / (points.length - 1)) * drawWidth;
-  };
-
-  const yAt = (value) =>
-    margin.top + ((max - value) / (max - min)) * drawHeight;
-
-  const coords = points.map((point, index) => ({
-    x: xAt(index),
-    y: yAt(point.value),
-    point,
-  }));
-
-  const linePath = coords
-    .map((coord, index) => `${index === 0 ? "M" : "L"} ${coord.x.toFixed(2)} ${coord.y.toFixed(2)}`)
-    .join(" ");
-  const areaPath = `${linePath} L ${coords[coords.length - 1].x.toFixed(2)} ${(margin.top + drawHeight).toFixed(2)} L ${coords[0].x.toFixed(2)} ${(margin.top + drawHeight).toFixed(2)} Z`;
-
-  const yTicks = 6;
-  const yGrid = [];
-  for (let tick = 0; tick < yTicks; tick += 1) {
-    const t = tick / (yTicks - 1);
-    const y = margin.top + t * drawHeight;
-    const value = max - t * (max - min);
-    yGrid.push(
-      `<line x1="${margin.left}" y1="${y.toFixed(2)}" x2="${(margin.left + drawWidth).toFixed(2)}" y2="${y.toFixed(2)}" />` +
-        `<text x="${margin.left - 10}" y="${(y + 4).toFixed(2)}">${formatTick(value)}</text>`
-    );
-  }
-
-  const xTicks = pickTickIndexes(points.length, 6);
-  const xGrid = xTicks
-    .map((index) => {
-      const x = xAt(index);
-      return `<line x1="${x.toFixed(2)}" y1="${margin.top}" x2="${x.toFixed(2)}" y2="${(margin.top + drawHeight).toFixed(2)}" />`;
-    })
-    .join("");
-  const xLabels = xTicks
-    .map((index) => {
-      const x = xAt(index);
-      const text = formatAxisTime(points[index].start, timezone);
-      return `<text x="${x.toFixed(2)}" y="${(height - 10).toFixed(2)}">${text}</text>`;
-    })
-    .join("");
-
-  let activeMarker = "";
-  if (activeIndex >= 0 && activeIndex < coords.length) {
-    const marker = coords[activeIndex];
-    activeMarker = `
-      <line class="active-line" x1="${marker.x.toFixed(2)}" y1="${margin.top}" x2="${marker.x.toFixed(2)}" y2="${(margin.top + drawHeight).toFixed(2)}" />
-      <circle class="active-dot" cx="${marker.x.toFixed(2)}" cy="${marker.y.toFixed(2)}" r="4.5" />
-    `;
-  }
-
-  elements.chart.innerHTML = `
-    <svg viewBox="0 0 ${width} ${height}" preserveAspectRatio="none">
-      <g class="xgrid">${xGrid}</g>
-      <g class="grid">${yGrid.join("")}</g>
-      <path class="area" d="${areaPath}" />
-      <path class="line" d="${linePath}" />
-      ${activeMarker}
-      <g class="xlabels">${xLabels}</g>
-    </svg>
-  `;
+function renderEmptyIntervals(message) {
+  const row = document.createElement("tr");
+  const cell = makeText("td", "", message);
+  cell.colSpan = 2;
+  row.append(cell);
+  elements.futureList.replaceChildren(row);
 }
 
-function renderFatal(message) {
-  elements.priceLabel.textContent = "Unavailable";
-  elements.countryName.textContent = "Data error";
-  elements.priceValue.textContent = "--";
+function renderUnavailable(message, { loading = false } = {}) {
+  state.view = null;
+  setDashboardEnabled(false);
+  elements.dashboard.setAttribute("aria-busy", String(loading));
+  elements.priceLabel.textContent = loading ? "Electricity now" : "Price unavailable";
+  elements.priceValue.textContent = "—";
+  elements.priceUnit.textContent = "";
   elements.priceSubtitle.textContent = message;
-  elements.statMin.textContent = "--";
-  elements.statMax.textContent = "--";
-  elements.chart.innerHTML = "<p class='muted'>No chart data.</p>";
-  elements.futureList.innerHTML = `<li>${message}</li>`;
+  elements.curveDate.textContent = "";
+  elements.curveUnit.textContent = "";
+  elements.plannerDay.textContent = "";
+  elements.plannerTime.textContent = "—";
+  elements.plannerAverage.textContent = loading ? "Loading prices…" : "No prices available.";
+  elements.plannerTimeline.hidden = true;
+  elements.showIntervals.hidden = true;
+  elements.upcomingTime.textContent = "Time";
+  chart.clear(loading ? "Loading prices…" : "No prices available to chart.");
+  elements.dailyAverages.replaceChildren(makeText("li", "empty-row", loading ? "Loading prices…" : "No daily prices available."));
+  renderEmptyIntervals(loading ? "Loading prices…" : "No upcoming prices are available.");
 }
 
-function findActivePoint(points) {
-  const now = Date.now();
-  let index = points.findIndex((point) => {
-    const start = point.start.getTime();
-    const end = point.end.getTime();
-    return now >= start && now < end;
-  });
-  let label = "Current interval";
-
-  if (index === -1) {
-    index = points.findIndex((point) => point.start.getTime() > now);
-    label = "Next interval";
+function setDashboardEnabled(enabled) {
+  for (const group of [elements.curveModes, elements.plannerDurations]) {
+    for (const button of group.querySelectorAll("button")) button.disabled = !enabled;
   }
+}
 
-  if (index === -1) {
-    index = points.length - 1;
-    label = "Latest interval";
+function setPressedOption(group, selected) {
+  for (const button of group.querySelectorAll("button")) {
+    button.setAttribute("aria-pressed", String(button === selected));
   }
-
-  return { index, label };
 }
 
-function pickTickIndexes(length, count) {
-  if (length <= count) {
-    return [...Array(length).keys()];
-  }
-
-  const indexes = new Set([0, length - 1]);
-  for (let step = 1; step < count - 1; step += 1) {
-    indexes.add(Math.round((step / (count - 1)) * (length - 1)));
-  }
-  return [...indexes].sort((a, b) => a - b);
+function makeText(tag, className, value) {
+  const element = document.createElement(tag);
+  if (className) element.className = className;
+  element.textContent = value;
+  return element;
 }
 
-function formatInterval(point, timezone) {
-  const formatter = new Intl.DateTimeFormat("en-GB", {
-    weekday: "short",
-    hour: "2-digit",
-    minute: "2-digit",
-    timeZone: timezone,
-  });
-  return `${formatter.format(point.start)} - ${formatter.format(point.end)}`;
+function zoneName(date, view) {
+  return view.zoneFormatter.formatToParts(date).find((part) => part.type === "timeZoneName")?.value || view.timezone;
 }
 
-function formatIntervalNoWeekday(point, timezone) {
-  const formatter = new Intl.DateTimeFormat("en-GB", {
-    hour: "2-digit",
-    minute: "2-digit",
-    hour12: false,
-    timeZone: timezone,
-  });
-  return `${formatter.format(point.start)} - ${formatter.format(point.end)}`;
+function formatInterval({ start, end }, view, includeZone = false) {
+  const from = view.timeFormatter.format(start);
+  const to = view.timeFormatter.format(end);
+  const startZone = zoneName(start, view);
+  const endZone = zoneName(end, view);
+  if (startZone !== endZone) return `${from} ${startZone}–${to} ${endZone}`;
+  return `${from}–${to}${includeZone ? ` · ${startZone}` : ""}`;
 }
 
-function formatAxisTime(date, timezone) {
-  const formatter = new Intl.DateTimeFormat("en-GB", {
-    day: "2-digit",
-    month: "short",
-    hour: "2-digit",
-    minute: "2-digit",
-    timeZone: timezone,
-  });
-  return formatter.format(date).replace(",", "");
-}
-
-function formatKwh(value, currency) {
-  return `${value.toFixed(5)} ${formatCurrencyPerKwh(currency)}`;
+function formatPrice(value, detailed = false) {
+  const digits = detailed || (value !== 0 && Math.abs(value) < 0.01) ? 5 : 2;
+  const formatted = value.toFixed(digits);
+  return Number(formatted) === 0 ? (0).toFixed(digits) : formatted;
 }
 
 function formatCurrencyPerKwh(currencyCode) {
   const code = String(currencyCode || "").toUpperCase();
-  const symbolMap = {
-    EUR: "€/kWh",
-    NOK: "kr/kWh",
-    SEK: "kr/kWh",
-    DKK: "kr/kWh",
-    CHF: "Fr/kWh",
-    CZK: "Kc/kWh",
-    PLN: "zl/kWh",
-    HUF: "Ft/kWh",
-    RON: "lei/kWh",
-    BGN: "lv/kWh",
-    RSD: "din/kWh",
+  const symbols = {
+    EUR: "€", NOK: "kr", SEK: "kr", DKK: "kr", CHF: "CHF",
+    CZK: "Kč", PLN: "zł", HUF: "Ft", RON: "lei", BGN: "лв", RSD: "din",
   };
-
-  return symbolMap[code] || `${code || "EUR"}/kWh`;
-}
-
-function formatTick(value) {
-  const abs = Math.abs(value);
-  if (abs >= 10) {
-    return value.toFixed(2);
-  }
-  if (abs >= 1) {
-    return value.toFixed(3);
-  }
-  return value.toFixed(4);
+  return `${symbols[code] || code || "EUR"}/kWh`;
 }
 
 function syncAreaOptions() {
@@ -902,7 +965,8 @@ function syncAreaOptions() {
   for (const area of areas) {
     const option = document.createElement("option");
     option.value = area.area_code;
-    option.textContent = area.area_code;
+    const name = ZONE_NAMES[area.area_code];
+    option.textContent = name ? `${area.area_code} · ${name}` : area.area_code;
     elements.areaSelect.appendChild(option);
   }
 
