@@ -3,14 +3,14 @@
   "country_code": "CH",
   "display_name": "Switzerland",
   "timezone": "Europe/Zurich",
-  "target_date_local": "2026-12-07",
-  "window_start_local": "2026-12-06T00:00:00+01:00",
-  "window_end_local": "2026-12-09T00:00:00+01:00",
+  "target_date_local": "2026-12-08",
+  "window_start_local": "2026-12-07T00:00:00+01:00",
+  "window_end_local": "2026-12-10T00:00:00+01:00",
   "currency": "CHF",
   "exchange_rate": {
     "base": "EUR",
     "quote": "CHF",
-    "rate": 0.9223,
+    "rate": 0.9259,
     "source": "ECB eurofxref-daily"
   },
   "default_area_code": "CH",
@@ -18,973 +18,13 @@
   "eic_code": "10YCH-SWISSGRIDZ",
   "prices": [
     {
-      "start_utc": "2026-12-05T23:00:00Z",
-      "end_utc": "2026-12-05T23:15:00Z",
-      "start_local": "2026-12-06T00:00:00+01:00",
-      "end_local": "2026-12-06T00:15:00+01:00",
-      "price_per_mwh_eur": 249.29,
-      "price_per_kwh_eur": 0.24928999999999998,
-      "price_per_kwh": 0.22992016699999998,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-05T23:15:00Z",
-      "end_utc": "2026-12-05T23:30:00Z",
-      "start_local": "2026-12-06T00:15:00+01:00",
-      "end_local": "2026-12-06T00:30:00+01:00",
-      "price_per_mwh_eur": 244.49,
-      "price_per_kwh_eur": 0.24449,
-      "price_per_kwh": 0.22549312700000002,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-05T23:30:00Z",
-      "end_utc": "2026-12-05T23:45:00Z",
-      "start_local": "2026-12-06T00:30:00+01:00",
-      "end_local": "2026-12-06T00:45:00+01:00",
-      "price_per_mwh_eur": 240.81,
-      "price_per_kwh_eur": 0.24081,
-      "price_per_kwh": 0.22209906299999999,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-05T23:45:00Z",
-      "end_utc": "2026-12-06T00:00:00Z",
-      "start_local": "2026-12-06T00:45:00+01:00",
-      "end_local": "2026-12-06T01:00:00+01:00",
-      "price_per_mwh_eur": 236.12,
-      "price_per_kwh_eur": 0.23612,
-      "price_per_kwh": 0.217773476,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T00:00:00Z",
-      "end_utc": "2026-12-06T00:15:00Z",
-      "start_local": "2026-12-06T01:00:00+01:00",
-      "end_local": "2026-12-06T01:15:00+01:00",
-      "price_per_mwh_eur": 241.58,
-      "price_per_kwh_eur": 0.24158000000000002,
-      "price_per_kwh": 0.22280923400000002,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T00:15:00Z",
-      "end_utc": "2026-12-06T00:30:00Z",
-      "start_local": "2026-12-06T01:15:00+01:00",
-      "end_local": "2026-12-06T01:30:00+01:00",
-      "price_per_mwh_eur": 237.98,
-      "price_per_kwh_eur": 0.23798,
-      "price_per_kwh": 0.21948895399999999,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T00:30:00Z",
-      "end_utc": "2026-12-06T00:45:00Z",
-      "start_local": "2026-12-06T01:30:00+01:00",
-      "end_local": "2026-12-06T01:45:00+01:00",
-      "price_per_mwh_eur": 236.99,
-      "price_per_kwh_eur": 0.23699,
-      "price_per_kwh": 0.218575877,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T00:45:00Z",
-      "end_utc": "2026-12-06T01:00:00Z",
-      "start_local": "2026-12-06T01:45:00+01:00",
-      "end_local": "2026-12-06T02:00:00+01:00",
-      "price_per_mwh_eur": 231.45,
-      "price_per_kwh_eur": 0.23145,
-      "price_per_kwh": 0.21346633499999998,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T01:00:00Z",
-      "end_utc": "2026-12-06T01:15:00Z",
-      "start_local": "2026-12-06T02:00:00+01:00",
-      "end_local": "2026-12-06T02:15:00+01:00",
-      "price_per_mwh_eur": 236.71,
-      "price_per_kwh_eur": 0.23671,
-      "price_per_kwh": 0.218317633,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T01:15:00Z",
-      "end_utc": "2026-12-06T01:30:00Z",
-      "start_local": "2026-12-06T02:15:00+01:00",
-      "end_local": "2026-12-06T02:30:00+01:00",
-      "price_per_mwh_eur": 234.75,
-      "price_per_kwh_eur": 0.23475,
-      "price_per_kwh": 0.216509925,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T01:30:00Z",
-      "end_utc": "2026-12-06T01:45:00Z",
-      "start_local": "2026-12-06T02:30:00+01:00",
-      "end_local": "2026-12-06T02:45:00+01:00",
-      "price_per_mwh_eur": 232.87,
-      "price_per_kwh_eur": 0.23287,
-      "price_per_kwh": 0.214776001,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T01:45:00Z",
-      "end_utc": "2026-12-06T02:00:00Z",
-      "start_local": "2026-12-06T02:45:00+01:00",
-      "end_local": "2026-12-06T03:00:00+01:00",
-      "price_per_mwh_eur": 232.28,
-      "price_per_kwh_eur": 0.23228000000000001,
-      "price_per_kwh": 0.214231844,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T02:00:00Z",
-      "end_utc": "2026-12-06T02:15:00Z",
-      "start_local": "2026-12-06T03:00:00+01:00",
-      "end_local": "2026-12-06T03:15:00+01:00",
-      "price_per_mwh_eur": 228.43,
-      "price_per_kwh_eur": 0.22843,
-      "price_per_kwh": 0.21068098899999999,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T02:15:00Z",
-      "end_utc": "2026-12-06T02:30:00Z",
-      "start_local": "2026-12-06T03:15:00+01:00",
-      "end_local": "2026-12-06T03:30:00+01:00",
-      "price_per_mwh_eur": 230.56,
-      "price_per_kwh_eur": 0.23056000000000001,
-      "price_per_kwh": 0.21264548800000002,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T02:30:00Z",
-      "end_utc": "2026-12-06T02:45:00Z",
-      "start_local": "2026-12-06T03:30:00+01:00",
-      "end_local": "2026-12-06T03:45:00+01:00",
-      "price_per_mwh_eur": 227.72,
-      "price_per_kwh_eur": 0.22772,
-      "price_per_kwh": 0.21002615600000002,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T02:45:00Z",
-      "end_utc": "2026-12-06T03:00:00Z",
-      "start_local": "2026-12-06T03:45:00+01:00",
-      "end_local": "2026-12-06T04:00:00+01:00",
-      "price_per_mwh_eur": 227.94,
-      "price_per_kwh_eur": 0.22794,
-      "price_per_kwh": 0.210229062,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T03:00:00Z",
-      "end_utc": "2026-12-06T03:15:00Z",
-      "start_local": "2026-12-06T04:00:00+01:00",
-      "end_local": "2026-12-06T04:15:00+01:00",
-      "price_per_mwh_eur": 225.64,
-      "price_per_kwh_eur": 0.22563999999999998,
-      "price_per_kwh": 0.208107772,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T03:15:00Z",
-      "end_utc": "2026-12-06T03:30:00Z",
-      "start_local": "2026-12-06T04:15:00+01:00",
-      "end_local": "2026-12-06T04:30:00+01:00",
-      "price_per_mwh_eur": 226.28,
-      "price_per_kwh_eur": 0.22628,
-      "price_per_kwh": 0.208698044,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T03:30:00Z",
-      "end_utc": "2026-12-06T03:45:00Z",
-      "start_local": "2026-12-06T04:30:00+01:00",
-      "end_local": "2026-12-06T04:45:00+01:00",
-      "price_per_mwh_eur": 227.19,
-      "price_per_kwh_eur": 0.22719,
-      "price_per_kwh": 0.20953733700000002,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T03:45:00Z",
-      "end_utc": "2026-12-06T04:00:00Z",
-      "start_local": "2026-12-06T04:45:00+01:00",
-      "end_local": "2026-12-06T05:00:00+01:00",
-      "price_per_mwh_eur": 227.77,
-      "price_per_kwh_eur": 0.22777,
-      "price_per_kwh": 0.210072271,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T04:00:00Z",
-      "end_utc": "2026-12-06T04:15:00Z",
-      "start_local": "2026-12-06T05:00:00+01:00",
-      "end_local": "2026-12-06T05:15:00+01:00",
-      "price_per_mwh_eur": 229.89,
-      "price_per_kwh_eur": 0.22988999999999998,
-      "price_per_kwh": 0.21202754699999998,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T04:15:00Z",
-      "end_utc": "2026-12-06T04:30:00Z",
-      "start_local": "2026-12-06T05:15:00+01:00",
-      "end_local": "2026-12-06T05:30:00+01:00",
-      "price_per_mwh_eur": 227.21,
-      "price_per_kwh_eur": 0.22721,
-      "price_per_kwh": 0.209555783,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T04:30:00Z",
-      "end_utc": "2026-12-06T04:45:00Z",
-      "start_local": "2026-12-06T05:30:00+01:00",
-      "end_local": "2026-12-06T05:45:00+01:00",
-      "price_per_mwh_eur": 227.22,
-      "price_per_kwh_eur": 0.22722,
-      "price_per_kwh": 0.209565006,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T04:45:00Z",
-      "end_utc": "2026-12-06T05:00:00Z",
-      "start_local": "2026-12-06T05:45:00+01:00",
-      "end_local": "2026-12-06T06:00:00+01:00",
-      "price_per_mwh_eur": 224.36,
-      "price_per_kwh_eur": 0.22436,
-      "price_per_kwh": 0.20692722800000002,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T05:00:00Z",
-      "end_utc": "2026-12-06T05:15:00Z",
-      "start_local": "2026-12-06T06:00:00+01:00",
-      "end_local": "2026-12-06T06:15:00+01:00",
-      "price_per_mwh_eur": 230.52,
-      "price_per_kwh_eur": 0.23052,
-      "price_per_kwh": 0.212608596,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T05:15:00Z",
-      "end_utc": "2026-12-06T05:30:00Z",
-      "start_local": "2026-12-06T06:15:00+01:00",
-      "end_local": "2026-12-06T06:30:00+01:00",
-      "price_per_mwh_eur": 228.8,
-      "price_per_kwh_eur": 0.2288,
-      "price_per_kwh": 0.21102224,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T05:30:00Z",
-      "end_utc": "2026-12-06T05:45:00Z",
-      "start_local": "2026-12-06T06:30:00+01:00",
-      "end_local": "2026-12-06T06:45:00+01:00",
-      "price_per_mwh_eur": 230.36,
-      "price_per_kwh_eur": 0.23036,
-      "price_per_kwh": 0.21246102800000002,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T05:45:00Z",
-      "end_utc": "2026-12-06T06:00:00Z",
-      "start_local": "2026-12-06T06:45:00+01:00",
-      "end_local": "2026-12-06T07:00:00+01:00",
-      "price_per_mwh_eur": 228.63,
-      "price_per_kwh_eur": 0.22863,
-      "price_per_kwh": 0.210865449,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T06:00:00Z",
-      "end_utc": "2026-12-06T06:15:00Z",
-      "start_local": "2026-12-06T07:00:00+01:00",
-      "end_local": "2026-12-06T07:15:00+01:00",
-      "price_per_mwh_eur": 226.51,
-      "price_per_kwh_eur": 0.22651,
-      "price_per_kwh": 0.208910173,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T06:15:00Z",
-      "end_utc": "2026-12-06T06:30:00Z",
-      "start_local": "2026-12-06T07:15:00+01:00",
-      "end_local": "2026-12-06T07:30:00+01:00",
-      "price_per_mwh_eur": 232.39,
-      "price_per_kwh_eur": 0.23238999999999999,
-      "price_per_kwh": 0.21433329699999998,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T06:30:00Z",
-      "end_utc": "2026-12-06T06:45:00Z",
-      "start_local": "2026-12-06T07:30:00+01:00",
-      "end_local": "2026-12-06T07:45:00+01:00",
-      "price_per_mwh_eur": 236.99,
-      "price_per_kwh_eur": 0.23699,
-      "price_per_kwh": 0.218575877,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T06:45:00Z",
-      "end_utc": "2026-12-06T07:00:00Z",
-      "start_local": "2026-12-06T07:45:00+01:00",
-      "end_local": "2026-12-06T08:00:00+01:00",
-      "price_per_mwh_eur": 237.0,
-      "price_per_kwh_eur": 0.237,
-      "price_per_kwh": 0.2185851,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T07:00:00Z",
-      "end_utc": "2026-12-06T07:15:00Z",
-      "start_local": "2026-12-06T08:00:00+01:00",
-      "end_local": "2026-12-06T08:15:00+01:00",
-      "price_per_mwh_eur": 237.0,
-      "price_per_kwh_eur": 0.237,
-      "price_per_kwh": 0.2185851,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T07:15:00Z",
-      "end_utc": "2026-12-06T07:30:00Z",
-      "start_local": "2026-12-06T08:15:00+01:00",
-      "end_local": "2026-12-06T08:30:00+01:00",
-      "price_per_mwh_eur": 238.62,
-      "price_per_kwh_eur": 0.23862,
-      "price_per_kwh": 0.220079226,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T07:30:00Z",
-      "end_utc": "2026-12-06T07:45:00Z",
-      "start_local": "2026-12-06T08:30:00+01:00",
-      "end_local": "2026-12-06T08:45:00+01:00",
-      "price_per_mwh_eur": 242.86,
-      "price_per_kwh_eur": 0.24286000000000002,
-      "price_per_kwh": 0.22398977800000003,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T07:45:00Z",
-      "end_utc": "2026-12-06T08:00:00Z",
-      "start_local": "2026-12-06T08:45:00+01:00",
-      "end_local": "2026-12-06T09:00:00+01:00",
-      "price_per_mwh_eur": 241.52,
-      "price_per_kwh_eur": 0.24152,
-      "price_per_kwh": 0.222753896,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T08:00:00Z",
-      "end_utc": "2026-12-06T08:15:00Z",
-      "start_local": "2026-12-06T09:00:00+01:00",
-      "end_local": "2026-12-06T09:15:00+01:00",
-      "price_per_mwh_eur": 244.49,
-      "price_per_kwh_eur": 0.24449,
-      "price_per_kwh": 0.22549312700000002,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T08:15:00Z",
-      "end_utc": "2026-12-06T08:30:00Z",
-      "start_local": "2026-12-06T09:15:00+01:00",
-      "end_local": "2026-12-06T09:30:00+01:00",
-      "price_per_mwh_eur": 242.32,
-      "price_per_kwh_eur": 0.24231999999999998,
-      "price_per_kwh": 0.223491736,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T08:30:00Z",
-      "end_utc": "2026-12-06T08:45:00Z",
-      "start_local": "2026-12-06T09:30:00+01:00",
-      "end_local": "2026-12-06T09:45:00+01:00",
-      "price_per_mwh_eur": 240.25,
-      "price_per_kwh_eur": 0.24025,
-      "price_per_kwh": 0.221582575,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T08:45:00Z",
-      "end_utc": "2026-12-06T09:00:00Z",
-      "start_local": "2026-12-06T09:45:00+01:00",
-      "end_local": "2026-12-06T10:00:00+01:00",
-      "price_per_mwh_eur": 236.94,
-      "price_per_kwh_eur": 0.23693999999999998,
-      "price_per_kwh": 0.218529762,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T09:00:00Z",
-      "end_utc": "2026-12-06T09:15:00Z",
-      "start_local": "2026-12-06T10:00:00+01:00",
-      "end_local": "2026-12-06T10:15:00+01:00",
-      "price_per_mwh_eur": 246.9,
-      "price_per_kwh_eur": 0.2469,
-      "price_per_kwh": 0.22771587000000001,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T09:15:00Z",
-      "end_utc": "2026-12-06T09:30:00Z",
-      "start_local": "2026-12-06T10:15:00+01:00",
-      "end_local": "2026-12-06T10:30:00+01:00",
-      "price_per_mwh_eur": 244.49,
-      "price_per_kwh_eur": 0.24449,
-      "price_per_kwh": 0.22549312700000002,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T09:30:00Z",
-      "end_utc": "2026-12-06T09:45:00Z",
-      "start_local": "2026-12-06T10:30:00+01:00",
-      "end_local": "2026-12-06T10:45:00+01:00",
-      "price_per_mwh_eur": 243.74,
-      "price_per_kwh_eur": 0.24374,
-      "price_per_kwh": 0.224801402,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T09:45:00Z",
-      "end_utc": "2026-12-06T10:00:00Z",
-      "start_local": "2026-12-06T10:45:00+01:00",
-      "end_local": "2026-12-06T11:00:00+01:00",
-      "price_per_mwh_eur": 239.05,
-      "price_per_kwh_eur": 0.23905,
-      "price_per_kwh": 0.22047581500000002,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T10:00:00Z",
-      "end_utc": "2026-12-06T10:15:00Z",
-      "start_local": "2026-12-06T11:00:00+01:00",
-      "end_local": "2026-12-06T11:15:00+01:00",
-      "price_per_mwh_eur": 246.89,
-      "price_per_kwh_eur": 0.24689,
-      "price_per_kwh": 0.227706647,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T10:15:00Z",
-      "end_utc": "2026-12-06T10:30:00Z",
-      "start_local": "2026-12-06T11:15:00+01:00",
-      "end_local": "2026-12-06T11:30:00+01:00",
-      "price_per_mwh_eur": 244.5,
-      "price_per_kwh_eur": 0.2445,
-      "price_per_kwh": 0.22550235,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T10:30:00Z",
-      "end_utc": "2026-12-06T10:45:00Z",
-      "start_local": "2026-12-06T11:30:00+01:00",
-      "end_local": "2026-12-06T11:45:00+01:00",
-      "price_per_mwh_eur": 245.19,
-      "price_per_kwh_eur": 0.24519,
-      "price_per_kwh": 0.226138737,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T10:45:00Z",
-      "end_utc": "2026-12-06T11:00:00Z",
-      "start_local": "2026-12-06T11:45:00+01:00",
-      "end_local": "2026-12-06T12:00:00+01:00",
-      "price_per_mwh_eur": 244.38,
-      "price_per_kwh_eur": 0.24438,
-      "price_per_kwh": 0.225391674,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T11:00:00Z",
-      "end_utc": "2026-12-06T11:15:00Z",
-      "start_local": "2026-12-06T12:00:00+01:00",
-      "end_local": "2026-12-06T12:15:00+01:00",
-      "price_per_mwh_eur": 246.48,
-      "price_per_kwh_eur": 0.24647999999999998,
-      "price_per_kwh": 0.227328504,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T11:15:00Z",
-      "end_utc": "2026-12-06T11:30:00Z",
-      "start_local": "2026-12-06T12:15:00+01:00",
-      "end_local": "2026-12-06T12:30:00+01:00",
-      "price_per_mwh_eur": 244.49,
-      "price_per_kwh_eur": 0.24449,
-      "price_per_kwh": 0.22549312700000002,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T11:30:00Z",
-      "end_utc": "2026-12-06T11:45:00Z",
-      "start_local": "2026-12-06T12:30:00+01:00",
-      "end_local": "2026-12-06T12:45:00+01:00",
-      "price_per_mwh_eur": 244.35,
-      "price_per_kwh_eur": 0.24434999999999998,
-      "price_per_kwh": 0.22536400499999998,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T11:45:00Z",
-      "end_utc": "2026-12-06T12:00:00Z",
-      "start_local": "2026-12-06T12:45:00+01:00",
-      "end_local": "2026-12-06T13:00:00+01:00",
-      "price_per_mwh_eur": 236.99,
-      "price_per_kwh_eur": 0.23699,
-      "price_per_kwh": 0.218575877,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T12:00:00Z",
-      "end_utc": "2026-12-06T12:15:00Z",
-      "start_local": "2026-12-06T13:00:00+01:00",
-      "end_local": "2026-12-06T13:15:00+01:00",
-      "price_per_mwh_eur": 239.59,
-      "price_per_kwh_eur": 0.23959,
-      "price_per_kwh": 0.220973857,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T12:15:00Z",
-      "end_utc": "2026-12-06T12:30:00Z",
-      "start_local": "2026-12-06T13:15:00+01:00",
-      "end_local": "2026-12-06T13:30:00+01:00",
-      "price_per_mwh_eur": 240.85,
-      "price_per_kwh_eur": 0.24084999999999998,
-      "price_per_kwh": 0.222135955,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T12:30:00Z",
-      "end_utc": "2026-12-06T12:45:00Z",
-      "start_local": "2026-12-06T13:30:00+01:00",
-      "end_local": "2026-12-06T13:45:00+01:00",
-      "price_per_mwh_eur": 244.49,
-      "price_per_kwh_eur": 0.24449,
-      "price_per_kwh": 0.22549312700000002,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T12:45:00Z",
-      "end_utc": "2026-12-06T13:00:00Z",
-      "start_local": "2026-12-06T13:45:00+01:00",
-      "end_local": "2026-12-06T14:00:00+01:00",
-      "price_per_mwh_eur": 246.9,
-      "price_per_kwh_eur": 0.2469,
-      "price_per_kwh": 0.22771587000000001,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T13:00:00Z",
-      "end_utc": "2026-12-06T13:15:00Z",
-      "start_local": "2026-12-06T14:00:00+01:00",
-      "end_local": "2026-12-06T14:15:00+01:00",
-      "price_per_mwh_eur": 244.5,
-      "price_per_kwh_eur": 0.2445,
-      "price_per_kwh": 0.22550235,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T13:15:00Z",
-      "end_utc": "2026-12-06T13:30:00Z",
-      "start_local": "2026-12-06T14:15:00+01:00",
-      "end_local": "2026-12-06T14:30:00+01:00",
-      "price_per_mwh_eur": 246.89,
-      "price_per_kwh_eur": 0.24689,
-      "price_per_kwh": 0.227706647,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T13:30:00Z",
-      "end_utc": "2026-12-06T13:45:00Z",
-      "start_local": "2026-12-06T14:30:00+01:00",
-      "end_local": "2026-12-06T14:45:00+01:00",
-      "price_per_mwh_eur": 250.84,
-      "price_per_kwh_eur": 0.25084,
-      "price_per_kwh": 0.231349732,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T13:45:00Z",
-      "end_utc": "2026-12-06T14:00:00Z",
-      "start_local": "2026-12-06T14:45:00+01:00",
-      "end_local": "2026-12-06T15:00:00+01:00",
-      "price_per_mwh_eur": 255.63,
-      "price_per_kwh_eur": 0.25562999999999997,
-      "price_per_kwh": 0.23576754899999997,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T14:00:00Z",
-      "end_utc": "2026-12-06T14:15:00Z",
-      "start_local": "2026-12-06T15:00:00+01:00",
-      "end_local": "2026-12-06T15:15:00+01:00",
-      "price_per_mwh_eur": 263.49,
-      "price_per_kwh_eur": 0.26349,
-      "price_per_kwh": 0.243016827,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T14:15:00Z",
-      "end_utc": "2026-12-06T14:30:00Z",
-      "start_local": "2026-12-06T15:15:00+01:00",
-      "end_local": "2026-12-06T15:30:00+01:00",
-      "price_per_mwh_eur": 272.89,
-      "price_per_kwh_eur": 0.27288999999999997,
-      "price_per_kwh": 0.251686447,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T14:30:00Z",
-      "end_utc": "2026-12-06T14:45:00Z",
-      "start_local": "2026-12-06T15:30:00+01:00",
-      "end_local": "2026-12-06T15:45:00+01:00",
-      "price_per_mwh_eur": 289.02,
-      "price_per_kwh_eur": 0.28902,
-      "price_per_kwh": 0.26656314600000003,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T14:45:00Z",
-      "end_utc": "2026-12-06T15:00:00Z",
-      "start_local": "2026-12-06T15:45:00+01:00",
-      "end_local": "2026-12-06T16:00:00+01:00",
-      "price_per_mwh_eur": 294.59,
-      "price_per_kwh_eur": 0.29458999999999996,
-      "price_per_kwh": 0.27170035699999995,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T15:00:00Z",
-      "end_utc": "2026-12-06T15:15:00Z",
-      "start_local": "2026-12-06T16:00:00+01:00",
-      "end_local": "2026-12-06T16:15:00+01:00",
-      "price_per_mwh_eur": 274.8,
-      "price_per_kwh_eur": 0.2748,
-      "price_per_kwh": 0.25344804,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T15:15:00Z",
-      "end_utc": "2026-12-06T15:30:00Z",
-      "start_local": "2026-12-06T16:15:00+01:00",
-      "end_local": "2026-12-06T16:30:00+01:00",
-      "price_per_mwh_eur": 282.13,
-      "price_per_kwh_eur": 0.28213,
-      "price_per_kwh": 0.260208499,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T15:30:00Z",
-      "end_utc": "2026-12-06T15:45:00Z",
-      "start_local": "2026-12-06T16:30:00+01:00",
-      "end_local": "2026-12-06T16:45:00+01:00",
-      "price_per_mwh_eur": 299.2,
-      "price_per_kwh_eur": 0.29919999999999997,
-      "price_per_kwh": 0.27595215999999995,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T15:45:00Z",
-      "end_utc": "2026-12-06T16:00:00Z",
-      "start_local": "2026-12-06T16:45:00+01:00",
-      "end_local": "2026-12-06T17:00:00+01:00",
-      "price_per_mwh_eur": 299.84,
-      "price_per_kwh_eur": 0.29984,
-      "price_per_kwh": 0.276542432,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T16:00:00Z",
-      "end_utc": "2026-12-06T16:15:00Z",
-      "start_local": "2026-12-06T17:00:00+01:00",
-      "end_local": "2026-12-06T17:15:00+01:00",
-      "price_per_mwh_eur": 299.2,
-      "price_per_kwh_eur": 0.29919999999999997,
-      "price_per_kwh": 0.27595215999999995,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T16:15:00Z",
-      "end_utc": "2026-12-06T16:30:00Z",
-      "start_local": "2026-12-06T17:15:00+01:00",
-      "end_local": "2026-12-06T17:30:00+01:00",
-      "price_per_mwh_eur": 307.81,
-      "price_per_kwh_eur": 0.30781000000000003,
-      "price_per_kwh": 0.283893163,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T16:30:00Z",
-      "end_utc": "2026-12-06T16:45:00Z",
-      "start_local": "2026-12-06T17:30:00+01:00",
-      "end_local": "2026-12-06T17:45:00+01:00",
-      "price_per_mwh_eur": 312.77,
-      "price_per_kwh_eur": 0.31277,
-      "price_per_kwh": 0.288467771,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T16:45:00Z",
-      "end_utc": "2026-12-06T17:00:00Z",
-      "start_local": "2026-12-06T17:45:00+01:00",
-      "end_local": "2026-12-06T18:00:00+01:00",
-      "price_per_mwh_eur": 316.18,
-      "price_per_kwh_eur": 0.31618,
-      "price_per_kwh": 0.291612814,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T17:00:00Z",
-      "end_utc": "2026-12-06T17:15:00Z",
-      "start_local": "2026-12-06T18:00:00+01:00",
-      "end_local": "2026-12-06T18:15:00+01:00",
-      "price_per_mwh_eur": 327.75,
-      "price_per_kwh_eur": 0.32775,
-      "price_per_kwh": 0.302283825,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T17:15:00Z",
-      "end_utc": "2026-12-06T17:30:00Z",
-      "start_local": "2026-12-06T18:15:00+01:00",
-      "end_local": "2026-12-06T18:30:00+01:00",
-      "price_per_mwh_eur": 314.07,
-      "price_per_kwh_eur": 0.31407,
-      "price_per_kwh": 0.289666761,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T17:30:00Z",
-      "end_utc": "2026-12-06T17:45:00Z",
-      "start_local": "2026-12-06T18:30:00+01:00",
-      "end_local": "2026-12-06T18:45:00+01:00",
-      "price_per_mwh_eur": 309.66,
-      "price_per_kwh_eur": 0.30966000000000005,
-      "price_per_kwh": 0.28559941800000005,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T17:45:00Z",
-      "end_utc": "2026-12-06T18:00:00Z",
-      "start_local": "2026-12-06T18:45:00+01:00",
-      "end_local": "2026-12-06T19:00:00+01:00",
-      "price_per_mwh_eur": 309.29,
-      "price_per_kwh_eur": 0.30929,
-      "price_per_kwh": 0.285258167,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T18:00:00Z",
-      "end_utc": "2026-12-06T18:15:00Z",
-      "start_local": "2026-12-06T19:00:00+01:00",
-      "end_local": "2026-12-06T19:15:00+01:00",
-      "price_per_mwh_eur": 310.98,
-      "price_per_kwh_eur": 0.31098000000000003,
-      "price_per_kwh": 0.286816854,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T18:15:00Z",
-      "end_utc": "2026-12-06T18:30:00Z",
-      "start_local": "2026-12-06T19:15:00+01:00",
-      "end_local": "2026-12-06T19:30:00+01:00",
-      "price_per_mwh_eur": 311.58,
-      "price_per_kwh_eur": 0.31157999999999997,
-      "price_per_kwh": 0.28737023399999995,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T18:30:00Z",
-      "end_utc": "2026-12-06T18:45:00Z",
-      "start_local": "2026-12-06T19:30:00+01:00",
-      "end_local": "2026-12-06T19:45:00+01:00",
-      "price_per_mwh_eur": 311.49,
-      "price_per_kwh_eur": 0.31149,
-      "price_per_kwh": 0.287287227,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T18:45:00Z",
-      "end_utc": "2026-12-06T19:00:00Z",
-      "start_local": "2026-12-06T19:45:00+01:00",
-      "end_local": "2026-12-06T20:00:00+01:00",
-      "price_per_mwh_eur": 304.62,
-      "price_per_kwh_eur": 0.30462,
-      "price_per_kwh": 0.280951026,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T19:00:00Z",
-      "end_utc": "2026-12-06T19:15:00Z",
-      "start_local": "2026-12-06T20:00:00+01:00",
-      "end_local": "2026-12-06T20:15:00+01:00",
-      "price_per_mwh_eur": 301.96,
-      "price_per_kwh_eur": 0.30196,
-      "price_per_kwh": 0.278497708,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T19:15:00Z",
-      "end_utc": "2026-12-06T19:30:00Z",
-      "start_local": "2026-12-06T20:15:00+01:00",
-      "end_local": "2026-12-06T20:30:00+01:00",
-      "price_per_mwh_eur": 295.79,
-      "price_per_kwh_eur": 0.29579,
-      "price_per_kwh": 0.272807117,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T19:30:00Z",
-      "end_utc": "2026-12-06T19:45:00Z",
-      "start_local": "2026-12-06T20:30:00+01:00",
-      "end_local": "2026-12-06T20:45:00+01:00",
-      "price_per_mwh_eur": 287.98,
-      "price_per_kwh_eur": 0.28798,
-      "price_per_kwh": 0.26560395400000003,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T19:45:00Z",
-      "end_utc": "2026-12-06T20:00:00Z",
-      "start_local": "2026-12-06T20:45:00+01:00",
-      "end_local": "2026-12-06T21:00:00+01:00",
-      "price_per_mwh_eur": 290.28,
-      "price_per_kwh_eur": 0.29028,
-      "price_per_kwh": 0.267725244,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T20:00:00Z",
-      "end_utc": "2026-12-06T20:15:00Z",
-      "start_local": "2026-12-06T21:00:00+01:00",
-      "end_local": "2026-12-06T21:15:00+01:00",
-      "price_per_mwh_eur": 274.8,
-      "price_per_kwh_eur": 0.2748,
-      "price_per_kwh": 0.25344804,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T20:15:00Z",
-      "end_utc": "2026-12-06T20:30:00Z",
-      "start_local": "2026-12-06T21:15:00+01:00",
-      "end_local": "2026-12-06T21:30:00+01:00",
-      "price_per_mwh_eur": 273.16,
-      "price_per_kwh_eur": 0.27316,
-      "price_per_kwh": 0.251935468,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T20:30:00Z",
-      "end_utc": "2026-12-06T20:45:00Z",
-      "start_local": "2026-12-06T21:30:00+01:00",
-      "end_local": "2026-12-06T21:45:00+01:00",
-      "price_per_mwh_eur": 271.72,
-      "price_per_kwh_eur": 0.27172,
-      "price_per_kwh": 0.250607356,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T20:45:00Z",
-      "end_utc": "2026-12-06T21:00:00Z",
-      "start_local": "2026-12-06T21:45:00+01:00",
-      "end_local": "2026-12-06T22:00:00+01:00",
-      "price_per_mwh_eur": 260.32,
-      "price_per_kwh_eur": 0.26032,
-      "price_per_kwh": 0.24009313599999998,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T21:00:00Z",
-      "end_utc": "2026-12-06T21:15:00Z",
-      "start_local": "2026-12-06T22:00:00+01:00",
-      "end_local": "2026-12-06T22:15:00+01:00",
-      "price_per_mwh_eur": 266.56,
-      "price_per_kwh_eur": 0.26656,
-      "price_per_kwh": 0.24584828800000003,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T21:15:00Z",
-      "end_utc": "2026-12-06T21:30:00Z",
-      "start_local": "2026-12-06T22:15:00+01:00",
-      "end_local": "2026-12-06T22:30:00+01:00",
-      "price_per_mwh_eur": 260.85,
-      "price_per_kwh_eur": 0.26085,
-      "price_per_kwh": 0.24058195500000001,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T21:30:00Z",
-      "end_utc": "2026-12-06T21:45:00Z",
-      "start_local": "2026-12-06T22:30:00+01:00",
-      "end_local": "2026-12-06T22:45:00+01:00",
-      "price_per_mwh_eur": 258.19,
-      "price_per_kwh_eur": 0.25819,
-      "price_per_kwh": 0.23812863699999998,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T21:45:00Z",
-      "end_utc": "2026-12-06T22:00:00Z",
-      "start_local": "2026-12-06T22:45:00+01:00",
-      "end_local": "2026-12-06T23:00:00+01:00",
-      "price_per_mwh_eur": 254.39,
-      "price_per_kwh_eur": 0.25439,
-      "price_per_kwh": 0.234623897,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T22:00:00Z",
-      "end_utc": "2026-12-06T22:15:00Z",
-      "start_local": "2026-12-06T23:00:00+01:00",
-      "end_local": "2026-12-06T23:15:00+01:00",
-      "price_per_mwh_eur": 251.0,
-      "price_per_kwh_eur": 0.251,
-      "price_per_kwh": 0.2314973,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T22:15:00Z",
-      "end_utc": "2026-12-06T22:30:00Z",
-      "start_local": "2026-12-06T23:15:00+01:00",
-      "end_local": "2026-12-06T23:30:00+01:00",
-      "price_per_mwh_eur": 249.3,
-      "price_per_kwh_eur": 0.24930000000000002,
-      "price_per_kwh": 0.22992939,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T22:30:00Z",
-      "end_utc": "2026-12-06T22:45:00Z",
-      "start_local": "2026-12-06T23:30:00+01:00",
-      "end_local": "2026-12-06T23:45:00+01:00",
-      "price_per_mwh_eur": 246.9,
-      "price_per_kwh_eur": 0.2469,
-      "price_per_kwh": 0.22771587000000001,
-      "currency": "CHF"
-    },
-    {
-      "start_utc": "2026-12-06T22:45:00Z",
-      "end_utc": "2026-12-06T23:00:00Z",
-      "start_local": "2026-12-06T23:45:00+01:00",
-      "end_local": "2026-12-07T00:00:00+01:00",
-      "price_per_mwh_eur": 244.33,
-      "price_per_kwh_eur": 0.24433000000000002,
-      "price_per_kwh": 0.22534555900000003,
-      "currency": "CHF"
-    },
-    {
       "start_utc": "2026-12-06T23:00:00Z",
       "end_utc": "2026-12-06T23:15:00Z",
       "start_local": "2026-12-07T00:00:00+01:00",
       "end_local": "2026-12-07T00:15:00+01:00",
       "price_per_mwh_eur": 262.0,
       "price_per_kwh_eur": 0.262,
-      "price_per_kwh": 0.2416426,
+      "price_per_kwh": 0.2425858,
       "currency": "CHF"
     },
     {
@@ -994,7 +34,7 @@
       "end_local": "2026-12-07T00:30:00+01:00",
       "price_per_mwh_eur": 255.94,
       "price_per_kwh_eur": 0.25594,
-      "price_per_kwh": 0.236053462,
+      "price_per_kwh": 0.236974846,
       "currency": "CHF"
     },
     {
@@ -1004,7 +44,7 @@
       "end_local": "2026-12-07T00:45:00+01:00",
       "price_per_mwh_eur": 252.3,
       "price_per_kwh_eur": 0.2523,
-      "price_per_kwh": 0.23269629000000003,
+      "price_per_kwh": 0.23360457,
       "currency": "CHF"
     },
     {
@@ -1014,7 +54,7 @@
       "end_local": "2026-12-07T01:00:00+01:00",
       "price_per_mwh_eur": 247.2,
       "price_per_kwh_eur": 0.24719999999999998,
-      "price_per_kwh": 0.22799255999999998,
+      "price_per_kwh": 0.22888247999999997,
       "currency": "CHF"
     },
     {
@@ -1024,7 +64,7 @@
       "end_local": "2026-12-07T01:15:00+01:00",
       "price_per_mwh_eur": 253.24,
       "price_per_kwh_eur": 0.25324,
-      "price_per_kwh": 0.23356325200000003,
+      "price_per_kwh": 0.234474916,
       "currency": "CHF"
     },
     {
@@ -1034,7 +74,7 @@
       "end_local": "2026-12-07T01:30:00+01:00",
       "price_per_mwh_eur": 248.48,
       "price_per_kwh_eur": 0.24847999999999998,
-      "price_per_kwh": 0.229173104,
+      "price_per_kwh": 0.23006763199999997,
       "currency": "CHF"
     },
     {
@@ -1044,7 +84,7 @@
       "end_local": "2026-12-07T01:45:00+01:00",
       "price_per_mwh_eur": 245.77,
       "price_per_kwh_eur": 0.24577000000000002,
-      "price_per_kwh": 0.22667367100000002,
+      "price_per_kwh": 0.227558443,
       "currency": "CHF"
     },
     {
@@ -1054,7 +94,7 @@
       "end_local": "2026-12-07T02:00:00+01:00",
       "price_per_mwh_eur": 243.5,
       "price_per_kwh_eur": 0.2435,
-      "price_per_kwh": 0.22458005,
+      "price_per_kwh": 0.22545664999999998,
       "currency": "CHF"
     },
     {
@@ -1064,7 +104,7 @@
       "end_local": "2026-12-07T02:15:00+01:00",
       "price_per_mwh_eur": 245.64,
       "price_per_kwh_eur": 0.24564,
-      "price_per_kwh": 0.226553772,
+      "price_per_kwh": 0.227438076,
       "currency": "CHF"
     },
     {
@@ -1074,7 +114,7 @@
       "end_local": "2026-12-07T02:30:00+01:00",
       "price_per_mwh_eur": 243.63,
       "price_per_kwh_eur": 0.24362999999999999,
-      "price_per_kwh": 0.22469994899999998,
+      "price_per_kwh": 0.22557701699999996,
       "currency": "CHF"
     },
     {
@@ -1084,7 +124,7 @@
       "end_local": "2026-12-07T02:45:00+01:00",
       "price_per_mwh_eur": 243.5,
       "price_per_kwh_eur": 0.2435,
-      "price_per_kwh": 0.22458005,
+      "price_per_kwh": 0.22545664999999998,
       "currency": "CHF"
     },
     {
@@ -1094,7 +134,7 @@
       "end_local": "2026-12-07T03:00:00+01:00",
       "price_per_mwh_eur": 243.5,
       "price_per_kwh_eur": 0.2435,
-      "price_per_kwh": 0.22458005,
+      "price_per_kwh": 0.22545664999999998,
       "currency": "CHF"
     },
     {
@@ -1104,7 +144,7 @@
       "end_local": "2026-12-07T03:15:00+01:00",
       "price_per_mwh_eur": 240.81,
       "price_per_kwh_eur": 0.24081,
-      "price_per_kwh": 0.22209906299999999,
+      "price_per_kwh": 0.22296597899999998,
       "currency": "CHF"
     },
     {
@@ -1114,7 +154,7 @@
       "end_local": "2026-12-07T03:30:00+01:00",
       "price_per_mwh_eur": 242.04,
       "price_per_kwh_eur": 0.24204,
-      "price_per_kwh": 0.223233492,
+      "price_per_kwh": 0.224104836,
       "currency": "CHF"
     },
     {
@@ -1124,7 +164,7 @@
       "end_local": "2026-12-07T03:45:00+01:00",
       "price_per_mwh_eur": 241.49,
       "price_per_kwh_eur": 0.24149,
-      "price_per_kwh": 0.222726227,
+      "price_per_kwh": 0.22359559099999998,
       "currency": "CHF"
     },
     {
@@ -1134,7 +174,7 @@
       "end_local": "2026-12-07T04:00:00+01:00",
       "price_per_mwh_eur": 243.49,
       "price_per_kwh_eur": 0.24349,
-      "price_per_kwh": 0.224570827,
+      "price_per_kwh": 0.225447391,
       "currency": "CHF"
     },
     {
@@ -1144,7 +184,7 @@
       "end_local": "2026-12-07T04:15:00+01:00",
       "price_per_mwh_eur": 243.49,
       "price_per_kwh_eur": 0.24349,
-      "price_per_kwh": 0.224570827,
+      "price_per_kwh": 0.225447391,
       "currency": "CHF"
     },
     {
@@ -1154,7 +194,7 @@
       "end_local": "2026-12-07T04:30:00+01:00",
       "price_per_mwh_eur": 242.46,
       "price_per_kwh_eur": 0.24246,
-      "price_per_kwh": 0.223620858,
+      "price_per_kwh": 0.22449371399999998,
       "currency": "CHF"
     },
     {
@@ -1164,7 +204,7 @@
       "end_local": "2026-12-07T04:45:00+01:00",
       "price_per_mwh_eur": 243.49,
       "price_per_kwh_eur": 0.24349,
-      "price_per_kwh": 0.224570827,
+      "price_per_kwh": 0.225447391,
       "currency": "CHF"
     },
     {
@@ -1174,7 +214,7 @@
       "end_local": "2026-12-07T05:00:00+01:00",
       "price_per_mwh_eur": 246.45,
       "price_per_kwh_eur": 0.24645,
-      "price_per_kwh": 0.227300835,
+      "price_per_kwh": 0.228188055,
       "currency": "CHF"
     },
     {
@@ -1184,7 +224,7 @@
       "end_local": "2026-12-07T05:15:00+01:00",
       "price_per_mwh_eur": 256.1,
       "price_per_kwh_eur": 0.25610000000000005,
-      "price_per_kwh": 0.23620103000000006,
+      "price_per_kwh": 0.23712299000000003,
       "currency": "CHF"
     },
     {
@@ -1194,7 +234,7 @@
       "end_local": "2026-12-07T05:30:00+01:00",
       "price_per_mwh_eur": 261.29,
       "price_per_kwh_eur": 0.26129,
-      "price_per_kwh": 0.24098776700000002,
+      "price_per_kwh": 0.241928411,
       "currency": "CHF"
     },
     {
@@ -1204,7 +244,7 @@
       "end_local": "2026-12-07T05:45:00+01:00",
       "price_per_mwh_eur": 272.19,
       "price_per_kwh_eur": 0.27219,
-      "price_per_kwh": 0.251040837,
+      "price_per_kwh": 0.25202072099999995,
       "currency": "CHF"
     },
     {
@@ -1214,7 +254,7 @@
       "end_local": "2026-12-07T06:00:00+01:00",
       "price_per_mwh_eur": 283.89,
       "price_per_kwh_eur": 0.28389,
-      "price_per_kwh": 0.261831747,
+      "price_per_kwh": 0.26285375099999997,
       "currency": "CHF"
     },
     {
@@ -1224,7 +264,7 @@
       "end_local": "2026-12-07T06:15:00+01:00",
       "price_per_mwh_eur": 284.1,
       "price_per_kwh_eur": 0.2841,
-      "price_per_kwh": 0.26202543,
+      "price_per_kwh": 0.26304819,
       "currency": "CHF"
     },
     {
@@ -1234,7 +274,7 @@
       "end_local": "2026-12-07T06:30:00+01:00",
       "price_per_mwh_eur": 299.2,
       "price_per_kwh_eur": 0.29919999999999997,
-      "price_per_kwh": 0.27595215999999995,
+      "price_per_kwh": 0.27702927999999993,
       "currency": "CHF"
     },
     {
@@ -1244,7 +284,7 @@
       "end_local": "2026-12-07T06:45:00+01:00",
       "price_per_mwh_eur": 330.13,
       "price_per_kwh_eur": 0.33013,
-      "price_per_kwh": 0.30447889899999997,
+      "price_per_kwh": 0.30566736699999997,
       "currency": "CHF"
     },
     {
@@ -1254,7 +294,7 @@
       "end_local": "2026-12-07T07:00:00+01:00",
       "price_per_mwh_eur": 346.57,
       "price_per_kwh_eur": 0.34657,
-      "price_per_kwh": 0.319641511,
+      "price_per_kwh": 0.320889163,
       "currency": "CHF"
     },
     {
@@ -1264,7 +304,7 @@
       "end_local": "2026-12-07T07:15:00+01:00",
       "price_per_mwh_eur": 299.2,
       "price_per_kwh_eur": 0.29919999999999997,
-      "price_per_kwh": 0.27595215999999995,
+      "price_per_kwh": 0.27702927999999993,
       "currency": "CHF"
     },
     {
@@ -1274,7 +314,7 @@
       "end_local": "2026-12-07T07:30:00+01:00",
       "price_per_mwh_eur": 316.82,
       "price_per_kwh_eur": 0.31682,
-      "price_per_kwh": 0.292203086,
+      "price_per_kwh": 0.29334363799999996,
       "currency": "CHF"
     },
     {
@@ -1284,7 +324,7 @@
       "end_local": "2026-12-07T07:45:00+01:00",
       "price_per_mwh_eur": 383.97,
       "price_per_kwh_eur": 0.38397000000000003,
-      "price_per_kwh": 0.35413553100000006,
+      "price_per_kwh": 0.355517823,
       "currency": "CHF"
     },
     {
@@ -1294,7 +334,7 @@
       "end_local": "2026-12-07T08:00:00+01:00",
       "price_per_mwh_eur": 600.0,
       "price_per_kwh_eur": 0.6,
-      "price_per_kwh": 0.55338,
+      "price_per_kwh": 0.5555399999999999,
       "currency": "CHF"
     },
     {
@@ -1304,7 +344,7 @@
       "end_local": "2026-12-07T08:15:00+01:00",
       "price_per_mwh_eur": 438.96,
       "price_per_kwh_eur": 0.43895999999999996,
-      "price_per_kwh": 0.40485280799999995,
+      "price_per_kwh": 0.40643306399999996,
       "currency": "CHF"
     },
     {
@@ -1314,7 +354,7 @@
       "end_local": "2026-12-07T08:30:00+01:00",
       "price_per_mwh_eur": 387.76,
       "price_per_kwh_eur": 0.38776,
-      "price_per_kwh": 0.357631048,
+      "price_per_kwh": 0.359026984,
       "currency": "CHF"
     },
     {
@@ -1324,7 +364,7 @@
       "end_local": "2026-12-07T08:45:00+01:00",
       "price_per_mwh_eur": 410.76,
       "price_per_kwh_eur": 0.41076,
-      "price_per_kwh": 0.37884394800000004,
+      "price_per_kwh": 0.38032268399999997,
       "currency": "CHF"
     },
     {
@@ -1334,7 +374,7 @@
       "end_local": "2026-12-07T09:00:00+01:00",
       "price_per_mwh_eur": 362.52,
       "price_per_kwh_eur": 0.36252,
-      "price_per_kwh": 0.334352196,
+      "price_per_kwh": 0.335657268,
       "currency": "CHF"
     },
     {
@@ -1344,7 +384,7 @@
       "end_local": "2026-12-07T09:15:00+01:00",
       "price_per_mwh_eur": 562.26,
       "price_per_kwh_eur": 0.56226,
-      "price_per_kwh": 0.518572398,
+      "price_per_kwh": 0.5205965339999999,
       "currency": "CHF"
     },
     {
@@ -1354,7 +394,7 @@
       "end_local": "2026-12-07T09:30:00+01:00",
       "price_per_mwh_eur": 345.26,
       "price_per_kwh_eur": 0.34526,
-      "price_per_kwh": 0.31843329800000003,
+      "price_per_kwh": 0.319676234,
       "currency": "CHF"
     },
     {
@@ -1364,7 +404,7 @@
       "end_local": "2026-12-07T09:45:00+01:00",
       "price_per_mwh_eur": 360.06,
       "price_per_kwh_eur": 0.36006,
-      "price_per_kwh": 0.332083338,
+      "price_per_kwh": 0.33337955399999997,
       "currency": "CHF"
     },
     {
@@ -1374,7 +414,7 @@
       "end_local": "2026-12-07T10:00:00+01:00",
       "price_per_mwh_eur": 332.42,
       "price_per_kwh_eur": 0.33242,
-      "price_per_kwh": 0.306590966,
+      "price_per_kwh": 0.30778767799999995,
       "currency": "CHF"
     },
     {
@@ -1384,7 +424,7 @@
       "end_local": "2026-12-07T10:15:00+01:00",
       "price_per_mwh_eur": 593.59,
       "price_per_kwh_eur": 0.5935900000000001,
-      "price_per_kwh": 0.547468057,
+      "price_per_kwh": 0.549604981,
       "currency": "CHF"
     },
     {
@@ -1394,7 +434,7 @@
       "end_local": "2026-12-07T10:30:00+01:00",
       "price_per_mwh_eur": 349.82,
       "price_per_kwh_eur": 0.34982,
-      "price_per_kwh": 0.322638986,
+      "price_per_kwh": 0.323898338,
       "currency": "CHF"
     },
     {
@@ -1404,7 +444,7 @@
       "end_local": "2026-12-07T10:45:00+01:00",
       "price_per_mwh_eur": 335.54,
       "price_per_kwh_eur": 0.33554,
-      "price_per_kwh": 0.309468542,
+      "price_per_kwh": 0.310676486,
       "currency": "CHF"
     },
     {
@@ -1414,7 +454,7 @@
       "end_local": "2026-12-07T11:00:00+01:00",
       "price_per_mwh_eur": 321.06,
       "price_per_kwh_eur": 0.32106,
-      "price_per_kwh": 0.296113638,
+      "price_per_kwh": 0.297269454,
       "currency": "CHF"
     },
     {
@@ -1424,7 +464,7 @@
       "end_local": "2026-12-07T11:15:00+01:00",
       "price_per_mwh_eur": 421.0,
       "price_per_kwh_eur": 0.421,
-      "price_per_kwh": 0.3882883,
+      "price_per_kwh": 0.3898039,
       "currency": "CHF"
     },
     {
@@ -1434,7 +474,7 @@
       "end_local": "2026-12-07T11:30:00+01:00",
       "price_per_mwh_eur": 347.46,
       "price_per_kwh_eur": 0.34746,
-      "price_per_kwh": 0.320462358,
+      "price_per_kwh": 0.32171321399999997,
       "currency": "CHF"
     },
     {
@@ -1444,7 +484,7 @@
       "end_local": "2026-12-07T11:45:00+01:00",
       "price_per_mwh_eur": 387.53,
       "price_per_kwh_eur": 0.38753,
-      "price_per_kwh": 0.357418919,
+      "price_per_kwh": 0.358814027,
       "currency": "CHF"
     },
     {
@@ -1454,7 +494,7 @@
       "end_local": "2026-12-07T12:00:00+01:00",
       "price_per_mwh_eur": 344.01,
       "price_per_kwh_eur": 0.34401,
-      "price_per_kwh": 0.317280423,
+      "price_per_kwh": 0.318518859,
       "currency": "CHF"
     },
     {
@@ -1464,7 +504,7 @@
       "end_local": "2026-12-07T12:15:00+01:00",
       "price_per_mwh_eur": 407.71,
       "price_per_kwh_eur": 0.40770999999999996,
-      "price_per_kwh": 0.37603093299999996,
+      "price_per_kwh": 0.37749868899999994,
       "currency": "CHF"
     },
     {
@@ -1474,7 +514,7 @@
       "end_local": "2026-12-07T12:30:00+01:00",
       "price_per_mwh_eur": 316.35,
       "price_per_kwh_eur": 0.31635,
-      "price_per_kwh": 0.29176960500000004,
+      "price_per_kwh": 0.292908465,
       "currency": "CHF"
     },
     {
@@ -1484,7 +524,7 @@
       "end_local": "2026-12-07T12:45:00+01:00",
       "price_per_mwh_eur": 314.79,
       "price_per_kwh_eur": 0.31479,
-      "price_per_kwh": 0.290330817,
+      "price_per_kwh": 0.291464061,
       "currency": "CHF"
     },
     {
@@ -1494,7 +534,7 @@
       "end_local": "2026-12-07T13:00:00+01:00",
       "price_per_mwh_eur": 307.0,
       "price_per_kwh_eur": 0.307,
-      "price_per_kwh": 0.2831461,
+      "price_per_kwh": 0.2842513,
       "currency": "CHF"
     },
     {
@@ -1504,7 +544,7 @@
       "end_local": "2026-12-07T13:15:00+01:00",
       "price_per_mwh_eur": 336.92,
       "price_per_kwh_eur": 0.33692,
-      "price_per_kwh": 0.310741316,
+      "price_per_kwh": 0.311954228,
       "currency": "CHF"
     },
     {
@@ -1514,7 +554,7 @@
       "end_local": "2026-12-07T13:30:00+01:00",
       "price_per_mwh_eur": 330.34,
       "price_per_kwh_eur": 0.33033999999999997,
-      "price_per_kwh": 0.30467258199999997,
+      "price_per_kwh": 0.30586180599999996,
       "currency": "CHF"
     },
     {
@@ -1524,7 +564,7 @@
       "end_local": "2026-12-07T13:45:00+01:00",
       "price_per_mwh_eur": 345.34,
       "price_per_kwh_eur": 0.34534,
-      "price_per_kwh": 0.318507082,
+      "price_per_kwh": 0.319750306,
       "currency": "CHF"
     },
     {
@@ -1534,7 +574,7 @@
       "end_local": "2026-12-07T14:00:00+01:00",
       "price_per_mwh_eur": 330.66,
       "price_per_kwh_eur": 0.33066,
-      "price_per_kwh": 0.304967718,
+      "price_per_kwh": 0.306158094,
       "currency": "CHF"
     },
     {
@@ -1544,7 +584,7 @@
       "end_local": "2026-12-07T14:15:00+01:00",
       "price_per_mwh_eur": 324.63,
       "price_per_kwh_eur": 0.32463,
-      "price_per_kwh": 0.29940624899999996,
+      "price_per_kwh": 0.30057491699999994,
       "currency": "CHF"
     },
     {
@@ -1554,7 +594,7 @@
       "end_local": "2026-12-07T14:30:00+01:00",
       "price_per_mwh_eur": 335.6,
       "price_per_kwh_eur": 0.3356,
-      "price_per_kwh": 0.30952388000000003,
+      "price_per_kwh": 0.31073204,
       "currency": "CHF"
     },
     {
@@ -1564,7 +604,7 @@
       "end_local": "2026-12-07T14:45:00+01:00",
       "price_per_mwh_eur": 354.51,
       "price_per_kwh_eur": 0.35451,
-      "price_per_kwh": 0.326964573,
+      "price_per_kwh": 0.32824080899999997,
       "currency": "CHF"
     },
     {
@@ -1574,7 +614,7 @@
       "end_local": "2026-12-07T15:00:00+01:00",
       "price_per_mwh_eur": 347.79,
       "price_per_kwh_eur": 0.34779000000000004,
-      "price_per_kwh": 0.32076671700000003,
+      "price_per_kwh": 0.32201876100000004,
       "currency": "CHF"
     },
     {
@@ -1584,7 +624,7 @@
       "end_local": "2026-12-07T15:15:00+01:00",
       "price_per_mwh_eur": 316.91,
       "price_per_kwh_eur": 0.31691,
-      "price_per_kwh": 0.292286093,
+      "price_per_kwh": 0.293426969,
       "currency": "CHF"
     },
     {
@@ -1594,7 +634,7 @@
       "end_local": "2026-12-07T15:30:00+01:00",
       "price_per_mwh_eur": 324.5,
       "price_per_kwh_eur": 0.3245,
-      "price_per_kwh": 0.29928635000000003,
+      "price_per_kwh": 0.30045455,
       "currency": "CHF"
     },
     {
@@ -1604,7 +644,7 @@
       "end_local": "2026-12-07T15:45:00+01:00",
       "price_per_mwh_eur": 438.56,
       "price_per_kwh_eur": 0.43856,
-      "price_per_kwh": 0.404483888,
+      "price_per_kwh": 0.406062704,
       "currency": "CHF"
     },
     {
@@ -1614,7 +654,7 @@
       "end_local": "2026-12-07T16:00:00+01:00",
       "price_per_mwh_eur": 477.49,
       "price_per_kwh_eur": 0.47749,
-      "price_per_kwh": 0.44038902700000004,
+      "price_per_kwh": 0.442107991,
       "currency": "CHF"
     },
     {
@@ -1624,7 +664,7 @@
       "end_local": "2026-12-07T16:15:00+01:00",
       "price_per_mwh_eur": 381.74,
       "price_per_kwh_eur": 0.38174,
-      "price_per_kwh": 0.352078802,
+      "price_per_kwh": 0.353453066,
       "currency": "CHF"
     },
     {
@@ -1634,7 +674,7 @@
       "end_local": "2026-12-07T16:30:00+01:00",
       "price_per_mwh_eur": 432.38,
       "price_per_kwh_eur": 0.43238,
-      "price_per_kwh": 0.398784074,
+      "price_per_kwh": 0.40034064199999997,
       "currency": "CHF"
     },
     {
@@ -1644,7 +684,7 @@
       "end_local": "2026-12-07T16:45:00+01:00",
       "price_per_mwh_eur": 446.0,
       "price_per_kwh_eur": 0.446,
-      "price_per_kwh": 0.4113458,
+      "price_per_kwh": 0.41295139999999997,
       "currency": "CHF"
     },
     {
@@ -1654,7 +694,7 @@
       "end_local": "2026-12-07T17:00:00+01:00",
       "price_per_mwh_eur": 470.0,
       "price_per_kwh_eur": 0.47,
-      "price_per_kwh": 0.433481,
+      "price_per_kwh": 0.435173,
       "currency": "CHF"
     },
     {
@@ -1664,7 +704,7 @@
       "end_local": "2026-12-07T17:15:00+01:00",
       "price_per_mwh_eur": 341.37,
       "price_per_kwh_eur": 0.34137,
-      "price_per_kwh": 0.314845551,
+      "price_per_kwh": 0.31607448299999996,
       "currency": "CHF"
     },
     {
@@ -1674,7 +714,7 @@
       "end_local": "2026-12-07T17:30:00+01:00",
       "price_per_mwh_eur": 343.7,
       "price_per_kwh_eur": 0.3437,
-      "price_per_kwh": 0.31699451,
+      "price_per_kwh": 0.31823183,
       "currency": "CHF"
     },
     {
@@ -1684,7 +724,7 @@
       "end_local": "2026-12-07T17:45:00+01:00",
       "price_per_mwh_eur": 384.02,
       "price_per_kwh_eur": 0.38402,
-      "price_per_kwh": 0.35418164599999996,
+      "price_per_kwh": 0.35556411799999993,
       "currency": "CHF"
     },
     {
@@ -1694,7 +734,7 @@
       "end_local": "2026-12-07T18:00:00+01:00",
       "price_per_mwh_eur": 420.56,
       "price_per_kwh_eur": 0.42056,
-      "price_per_kwh": 0.38788248799999997,
+      "price_per_kwh": 0.389396504,
       "currency": "CHF"
     },
     {
@@ -1704,7 +744,7 @@
       "end_local": "2026-12-07T18:15:00+01:00",
       "price_per_mwh_eur": 349.19,
       "price_per_kwh_eur": 0.34919,
-      "price_per_kwh": 0.322057937,
+      "price_per_kwh": 0.323315021,
       "currency": "CHF"
     },
     {
@@ -1714,7 +754,7 @@
       "end_local": "2026-12-07T18:30:00+01:00",
       "price_per_mwh_eur": 340.25,
       "price_per_kwh_eur": 0.34025,
-      "price_per_kwh": 0.313812575,
+      "price_per_kwh": 0.31503747499999996,
       "currency": "CHF"
     },
     {
@@ -1724,7 +764,7 @@
       "end_local": "2026-12-07T18:45:00+01:00",
       "price_per_mwh_eur": 340.54,
       "price_per_kwh_eur": 0.34054,
-      "price_per_kwh": 0.314080042,
+      "price_per_kwh": 0.315305986,
       "currency": "CHF"
     },
     {
@@ -1734,7 +774,7 @@
       "end_local": "2026-12-07T19:00:00+01:00",
       "price_per_mwh_eur": 339.35,
       "price_per_kwh_eur": 0.33935000000000004,
-      "price_per_kwh": 0.312982505,
+      "price_per_kwh": 0.31420416500000004,
       "currency": "CHF"
     },
     {
@@ -1744,7 +784,7 @@
       "end_local": "2026-12-07T19:15:00+01:00",
       "price_per_mwh_eur": 362.0,
       "price_per_kwh_eur": 0.362,
-      "price_per_kwh": 0.3338726,
+      "price_per_kwh": 0.33517579999999997,
       "currency": "CHF"
     },
     {
@@ -1754,7 +794,7 @@
       "end_local": "2026-12-07T19:30:00+01:00",
       "price_per_mwh_eur": 346.1,
       "price_per_kwh_eur": 0.3461,
-      "price_per_kwh": 0.31920803000000003,
+      "price_per_kwh": 0.32045399,
       "currency": "CHF"
     },
     {
@@ -1764,7 +804,7 @@
       "end_local": "2026-12-07T19:45:00+01:00",
       "price_per_mwh_eur": 336.6,
       "price_per_kwh_eur": 0.3366,
-      "price_per_kwh": 0.31044618,
+      "price_per_kwh": 0.31165793999999997,
       "currency": "CHF"
     },
     {
@@ -1774,7 +814,7 @@
       "end_local": "2026-12-07T20:00:00+01:00",
       "price_per_mwh_eur": 315.7,
       "price_per_kwh_eur": 0.3157,
-      "price_per_kwh": 0.29117011,
+      "price_per_kwh": 0.29230662999999996,
       "currency": "CHF"
     },
     {
@@ -1784,7 +824,7 @@
       "end_local": "2026-12-07T20:15:00+01:00",
       "price_per_mwh_eur": 321.29,
       "price_per_kwh_eur": 0.32129,
-      "price_per_kwh": 0.296325767,
+      "price_per_kwh": 0.297482411,
       "currency": "CHF"
     },
     {
@@ -1794,7 +834,7 @@
       "end_local": "2026-12-07T20:30:00+01:00",
       "price_per_mwh_eur": 315.01,
       "price_per_kwh_eur": 0.31501,
-      "price_per_kwh": 0.290533723,
+      "price_per_kwh": 0.29166775899999997,
       "currency": "CHF"
     },
     {
@@ -1804,7 +844,7 @@
       "end_local": "2026-12-07T20:45:00+01:00",
       "price_per_mwh_eur": 303.0,
       "price_per_kwh_eur": 0.303,
-      "price_per_kwh": 0.2794569,
+      "price_per_kwh": 0.28054769999999996,
       "currency": "CHF"
     },
     {
@@ -1814,7 +854,7 @@
       "end_local": "2026-12-07T21:00:00+01:00",
       "price_per_mwh_eur": 299.2,
       "price_per_kwh_eur": 0.29919999999999997,
-      "price_per_kwh": 0.27595215999999995,
+      "price_per_kwh": 0.27702927999999993,
       "currency": "CHF"
     },
     {
@@ -1824,7 +864,7 @@
       "end_local": "2026-12-07T21:15:00+01:00",
       "price_per_mwh_eur": 296.0,
       "price_per_kwh_eur": 0.296,
-      "price_per_kwh": 0.2730008,
+      "price_per_kwh": 0.2740664,
       "currency": "CHF"
     },
     {
@@ -1834,7 +874,7 @@
       "end_local": "2026-12-07T21:30:00+01:00",
       "price_per_mwh_eur": 284.09,
       "price_per_kwh_eur": 0.28408999999999995,
-      "price_per_kwh": 0.26201620699999995,
+      "price_per_kwh": 0.2630389309999999,
       "currency": "CHF"
     },
     {
@@ -1844,7 +884,7 @@
       "end_local": "2026-12-07T21:45:00+01:00",
       "price_per_mwh_eur": 273.57,
       "price_per_kwh_eur": 0.27357,
-      "price_per_kwh": 0.252313611,
+      "price_per_kwh": 0.253298463,
       "currency": "CHF"
     },
     {
@@ -1854,7 +894,7 @@
       "end_local": "2026-12-07T22:00:00+01:00",
       "price_per_mwh_eur": 266.35,
       "price_per_kwh_eur": 0.26635000000000003,
-      "price_per_kwh": 0.24565460500000003,
+      "price_per_kwh": 0.246613465,
       "currency": "CHF"
     },
     {
@@ -1864,7 +904,7 @@
       "end_local": "2026-12-07T22:15:00+01:00",
       "price_per_mwh_eur": 272.35,
       "price_per_kwh_eur": 0.27235000000000004,
-      "price_per_kwh": 0.25118840500000006,
+      "price_per_kwh": 0.252168865,
       "currency": "CHF"
     },
     {
@@ -1874,7 +914,7 @@
       "end_local": "2026-12-07T22:30:00+01:00",
       "price_per_mwh_eur": 263.85,
       "price_per_kwh_eur": 0.26385000000000003,
-      "price_per_kwh": 0.24334885500000003,
+      "price_per_kwh": 0.244298715,
       "currency": "CHF"
     },
     {
@@ -1884,7 +924,7 @@
       "end_local": "2026-12-07T22:45:00+01:00",
       "price_per_mwh_eur": 254.69,
       "price_per_kwh_eur": 0.25468999999999997,
-      "price_per_kwh": 0.23490058699999997,
+      "price_per_kwh": 0.23581747099999997,
       "currency": "CHF"
     },
     {
@@ -1894,7 +934,7 @@
       "end_local": "2026-12-07T23:00:00+01:00",
       "price_per_mwh_eur": 245.31,
       "price_per_kwh_eur": 0.24531,
-      "price_per_kwh": 0.226249413,
+      "price_per_kwh": 0.227132529,
       "currency": "CHF"
     },
     {
@@ -1904,7 +944,7 @@
       "end_local": "2026-12-07T23:15:00+01:00",
       "price_per_mwh_eur": 257.2,
       "price_per_kwh_eur": 0.2572,
-      "price_per_kwh": 0.23721556,
+      "price_per_kwh": 0.23814147999999996,
       "currency": "CHF"
     },
     {
@@ -1914,7 +954,7 @@
       "end_local": "2026-12-07T23:30:00+01:00",
       "price_per_mwh_eur": 250.53,
       "price_per_kwh_eur": 0.25053,
-      "price_per_kwh": 0.23106381899999998,
+      "price_per_kwh": 0.23196572699999995,
       "currency": "CHF"
     },
     {
@@ -1924,7 +964,7 @@
       "end_local": "2026-12-07T23:45:00+01:00",
       "price_per_mwh_eur": 244.77,
       "price_per_kwh_eur": 0.24477000000000002,
-      "price_per_kwh": 0.225751371,
+      "price_per_kwh": 0.226632543,
       "currency": "CHF"
     },
     {
@@ -1934,7 +974,967 @@
       "end_local": "2026-12-08T00:00:00+01:00",
       "price_per_mwh_eur": 240.3,
       "price_per_kwh_eur": 0.2403,
-      "price_per_kwh": 0.22162869000000002,
+      "price_per_kwh": 0.22249377,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-07T23:00:00Z",
+      "end_utc": "2026-12-07T23:15:00Z",
+      "start_local": "2026-12-08T00:00:00+01:00",
+      "end_local": "2026-12-08T00:15:00+01:00",
+      "price_per_mwh_eur": 244.09,
+      "price_per_kwh_eur": 0.24409,
+      "price_per_kwh": 0.226002931,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-07T23:15:00Z",
+      "end_utc": "2026-12-07T23:30:00Z",
+      "start_local": "2026-12-08T00:15:00+01:00",
+      "end_local": "2026-12-08T00:30:00+01:00",
+      "price_per_mwh_eur": 244.09,
+      "price_per_kwh_eur": 0.24409,
+      "price_per_kwh": 0.226002931,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-07T23:30:00Z",
+      "end_utc": "2026-12-07T23:45:00Z",
+      "start_local": "2026-12-08T00:30:00+01:00",
+      "end_local": "2026-12-08T00:45:00+01:00",
+      "price_per_mwh_eur": 236.41,
+      "price_per_kwh_eur": 0.23641,
+      "price_per_kwh": 0.218892019,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-07T23:45:00Z",
+      "end_utc": "2026-12-08T00:00:00Z",
+      "start_local": "2026-12-08T00:45:00+01:00",
+      "end_local": "2026-12-08T01:00:00+01:00",
+      "price_per_mwh_eur": 236.4,
+      "price_per_kwh_eur": 0.2364,
+      "price_per_kwh": 0.21888275999999998,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T00:00:00Z",
+      "end_utc": "2026-12-08T00:15:00Z",
+      "start_local": "2026-12-08T01:00:00+01:00",
+      "end_local": "2026-12-08T01:15:00+01:00",
+      "price_per_mwh_eur": 244.1,
+      "price_per_kwh_eur": 0.24409999999999998,
+      "price_per_kwh": 0.22601218999999997,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T00:15:00Z",
+      "end_utc": "2026-12-08T00:30:00Z",
+      "start_local": "2026-12-08T01:15:00+01:00",
+      "end_local": "2026-12-08T01:30:00+01:00",
+      "price_per_mwh_eur": 236.55,
+      "price_per_kwh_eur": 0.23655,
+      "price_per_kwh": 0.219021645,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T00:30:00Z",
+      "end_utc": "2026-12-08T00:45:00Z",
+      "start_local": "2026-12-08T01:30:00+01:00",
+      "end_local": "2026-12-08T01:45:00+01:00",
+      "price_per_mwh_eur": 236.41,
+      "price_per_kwh_eur": 0.23641,
+      "price_per_kwh": 0.218892019,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T00:45:00Z",
+      "end_utc": "2026-12-08T01:00:00Z",
+      "start_local": "2026-12-08T01:45:00+01:00",
+      "end_local": "2026-12-08T02:00:00+01:00",
+      "price_per_mwh_eur": 236.4,
+      "price_per_kwh_eur": 0.2364,
+      "price_per_kwh": 0.21888275999999998,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T01:00:00Z",
+      "end_utc": "2026-12-08T01:15:00Z",
+      "start_local": "2026-12-08T02:00:00+01:00",
+      "end_local": "2026-12-08T02:15:00+01:00",
+      "price_per_mwh_eur": 238.82,
+      "price_per_kwh_eur": 0.23882,
+      "price_per_kwh": 0.22112343799999998,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T01:15:00Z",
+      "end_utc": "2026-12-08T01:30:00Z",
+      "start_local": "2026-12-08T02:15:00+01:00",
+      "end_local": "2026-12-08T02:30:00+01:00",
+      "price_per_mwh_eur": 236.41,
+      "price_per_kwh_eur": 0.23641,
+      "price_per_kwh": 0.218892019,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T01:30:00Z",
+      "end_utc": "2026-12-08T01:45:00Z",
+      "start_local": "2026-12-08T02:30:00+01:00",
+      "end_local": "2026-12-08T02:45:00+01:00",
+      "price_per_mwh_eur": 236.41,
+      "price_per_kwh_eur": 0.23641,
+      "price_per_kwh": 0.218892019,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T01:45:00Z",
+      "end_utc": "2026-12-08T02:00:00Z",
+      "start_local": "2026-12-08T02:45:00+01:00",
+      "end_local": "2026-12-08T03:00:00+01:00",
+      "price_per_mwh_eur": 236.4,
+      "price_per_kwh_eur": 0.2364,
+      "price_per_kwh": 0.21888275999999998,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T02:00:00Z",
+      "end_utc": "2026-12-08T02:15:00Z",
+      "start_local": "2026-12-08T03:00:00+01:00",
+      "end_local": "2026-12-08T03:15:00+01:00",
+      "price_per_mwh_eur": 236.41,
+      "price_per_kwh_eur": 0.23641,
+      "price_per_kwh": 0.218892019,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T02:15:00Z",
+      "end_utc": "2026-12-08T02:30:00Z",
+      "start_local": "2026-12-08T03:15:00+01:00",
+      "end_local": "2026-12-08T03:30:00+01:00",
+      "price_per_mwh_eur": 236.4,
+      "price_per_kwh_eur": 0.2364,
+      "price_per_kwh": 0.21888275999999998,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T02:30:00Z",
+      "end_utc": "2026-12-08T02:45:00Z",
+      "start_local": "2026-12-08T03:30:00+01:00",
+      "end_local": "2026-12-08T03:45:00+01:00",
+      "price_per_mwh_eur": 236.4,
+      "price_per_kwh_eur": 0.2364,
+      "price_per_kwh": 0.21888275999999998,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T02:45:00Z",
+      "end_utc": "2026-12-08T03:00:00Z",
+      "start_local": "2026-12-08T03:45:00+01:00",
+      "end_local": "2026-12-08T04:00:00+01:00",
+      "price_per_mwh_eur": 236.39,
+      "price_per_kwh_eur": 0.23639,
+      "price_per_kwh": 0.21887350099999997,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T03:00:00Z",
+      "end_utc": "2026-12-08T03:15:00Z",
+      "start_local": "2026-12-08T04:00:00+01:00",
+      "end_local": "2026-12-08T04:15:00+01:00",
+      "price_per_mwh_eur": 235.28,
+      "price_per_kwh_eur": 0.23528,
+      "price_per_kwh": 0.21784575199999998,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T03:15:00Z",
+      "end_utc": "2026-12-08T03:30:00Z",
+      "start_local": "2026-12-08T04:15:00+01:00",
+      "end_local": "2026-12-08T04:30:00+01:00",
+      "price_per_mwh_eur": 236.39,
+      "price_per_kwh_eur": 0.23639,
+      "price_per_kwh": 0.21887350099999997,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T03:30:00Z",
+      "end_utc": "2026-12-08T03:45:00Z",
+      "start_local": "2026-12-08T04:30:00+01:00",
+      "end_local": "2026-12-08T04:45:00+01:00",
+      "price_per_mwh_eur": 236.39,
+      "price_per_kwh_eur": 0.23639,
+      "price_per_kwh": 0.21887350099999997,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T03:45:00Z",
+      "end_utc": "2026-12-08T04:00:00Z",
+      "start_local": "2026-12-08T04:45:00+01:00",
+      "end_local": "2026-12-08T05:00:00+01:00",
+      "price_per_mwh_eur": 236.39,
+      "price_per_kwh_eur": 0.23639,
+      "price_per_kwh": 0.21887350099999997,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T04:00:00Z",
+      "end_utc": "2026-12-08T04:15:00Z",
+      "start_local": "2026-12-08T05:00:00+01:00",
+      "end_local": "2026-12-08T05:15:00+01:00",
+      "price_per_mwh_eur": 233.04,
+      "price_per_kwh_eur": 0.23304,
+      "price_per_kwh": 0.215771736,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T04:15:00Z",
+      "end_utc": "2026-12-08T04:30:00Z",
+      "start_local": "2026-12-08T05:15:00+01:00",
+      "end_local": "2026-12-08T05:30:00+01:00",
+      "price_per_mwh_eur": 236.4,
+      "price_per_kwh_eur": 0.2364,
+      "price_per_kwh": 0.21888275999999998,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T04:30:00Z",
+      "end_utc": "2026-12-08T04:45:00Z",
+      "start_local": "2026-12-08T05:30:00+01:00",
+      "end_local": "2026-12-08T05:45:00+01:00",
+      "price_per_mwh_eur": 243.92,
+      "price_per_kwh_eur": 0.24392,
+      "price_per_kwh": 0.225845528,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T04:45:00Z",
+      "end_utc": "2026-12-08T05:00:00Z",
+      "start_local": "2026-12-08T05:45:00+01:00",
+      "end_local": "2026-12-08T06:00:00+01:00",
+      "price_per_mwh_eur": 244.1,
+      "price_per_kwh_eur": 0.24409999999999998,
+      "price_per_kwh": 0.22601218999999997,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T05:00:00Z",
+      "end_utc": "2026-12-08T05:15:00Z",
+      "start_local": "2026-12-08T06:00:00+01:00",
+      "end_local": "2026-12-08T06:15:00+01:00",
+      "price_per_mwh_eur": 237.75,
+      "price_per_kwh_eur": 0.23775,
+      "price_per_kwh": 0.22013272499999997,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T05:15:00Z",
+      "end_utc": "2026-12-08T05:30:00Z",
+      "start_local": "2026-12-08T06:15:00+01:00",
+      "end_local": "2026-12-08T06:30:00+01:00",
+      "price_per_mwh_eur": 244.1,
+      "price_per_kwh_eur": 0.24409999999999998,
+      "price_per_kwh": 0.22601218999999997,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T05:30:00Z",
+      "end_utc": "2026-12-08T05:45:00Z",
+      "start_local": "2026-12-08T06:30:00+01:00",
+      "end_local": "2026-12-08T06:45:00+01:00",
+      "price_per_mwh_eur": 246.69,
+      "price_per_kwh_eur": 0.24669,
+      "price_per_kwh": 0.22841027099999997,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T05:45:00Z",
+      "end_utc": "2026-12-08T06:00:00Z",
+      "start_local": "2026-12-08T06:45:00+01:00",
+      "end_local": "2026-12-08T07:00:00+01:00",
+      "price_per_mwh_eur": 250.47,
+      "price_per_kwh_eur": 0.25047,
+      "price_per_kwh": 0.231910173,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T06:00:00Z",
+      "end_utc": "2026-12-08T06:15:00Z",
+      "start_local": "2026-12-08T07:00:00+01:00",
+      "end_local": "2026-12-08T07:15:00+01:00",
+      "price_per_mwh_eur": 257.69,
+      "price_per_kwh_eur": 0.25769,
+      "price_per_kwh": 0.23859517099999997,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T06:15:00Z",
+      "end_utc": "2026-12-08T06:30:00Z",
+      "start_local": "2026-12-08T07:15:00+01:00",
+      "end_local": "2026-12-08T07:30:00+01:00",
+      "price_per_mwh_eur": 264.99,
+      "price_per_kwh_eur": 0.26499,
+      "price_per_kwh": 0.245354241,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T06:30:00Z",
+      "end_utc": "2026-12-08T06:45:00Z",
+      "start_local": "2026-12-08T07:30:00+01:00",
+      "end_local": "2026-12-08T07:45:00+01:00",
+      "price_per_mwh_eur": 276.82,
+      "price_per_kwh_eur": 0.27682,
+      "price_per_kwh": 0.256307638,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T06:45:00Z",
+      "end_utc": "2026-12-08T07:00:00Z",
+      "start_local": "2026-12-08T07:45:00+01:00",
+      "end_local": "2026-12-08T08:00:00+01:00",
+      "price_per_mwh_eur": 272.5,
+      "price_per_kwh_eur": 0.2725,
+      "price_per_kwh": 0.25230775,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T07:00:00Z",
+      "end_utc": "2026-12-08T07:15:00Z",
+      "start_local": "2026-12-08T08:00:00+01:00",
+      "end_local": "2026-12-08T08:15:00+01:00",
+      "price_per_mwh_eur": 281.99,
+      "price_per_kwh_eur": 0.28199,
+      "price_per_kwh": 0.261094541,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T07:15:00Z",
+      "end_utc": "2026-12-08T07:30:00Z",
+      "start_local": "2026-12-08T08:15:00+01:00",
+      "end_local": "2026-12-08T08:30:00+01:00",
+      "price_per_mwh_eur": 289.54,
+      "price_per_kwh_eur": 0.28954,
+      "price_per_kwh": 0.26808508600000003,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T07:30:00Z",
+      "end_utc": "2026-12-08T07:45:00Z",
+      "start_local": "2026-12-08T08:30:00+01:00",
+      "end_local": "2026-12-08T08:45:00+01:00",
+      "price_per_mwh_eur": 295.79,
+      "price_per_kwh_eur": 0.29579,
+      "price_per_kwh": 0.273871961,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T07:45:00Z",
+      "end_utc": "2026-12-08T08:00:00Z",
+      "start_local": "2026-12-08T08:45:00+01:00",
+      "end_local": "2026-12-08T09:00:00+01:00",
+      "price_per_mwh_eur": 298.74,
+      "price_per_kwh_eur": 0.29874,
+      "price_per_kwh": 0.27660336599999996,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T08:00:00Z",
+      "end_utc": "2026-12-08T08:15:00Z",
+      "start_local": "2026-12-08T09:00:00+01:00",
+      "end_local": "2026-12-08T09:15:00+01:00",
+      "price_per_mwh_eur": 292.89,
+      "price_per_kwh_eur": 0.29289,
+      "price_per_kwh": 0.27118685099999995,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T08:15:00Z",
+      "end_utc": "2026-12-08T08:30:00Z",
+      "start_local": "2026-12-08T09:15:00+01:00",
+      "end_local": "2026-12-08T09:30:00+01:00",
+      "price_per_mwh_eur": 296.4,
+      "price_per_kwh_eur": 0.2964,
+      "price_per_kwh": 0.27443676,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T08:30:00Z",
+      "end_utc": "2026-12-08T08:45:00Z",
+      "start_local": "2026-12-08T09:30:00+01:00",
+      "end_local": "2026-12-08T09:45:00+01:00",
+      "price_per_mwh_eur": 296.34,
+      "price_per_kwh_eur": 0.29634,
+      "price_per_kwh": 0.274381206,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T08:45:00Z",
+      "end_utc": "2026-12-08T09:00:00Z",
+      "start_local": "2026-12-08T09:45:00+01:00",
+      "end_local": "2026-12-08T10:00:00+01:00",
+      "price_per_mwh_eur": 299.0,
+      "price_per_kwh_eur": 0.299,
+      "price_per_kwh": 0.2768441,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T09:00:00Z",
+      "end_utc": "2026-12-08T09:15:00Z",
+      "start_local": "2026-12-08T10:00:00+01:00",
+      "end_local": "2026-12-08T10:15:00+01:00",
+      "price_per_mwh_eur": 299.0,
+      "price_per_kwh_eur": 0.299,
+      "price_per_kwh": 0.2768441,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T09:15:00Z",
+      "end_utc": "2026-12-08T09:30:00Z",
+      "start_local": "2026-12-08T10:15:00+01:00",
+      "end_local": "2026-12-08T10:30:00+01:00",
+      "price_per_mwh_eur": 297.28,
+      "price_per_kwh_eur": 0.29728,
+      "price_per_kwh": 0.27525155199999995,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T09:30:00Z",
+      "end_utc": "2026-12-08T09:45:00Z",
+      "start_local": "2026-12-08T10:30:00+01:00",
+      "end_local": "2026-12-08T10:45:00+01:00",
+      "price_per_mwh_eur": 296.52,
+      "price_per_kwh_eur": 0.29652,
+      "price_per_kwh": 0.274547868,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T09:45:00Z",
+      "end_utc": "2026-12-08T10:00:00Z",
+      "start_local": "2026-12-08T10:45:00+01:00",
+      "end_local": "2026-12-08T11:00:00+01:00",
+      "price_per_mwh_eur": 283.2,
+      "price_per_kwh_eur": 0.2832,
+      "price_per_kwh": 0.26221488,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T10:00:00Z",
+      "end_utc": "2026-12-08T10:15:00Z",
+      "start_local": "2026-12-08T11:00:00+01:00",
+      "end_local": "2026-12-08T11:15:00+01:00",
+      "price_per_mwh_eur": 292.9,
+      "price_per_kwh_eur": 0.2929,
+      "price_per_kwh": 0.27119611,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T10:15:00Z",
+      "end_utc": "2026-12-08T10:30:00Z",
+      "start_local": "2026-12-08T11:15:00+01:00",
+      "end_local": "2026-12-08T11:30:00+01:00",
+      "price_per_mwh_eur": 294.45,
+      "price_per_kwh_eur": 0.29445,
+      "price_per_kwh": 0.27263125499999996,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T10:30:00Z",
+      "end_utc": "2026-12-08T10:45:00Z",
+      "start_local": "2026-12-08T11:30:00+01:00",
+      "end_local": "2026-12-08T11:45:00+01:00",
+      "price_per_mwh_eur": 289.29,
+      "price_per_kwh_eur": 0.28929000000000005,
+      "price_per_kwh": 0.26785361100000005,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T10:45:00Z",
+      "end_utc": "2026-12-08T11:00:00Z",
+      "start_local": "2026-12-08T11:45:00+01:00",
+      "end_local": "2026-12-08T12:00:00+01:00",
+      "price_per_mwh_eur": 289.3,
+      "price_per_kwh_eur": 0.2893,
+      "price_per_kwh": 0.26786287,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T11:00:00Z",
+      "end_utc": "2026-12-08T11:15:00Z",
+      "start_local": "2026-12-08T12:00:00+01:00",
+      "end_local": "2026-12-08T12:15:00+01:00",
+      "price_per_mwh_eur": 292.75,
+      "price_per_kwh_eur": 0.29275,
+      "price_per_kwh": 0.271057225,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T11:15:00Z",
+      "end_utc": "2026-12-08T11:30:00Z",
+      "start_local": "2026-12-08T12:15:00+01:00",
+      "end_local": "2026-12-08T12:30:00+01:00",
+      "price_per_mwh_eur": 294.22,
+      "price_per_kwh_eur": 0.29422000000000004,
+      "price_per_kwh": 0.272418298,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T11:30:00Z",
+      "end_utc": "2026-12-08T11:45:00Z",
+      "start_local": "2026-12-08T12:30:00+01:00",
+      "end_local": "2026-12-08T12:45:00+01:00",
+      "price_per_mwh_eur": 293.36,
+      "price_per_kwh_eur": 0.29336,
+      "price_per_kwh": 0.271622024,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T11:45:00Z",
+      "end_utc": "2026-12-08T12:00:00Z",
+      "start_local": "2026-12-08T12:45:00+01:00",
+      "end_local": "2026-12-08T13:00:00+01:00",
+      "price_per_mwh_eur": 286.22,
+      "price_per_kwh_eur": 0.28622000000000003,
+      "price_per_kwh": 0.265011098,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T12:00:00Z",
+      "end_utc": "2026-12-08T12:15:00Z",
+      "start_local": "2026-12-08T13:00:00+01:00",
+      "end_local": "2026-12-08T13:15:00+01:00",
+      "price_per_mwh_eur": 299.0,
+      "price_per_kwh_eur": 0.299,
+      "price_per_kwh": 0.2768441,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T12:15:00Z",
+      "end_utc": "2026-12-08T12:30:00Z",
+      "start_local": "2026-12-08T13:15:00+01:00",
+      "end_local": "2026-12-08T13:30:00+01:00",
+      "price_per_mwh_eur": 300.33,
+      "price_per_kwh_eur": 0.30033,
+      "price_per_kwh": 0.278075547,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T12:30:00Z",
+      "end_utc": "2026-12-08T12:45:00Z",
+      "start_local": "2026-12-08T13:30:00+01:00",
+      "end_local": "2026-12-08T13:45:00+01:00",
+      "price_per_mwh_eur": 301.67,
+      "price_per_kwh_eur": 0.30167,
+      "price_per_kwh": 0.27931625299999996,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T12:45:00Z",
+      "end_utc": "2026-12-08T13:00:00Z",
+      "start_local": "2026-12-08T13:45:00+01:00",
+      "end_local": "2026-12-08T14:00:00+01:00",
+      "price_per_mwh_eur": 299.0,
+      "price_per_kwh_eur": 0.299,
+      "price_per_kwh": 0.2768441,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T13:00:00Z",
+      "end_utc": "2026-12-08T13:15:00Z",
+      "start_local": "2026-12-08T14:00:00+01:00",
+      "end_local": "2026-12-08T14:15:00+01:00",
+      "price_per_mwh_eur": 303.74,
+      "price_per_kwh_eur": 0.30374,
+      "price_per_kwh": 0.28123286599999997,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T13:15:00Z",
+      "end_utc": "2026-12-08T13:30:00Z",
+      "start_local": "2026-12-08T14:15:00+01:00",
+      "end_local": "2026-12-08T14:30:00+01:00",
+      "price_per_mwh_eur": 306.36,
+      "price_per_kwh_eur": 0.30636,
+      "price_per_kwh": 0.28365872400000003,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T13:30:00Z",
+      "end_utc": "2026-12-08T13:45:00Z",
+      "start_local": "2026-12-08T14:30:00+01:00",
+      "end_local": "2026-12-08T14:45:00+01:00",
+      "price_per_mwh_eur": 316.48,
+      "price_per_kwh_eur": 0.31648000000000004,
+      "price_per_kwh": 0.293028832,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T13:45:00Z",
+      "end_utc": "2026-12-08T14:00:00Z",
+      "start_local": "2026-12-08T14:45:00+01:00",
+      "end_local": "2026-12-08T15:00:00+01:00",
+      "price_per_mwh_eur": 319.96,
+      "price_per_kwh_eur": 0.31995999999999997,
+      "price_per_kwh": 0.29625096399999995,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T14:00:00Z",
+      "end_utc": "2026-12-08T14:15:00Z",
+      "start_local": "2026-12-08T15:00:00+01:00",
+      "end_local": "2026-12-08T15:15:00+01:00",
+      "price_per_mwh_eur": 310.0,
+      "price_per_kwh_eur": 0.31,
+      "price_per_kwh": 0.287029,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T14:15:00Z",
+      "end_utc": "2026-12-08T14:30:00Z",
+      "start_local": "2026-12-08T15:15:00+01:00",
+      "end_local": "2026-12-08T15:30:00+01:00",
+      "price_per_mwh_eur": 309.78,
+      "price_per_kwh_eur": 0.30978,
+      "price_per_kwh": 0.286825302,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T14:30:00Z",
+      "end_utc": "2026-12-08T14:45:00Z",
+      "start_local": "2026-12-08T15:30:00+01:00",
+      "end_local": "2026-12-08T15:45:00+01:00",
+      "price_per_mwh_eur": 319.03,
+      "price_per_kwh_eur": 0.31903,
+      "price_per_kwh": 0.29538987699999997,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T14:45:00Z",
+      "end_utc": "2026-12-08T15:00:00Z",
+      "start_local": "2026-12-08T15:45:00+01:00",
+      "end_local": "2026-12-08T16:00:00+01:00",
+      "price_per_mwh_eur": 331.43,
+      "price_per_kwh_eur": 0.33143,
+      "price_per_kwh": 0.30687103699999996,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T15:00:00Z",
+      "end_utc": "2026-12-08T15:15:00Z",
+      "start_local": "2026-12-08T16:00:00+01:00",
+      "end_local": "2026-12-08T16:15:00+01:00",
+      "price_per_mwh_eur": 308.31,
+      "price_per_kwh_eur": 0.30831000000000003,
+      "price_per_kwh": 0.285464229,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T15:15:00Z",
+      "end_utc": "2026-12-08T15:30:00Z",
+      "start_local": "2026-12-08T16:15:00+01:00",
+      "end_local": "2026-12-08T16:30:00+01:00",
+      "price_per_mwh_eur": 310.07,
+      "price_per_kwh_eur": 0.31007,
+      "price_per_kwh": 0.287093813,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T15:30:00Z",
+      "end_utc": "2026-12-08T15:45:00Z",
+      "start_local": "2026-12-08T16:30:00+01:00",
+      "end_local": "2026-12-08T16:45:00+01:00",
+      "price_per_mwh_eur": 341.35,
+      "price_per_kwh_eur": 0.34135000000000004,
+      "price_per_kwh": 0.316055965,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T15:45:00Z",
+      "end_utc": "2026-12-08T16:00:00Z",
+      "start_local": "2026-12-08T16:45:00+01:00",
+      "end_local": "2026-12-08T17:00:00+01:00",
+      "price_per_mwh_eur": 369.12,
+      "price_per_kwh_eur": 0.36912,
+      "price_per_kwh": 0.34176820799999996,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T16:00:00Z",
+      "end_utc": "2026-12-08T16:15:00Z",
+      "start_local": "2026-12-08T17:00:00+01:00",
+      "end_local": "2026-12-08T17:15:00+01:00",
+      "price_per_mwh_eur": 304.62,
+      "price_per_kwh_eur": 0.30462,
+      "price_per_kwh": 0.282047658,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T16:15:00Z",
+      "end_utc": "2026-12-08T16:30:00Z",
+      "start_local": "2026-12-08T17:15:00+01:00",
+      "end_local": "2026-12-08T17:30:00+01:00",
+      "price_per_mwh_eur": 299.0,
+      "price_per_kwh_eur": 0.299,
+      "price_per_kwh": 0.2768441,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T16:30:00Z",
+      "end_utc": "2026-12-08T16:45:00Z",
+      "start_local": "2026-12-08T17:30:00+01:00",
+      "end_local": "2026-12-08T17:45:00+01:00",
+      "price_per_mwh_eur": 307.97,
+      "price_per_kwh_eur": 0.30797,
+      "price_per_kwh": 0.285149423,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T16:45:00Z",
+      "end_utc": "2026-12-08T17:00:00Z",
+      "start_local": "2026-12-08T17:45:00+01:00",
+      "end_local": "2026-12-08T18:00:00+01:00",
+      "price_per_mwh_eur": 308.81,
+      "price_per_kwh_eur": 0.30881000000000003,
+      "price_per_kwh": 0.28592717900000003,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T17:00:00Z",
+      "end_utc": "2026-12-08T17:15:00Z",
+      "start_local": "2026-12-08T18:00:00+01:00",
+      "end_local": "2026-12-08T18:15:00+01:00",
+      "price_per_mwh_eur": 323.65,
+      "price_per_kwh_eur": 0.32365,
+      "price_per_kwh": 0.299667535,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T17:15:00Z",
+      "end_utc": "2026-12-08T17:30:00Z",
+      "start_local": "2026-12-08T18:15:00+01:00",
+      "end_local": "2026-12-08T18:30:00+01:00",
+      "price_per_mwh_eur": 313.69,
+      "price_per_kwh_eur": 0.31369,
+      "price_per_kwh": 0.290445571,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T17:30:00Z",
+      "end_utc": "2026-12-08T17:45:00Z",
+      "start_local": "2026-12-08T18:30:00+01:00",
+      "end_local": "2026-12-08T18:45:00+01:00",
+      "price_per_mwh_eur": 310.59,
+      "price_per_kwh_eur": 0.31059,
+      "price_per_kwh": 0.28757528099999996,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T17:45:00Z",
+      "end_utc": "2026-12-08T18:00:00Z",
+      "start_local": "2026-12-08T18:45:00+01:00",
+      "end_local": "2026-12-08T19:00:00+01:00",
+      "price_per_mwh_eur": 310.07,
+      "price_per_kwh_eur": 0.31007,
+      "price_per_kwh": 0.287093813,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T18:00:00Z",
+      "end_utc": "2026-12-08T18:15:00Z",
+      "start_local": "2026-12-08T19:00:00+01:00",
+      "end_local": "2026-12-08T19:15:00+01:00",
+      "price_per_mwh_eur": 319.07,
+      "price_per_kwh_eur": 0.31907,
+      "price_per_kwh": 0.295426913,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T18:15:00Z",
+      "end_utc": "2026-12-08T18:30:00Z",
+      "start_local": "2026-12-08T19:15:00+01:00",
+      "end_local": "2026-12-08T19:30:00+01:00",
+      "price_per_mwh_eur": 311.09,
+      "price_per_kwh_eur": 0.31109,
+      "price_per_kwh": 0.288038231,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T18:30:00Z",
+      "end_utc": "2026-12-08T18:45:00Z",
+      "start_local": "2026-12-08T19:30:00+01:00",
+      "end_local": "2026-12-08T19:45:00+01:00",
+      "price_per_mwh_eur": 310.09,
+      "price_per_kwh_eur": 0.31009,
+      "price_per_kwh": 0.28711233099999994,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T18:45:00Z",
+      "end_utc": "2026-12-08T19:00:00Z",
+      "start_local": "2026-12-08T19:45:00+01:00",
+      "end_local": "2026-12-08T20:00:00+01:00",
+      "price_per_mwh_eur": 300.47,
+      "price_per_kwh_eur": 0.30047,
+      "price_per_kwh": 0.278205173,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T19:00:00Z",
+      "end_utc": "2026-12-08T19:15:00Z",
+      "start_local": "2026-12-08T20:00:00+01:00",
+      "end_local": "2026-12-08T20:15:00+01:00",
+      "price_per_mwh_eur": 299.0,
+      "price_per_kwh_eur": 0.299,
+      "price_per_kwh": 0.2768441,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T19:15:00Z",
+      "end_utc": "2026-12-08T19:30:00Z",
+      "start_local": "2026-12-08T20:15:00+01:00",
+      "end_local": "2026-12-08T20:30:00+01:00",
+      "price_per_mwh_eur": 289.94,
+      "price_per_kwh_eur": 0.28994,
+      "price_per_kwh": 0.268455446,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T19:30:00Z",
+      "end_utc": "2026-12-08T19:45:00Z",
+      "start_local": "2026-12-08T20:30:00+01:00",
+      "end_local": "2026-12-08T20:45:00+01:00",
+      "price_per_mwh_eur": 279.94,
+      "price_per_kwh_eur": 0.27994,
+      "price_per_kwh": 0.259196446,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T19:45:00Z",
+      "end_utc": "2026-12-08T20:00:00Z",
+      "start_local": "2026-12-08T20:45:00+01:00",
+      "end_local": "2026-12-08T21:00:00+01:00",
+      "price_per_mwh_eur": 269.04,
+      "price_per_kwh_eur": 0.26904,
+      "price_per_kwh": 0.24910413599999998,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T20:00:00Z",
+      "end_utc": "2026-12-08T20:15:00Z",
+      "start_local": "2026-12-08T21:00:00+01:00",
+      "end_local": "2026-12-08T21:15:00+01:00",
+      "price_per_mwh_eur": 262.99,
+      "price_per_kwh_eur": 0.26299,
+      "price_per_kwh": 0.243502441,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T20:15:00Z",
+      "end_utc": "2026-12-08T20:30:00Z",
+      "start_local": "2026-12-08T21:15:00+01:00",
+      "end_local": "2026-12-08T21:30:00+01:00",
+      "price_per_mwh_eur": 248.8,
+      "price_per_kwh_eur": 0.24880000000000002,
+      "price_per_kwh": 0.23036392,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T20:30:00Z",
+      "end_utc": "2026-12-08T20:45:00Z",
+      "start_local": "2026-12-08T21:30:00+01:00",
+      "end_local": "2026-12-08T21:45:00+01:00",
+      "price_per_mwh_eur": 244.5,
+      "price_per_kwh_eur": 0.2445,
+      "price_per_kwh": 0.22638255,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T20:45:00Z",
+      "end_utc": "2026-12-08T21:00:00Z",
+      "start_local": "2026-12-08T21:45:00+01:00",
+      "end_local": "2026-12-08T22:00:00+01:00",
+      "price_per_mwh_eur": 243.71,
+      "price_per_kwh_eur": 0.24371,
+      "price_per_kwh": 0.225651089,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T21:00:00Z",
+      "end_utc": "2026-12-08T21:15:00Z",
+      "start_local": "2026-12-08T22:00:00+01:00",
+      "end_local": "2026-12-08T22:15:00+01:00",
+      "price_per_mwh_eur": 246.7,
+      "price_per_kwh_eur": 0.24669999999999997,
+      "price_per_kwh": 0.22841952999999995,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T21:15:00Z",
+      "end_utc": "2026-12-08T21:30:00Z",
+      "start_local": "2026-12-08T22:15:00+01:00",
+      "end_local": "2026-12-08T22:30:00+01:00",
+      "price_per_mwh_eur": 246.42,
+      "price_per_kwh_eur": 0.24642,
+      "price_per_kwh": 0.228160278,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T21:30:00Z",
+      "end_utc": "2026-12-08T21:45:00Z",
+      "start_local": "2026-12-08T22:30:00+01:00",
+      "end_local": "2026-12-08T22:45:00+01:00",
+      "price_per_mwh_eur": 244.3,
+      "price_per_kwh_eur": 0.24430000000000002,
+      "price_per_kwh": 0.22619737,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T21:45:00Z",
+      "end_utc": "2026-12-08T22:00:00Z",
+      "start_local": "2026-12-08T22:45:00+01:00",
+      "end_local": "2026-12-08T23:00:00+01:00",
+      "price_per_mwh_eur": 242.58,
+      "price_per_kwh_eur": 0.24258000000000002,
+      "price_per_kwh": 0.224604822,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T22:00:00Z",
+      "end_utc": "2026-12-08T22:15:00Z",
+      "start_local": "2026-12-08T23:00:00+01:00",
+      "end_local": "2026-12-08T23:15:00+01:00",
+      "price_per_mwh_eur": 241.01,
+      "price_per_kwh_eur": 0.24101,
+      "price_per_kwh": 0.223151159,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T22:15:00Z",
+      "end_utc": "2026-12-08T22:30:00Z",
+      "start_local": "2026-12-08T23:15:00+01:00",
+      "end_local": "2026-12-08T23:30:00+01:00",
+      "price_per_mwh_eur": 236.4,
+      "price_per_kwh_eur": 0.2364,
+      "price_per_kwh": 0.21888275999999998,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T22:30:00Z",
+      "end_utc": "2026-12-08T22:45:00Z",
+      "start_local": "2026-12-08T23:30:00+01:00",
+      "end_local": "2026-12-08T23:45:00+01:00",
+      "price_per_mwh_eur": 228.25,
+      "price_per_kwh_eur": 0.22825,
+      "price_per_kwh": 0.211336675,
+      "currency": "CHF"
+    },
+    {
+      "start_utc": "2026-12-08T22:45:00Z",
+      "end_utc": "2026-12-08T23:00:00Z",
+      "start_local": "2026-12-08T23:45:00+01:00",
+      "end_local": "2026-12-09T00:00:00+01:00",
+      "price_per_mwh_eur": 207.62,
+      "price_per_kwh_eur": 0.20762,
+      "price_per_kwh": 0.192235358,
       "currency": "CHF"
     }
   ],
@@ -1944,973 +1944,13 @@
       "eic_code": "10YCH-SWISSGRIDZ",
       "prices": [
         {
-          "start_utc": "2026-12-05T23:00:00Z",
-          "end_utc": "2026-12-05T23:15:00Z",
-          "start_local": "2026-12-06T00:00:00+01:00",
-          "end_local": "2026-12-06T00:15:00+01:00",
-          "price_per_mwh_eur": 249.29,
-          "price_per_kwh_eur": 0.24928999999999998,
-          "price_per_kwh": 0.22992016699999998,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-05T23:15:00Z",
-          "end_utc": "2026-12-05T23:30:00Z",
-          "start_local": "2026-12-06T00:15:00+01:00",
-          "end_local": "2026-12-06T00:30:00+01:00",
-          "price_per_mwh_eur": 244.49,
-          "price_per_kwh_eur": 0.24449,
-          "price_per_kwh": 0.22549312700000002,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-05T23:30:00Z",
-          "end_utc": "2026-12-05T23:45:00Z",
-          "start_local": "2026-12-06T00:30:00+01:00",
-          "end_local": "2026-12-06T00:45:00+01:00",
-          "price_per_mwh_eur": 240.81,
-          "price_per_kwh_eur": 0.24081,
-          "price_per_kwh": 0.22209906299999999,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-05T23:45:00Z",
-          "end_utc": "2026-12-06T00:00:00Z",
-          "start_local": "2026-12-06T00:45:00+01:00",
-          "end_local": "2026-12-06T01:00:00+01:00",
-          "price_per_mwh_eur": 236.12,
-          "price_per_kwh_eur": 0.23612,
-          "price_per_kwh": 0.217773476,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T00:00:00Z",
-          "end_utc": "2026-12-06T00:15:00Z",
-          "start_local": "2026-12-06T01:00:00+01:00",
-          "end_local": "2026-12-06T01:15:00+01:00",
-          "price_per_mwh_eur": 241.58,
-          "price_per_kwh_eur": 0.24158000000000002,
-          "price_per_kwh": 0.22280923400000002,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T00:15:00Z",
-          "end_utc": "2026-12-06T00:30:00Z",
-          "start_local": "2026-12-06T01:15:00+01:00",
-          "end_local": "2026-12-06T01:30:00+01:00",
-          "price_per_mwh_eur": 237.98,
-          "price_per_kwh_eur": 0.23798,
-          "price_per_kwh": 0.21948895399999999,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T00:30:00Z",
-          "end_utc": "2026-12-06T00:45:00Z",
-          "start_local": "2026-12-06T01:30:00+01:00",
-          "end_local": "2026-12-06T01:45:00+01:00",
-          "price_per_mwh_eur": 236.99,
-          "price_per_kwh_eur": 0.23699,
-          "price_per_kwh": 0.218575877,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T00:45:00Z",
-          "end_utc": "2026-12-06T01:00:00Z",
-          "start_local": "2026-12-06T01:45:00+01:00",
-          "end_local": "2026-12-06T02:00:00+01:00",
-          "price_per_mwh_eur": 231.45,
-          "price_per_kwh_eur": 0.23145,
-          "price_per_kwh": 0.21346633499999998,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T01:00:00Z",
-          "end_utc": "2026-12-06T01:15:00Z",
-          "start_local": "2026-12-06T02:00:00+01:00",
-          "end_local": "2026-12-06T02:15:00+01:00",
-          "price_per_mwh_eur": 236.71,
-          "price_per_kwh_eur": 0.23671,
-          "price_per_kwh": 0.218317633,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T01:15:00Z",
-          "end_utc": "2026-12-06T01:30:00Z",
-          "start_local": "2026-12-06T02:15:00+01:00",
-          "end_local": "2026-12-06T02:30:00+01:00",
-          "price_per_mwh_eur": 234.75,
-          "price_per_kwh_eur": 0.23475,
-          "price_per_kwh": 0.216509925,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T01:30:00Z",
-          "end_utc": "2026-12-06T01:45:00Z",
-          "start_local": "2026-12-06T02:30:00+01:00",
-          "end_local": "2026-12-06T02:45:00+01:00",
-          "price_per_mwh_eur": 232.87,
-          "price_per_kwh_eur": 0.23287,
-          "price_per_kwh": 0.214776001,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T01:45:00Z",
-          "end_utc": "2026-12-06T02:00:00Z",
-          "start_local": "2026-12-06T02:45:00+01:00",
-          "end_local": "2026-12-06T03:00:00+01:00",
-          "price_per_mwh_eur": 232.28,
-          "price_per_kwh_eur": 0.23228000000000001,
-          "price_per_kwh": 0.214231844,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T02:00:00Z",
-          "end_utc": "2026-12-06T02:15:00Z",
-          "start_local": "2026-12-06T03:00:00+01:00",
-          "end_local": "2026-12-06T03:15:00+01:00",
-          "price_per_mwh_eur": 228.43,
-          "price_per_kwh_eur": 0.22843,
-          "price_per_kwh": 0.21068098899999999,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T02:15:00Z",
-          "end_utc": "2026-12-06T02:30:00Z",
-          "start_local": "2026-12-06T03:15:00+01:00",
-          "end_local": "2026-12-06T03:30:00+01:00",
-          "price_per_mwh_eur": 230.56,
-          "price_per_kwh_eur": 0.23056000000000001,
-          "price_per_kwh": 0.21264548800000002,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T02:30:00Z",
-          "end_utc": "2026-12-06T02:45:00Z",
-          "start_local": "2026-12-06T03:30:00+01:00",
-          "end_local": "2026-12-06T03:45:00+01:00",
-          "price_per_mwh_eur": 227.72,
-          "price_per_kwh_eur": 0.22772,
-          "price_per_kwh": 0.21002615600000002,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T02:45:00Z",
-          "end_utc": "2026-12-06T03:00:00Z",
-          "start_local": "2026-12-06T03:45:00+01:00",
-          "end_local": "2026-12-06T04:00:00+01:00",
-          "price_per_mwh_eur": 227.94,
-          "price_per_kwh_eur": 0.22794,
-          "price_per_kwh": 0.210229062,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T03:00:00Z",
-          "end_utc": "2026-12-06T03:15:00Z",
-          "start_local": "2026-12-06T04:00:00+01:00",
-          "end_local": "2026-12-06T04:15:00+01:00",
-          "price_per_mwh_eur": 225.64,
-          "price_per_kwh_eur": 0.22563999999999998,
-          "price_per_kwh": 0.208107772,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T03:15:00Z",
-          "end_utc": "2026-12-06T03:30:00Z",
-          "start_local": "2026-12-06T04:15:00+01:00",
-          "end_local": "2026-12-06T04:30:00+01:00",
-          "price_per_mwh_eur": 226.28,
-          "price_per_kwh_eur": 0.22628,
-          "price_per_kwh": 0.208698044,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T03:30:00Z",
-          "end_utc": "2026-12-06T03:45:00Z",
-          "start_local": "2026-12-06T04:30:00+01:00",
-          "end_local": "2026-12-06T04:45:00+01:00",
-          "price_per_mwh_eur": 227.19,
-          "price_per_kwh_eur": 0.22719,
-          "price_per_kwh": 0.20953733700000002,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T03:45:00Z",
-          "end_utc": "2026-12-06T04:00:00Z",
-          "start_local": "2026-12-06T04:45:00+01:00",
-          "end_local": "2026-12-06T05:00:00+01:00",
-          "price_per_mwh_eur": 227.77,
-          "price_per_kwh_eur": 0.22777,
-          "price_per_kwh": 0.210072271,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T04:00:00Z",
-          "end_utc": "2026-12-06T04:15:00Z",
-          "start_local": "2026-12-06T05:00:00+01:00",
-          "end_local": "2026-12-06T05:15:00+01:00",
-          "price_per_mwh_eur": 229.89,
-          "price_per_kwh_eur": 0.22988999999999998,
-          "price_per_kwh": 0.21202754699999998,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T04:15:00Z",
-          "end_utc": "2026-12-06T04:30:00Z",
-          "start_local": "2026-12-06T05:15:00+01:00",
-          "end_local": "2026-12-06T05:30:00+01:00",
-          "price_per_mwh_eur": 227.21,
-          "price_per_kwh_eur": 0.22721,
-          "price_per_kwh": 0.209555783,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T04:30:00Z",
-          "end_utc": "2026-12-06T04:45:00Z",
-          "start_local": "2026-12-06T05:30:00+01:00",
-          "end_local": "2026-12-06T05:45:00+01:00",
-          "price_per_mwh_eur": 227.22,
-          "price_per_kwh_eur": 0.22722,
-          "price_per_kwh": 0.209565006,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T04:45:00Z",
-          "end_utc": "2026-12-06T05:00:00Z",
-          "start_local": "2026-12-06T05:45:00+01:00",
-          "end_local": "2026-12-06T06:00:00+01:00",
-          "price_per_mwh_eur": 224.36,
-          "price_per_kwh_eur": 0.22436,
-          "price_per_kwh": 0.20692722800000002,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T05:00:00Z",
-          "end_utc": "2026-12-06T05:15:00Z",
-          "start_local": "2026-12-06T06:00:00+01:00",
-          "end_local": "2026-12-06T06:15:00+01:00",
-          "price_per_mwh_eur": 230.52,
-          "price_per_kwh_eur": 0.23052,
-          "price_per_kwh": 0.212608596,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T05:15:00Z",
-          "end_utc": "2026-12-06T05:30:00Z",
-          "start_local": "2026-12-06T06:15:00+01:00",
-          "end_local": "2026-12-06T06:30:00+01:00",
-          "price_per_mwh_eur": 228.8,
-          "price_per_kwh_eur": 0.2288,
-          "price_per_kwh": 0.21102224,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T05:30:00Z",
-          "end_utc": "2026-12-06T05:45:00Z",
-          "start_local": "2026-12-06T06:30:00+01:00",
-          "end_local": "2026-12-06T06:45:00+01:00",
-          "price_per_mwh_eur": 230.36,
-          "price_per_kwh_eur": 0.23036,
-          "price_per_kwh": 0.21246102800000002,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T05:45:00Z",
-          "end_utc": "2026-12-06T06:00:00Z",
-          "start_local": "2026-12-06T06:45:00+01:00",
-          "end_local": "2026-12-06T07:00:00+01:00",
-          "price_per_mwh_eur": 228.63,
-          "price_per_kwh_eur": 0.22863,
-          "price_per_kwh": 0.210865449,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T06:00:00Z",
-          "end_utc": "2026-12-06T06:15:00Z",
-          "start_local": "2026-12-06T07:00:00+01:00",
-          "end_local": "2026-12-06T07:15:00+01:00",
-          "price_per_mwh_eur": 226.51,
-          "price_per_kwh_eur": 0.22651,
-          "price_per_kwh": 0.208910173,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T06:15:00Z",
-          "end_utc": "2026-12-06T06:30:00Z",
-          "start_local": "2026-12-06T07:15:00+01:00",
-          "end_local": "2026-12-06T07:30:00+01:00",
-          "price_per_mwh_eur": 232.39,
-          "price_per_kwh_eur": 0.23238999999999999,
-          "price_per_kwh": 0.21433329699999998,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T06:30:00Z",
-          "end_utc": "2026-12-06T06:45:00Z",
-          "start_local": "2026-12-06T07:30:00+01:00",
-          "end_local": "2026-12-06T07:45:00+01:00",
-          "price_per_mwh_eur": 236.99,
-          "price_per_kwh_eur": 0.23699,
-          "price_per_kwh": 0.218575877,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T06:45:00Z",
-          "end_utc": "2026-12-06T07:00:00Z",
-          "start_local": "2026-12-06T07:45:00+01:00",
-          "end_local": "2026-12-06T08:00:00+01:00",
-          "price_per_mwh_eur": 237.0,
-          "price_per_kwh_eur": 0.237,
-          "price_per_kwh": 0.2185851,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T07:00:00Z",
-          "end_utc": "2026-12-06T07:15:00Z",
-          "start_local": "2026-12-06T08:00:00+01:00",
-          "end_local": "2026-12-06T08:15:00+01:00",
-          "price_per_mwh_eur": 237.0,
-          "price_per_kwh_eur": 0.237,
-          "price_per_kwh": 0.2185851,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T07:15:00Z",
-          "end_utc": "2026-12-06T07:30:00Z",
-          "start_local": "2026-12-06T08:15:00+01:00",
-          "end_local": "2026-12-06T08:30:00+01:00",
-          "price_per_mwh_eur": 238.62,
-          "price_per_kwh_eur": 0.23862,
-          "price_per_kwh": 0.220079226,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T07:30:00Z",
-          "end_utc": "2026-12-06T07:45:00Z",
-          "start_local": "2026-12-06T08:30:00+01:00",
-          "end_local": "2026-12-06T08:45:00+01:00",
-          "price_per_mwh_eur": 242.86,
-          "price_per_kwh_eur": 0.24286000000000002,
-          "price_per_kwh": 0.22398977800000003,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T07:45:00Z",
-          "end_utc": "2026-12-06T08:00:00Z",
-          "start_local": "2026-12-06T08:45:00+01:00",
-          "end_local": "2026-12-06T09:00:00+01:00",
-          "price_per_mwh_eur": 241.52,
-          "price_per_kwh_eur": 0.24152,
-          "price_per_kwh": 0.222753896,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T08:00:00Z",
-          "end_utc": "2026-12-06T08:15:00Z",
-          "start_local": "2026-12-06T09:00:00+01:00",
-          "end_local": "2026-12-06T09:15:00+01:00",
-          "price_per_mwh_eur": 244.49,
-          "price_per_kwh_eur": 0.24449,
-          "price_per_kwh": 0.22549312700000002,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T08:15:00Z",
-          "end_utc": "2026-12-06T08:30:00Z",
-          "start_local": "2026-12-06T09:15:00+01:00",
-          "end_local": "2026-12-06T09:30:00+01:00",
-          "price_per_mwh_eur": 242.32,
-          "price_per_kwh_eur": 0.24231999999999998,
-          "price_per_kwh": 0.223491736,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T08:30:00Z",
-          "end_utc": "2026-12-06T08:45:00Z",
-          "start_local": "2026-12-06T09:30:00+01:00",
-          "end_local": "2026-12-06T09:45:00+01:00",
-          "price_per_mwh_eur": 240.25,
-          "price_per_kwh_eur": 0.24025,
-          "price_per_kwh": 0.221582575,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T08:45:00Z",
-          "end_utc": "2026-12-06T09:00:00Z",
-          "start_local": "2026-12-06T09:45:00+01:00",
-          "end_local": "2026-12-06T10:00:00+01:00",
-          "price_per_mwh_eur": 236.94,
-          "price_per_kwh_eur": 0.23693999999999998,
-          "price_per_kwh": 0.218529762,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T09:00:00Z",
-          "end_utc": "2026-12-06T09:15:00Z",
-          "start_local": "2026-12-06T10:00:00+01:00",
-          "end_local": "2026-12-06T10:15:00+01:00",
-          "price_per_mwh_eur": 246.9,
-          "price_per_kwh_eur": 0.2469,
-          "price_per_kwh": 0.22771587000000001,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T09:15:00Z",
-          "end_utc": "2026-12-06T09:30:00Z",
-          "start_local": "2026-12-06T10:15:00+01:00",
-          "end_local": "2026-12-06T10:30:00+01:00",
-          "price_per_mwh_eur": 244.49,
-          "price_per_kwh_eur": 0.24449,
-          "price_per_kwh": 0.22549312700000002,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T09:30:00Z",
-          "end_utc": "2026-12-06T09:45:00Z",
-          "start_local": "2026-12-06T10:30:00+01:00",
-          "end_local": "2026-12-06T10:45:00+01:00",
-          "price_per_mwh_eur": 243.74,
-          "price_per_kwh_eur": 0.24374,
-          "price_per_kwh": 0.224801402,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T09:45:00Z",
-          "end_utc": "2026-12-06T10:00:00Z",
-          "start_local": "2026-12-06T10:45:00+01:00",
-          "end_local": "2026-12-06T11:00:00+01:00",
-          "price_per_mwh_eur": 239.05,
-          "price_per_kwh_eur": 0.23905,
-          "price_per_kwh": 0.22047581500000002,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T10:00:00Z",
-          "end_utc": "2026-12-06T10:15:00Z",
-          "start_local": "2026-12-06T11:00:00+01:00",
-          "end_local": "2026-12-06T11:15:00+01:00",
-          "price_per_mwh_eur": 246.89,
-          "price_per_kwh_eur": 0.24689,
-          "price_per_kwh": 0.227706647,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T10:15:00Z",
-          "end_utc": "2026-12-06T10:30:00Z",
-          "start_local": "2026-12-06T11:15:00+01:00",
-          "end_local": "2026-12-06T11:30:00+01:00",
-          "price_per_mwh_eur": 244.5,
-          "price_per_kwh_eur": 0.2445,
-          "price_per_kwh": 0.22550235,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T10:30:00Z",
-          "end_utc": "2026-12-06T10:45:00Z",
-          "start_local": "2026-12-06T11:30:00+01:00",
-          "end_local": "2026-12-06T11:45:00+01:00",
-          "price_per_mwh_eur": 245.19,
-          "price_per_kwh_eur": 0.24519,
-          "price_per_kwh": 0.226138737,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T10:45:00Z",
-          "end_utc": "2026-12-06T11:00:00Z",
-          "start_local": "2026-12-06T11:45:00+01:00",
-          "end_local": "2026-12-06T12:00:00+01:00",
-          "price_per_mwh_eur": 244.38,
-          "price_per_kwh_eur": 0.24438,
-          "price_per_kwh": 0.225391674,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T11:00:00Z",
-          "end_utc": "2026-12-06T11:15:00Z",
-          "start_local": "2026-12-06T12:00:00+01:00",
-          "end_local": "2026-12-06T12:15:00+01:00",
-          "price_per_mwh_eur": 246.48,
-          "price_per_kwh_eur": 0.24647999999999998,
-          "price_per_kwh": 0.227328504,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T11:15:00Z",
-          "end_utc": "2026-12-06T11:30:00Z",
-          "start_local": "2026-12-06T12:15:00+01:00",
-          "end_local": "2026-12-06T12:30:00+01:00",
-          "price_per_mwh_eur": 244.49,
-          "price_per_kwh_eur": 0.24449,
-          "price_per_kwh": 0.22549312700000002,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T11:30:00Z",
-          "end_utc": "2026-12-06T11:45:00Z",
-          "start_local": "2026-12-06T12:30:00+01:00",
-          "end_local": "2026-12-06T12:45:00+01:00",
-          "price_per_mwh_eur": 244.35,
-          "price_per_kwh_eur": 0.24434999999999998,
-          "price_per_kwh": 0.22536400499999998,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T11:45:00Z",
-          "end_utc": "2026-12-06T12:00:00Z",
-          "start_local": "2026-12-06T12:45:00+01:00",
-          "end_local": "2026-12-06T13:00:00+01:00",
-          "price_per_mwh_eur": 236.99,
-          "price_per_kwh_eur": 0.23699,
-          "price_per_kwh": 0.218575877,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T12:00:00Z",
-          "end_utc": "2026-12-06T12:15:00Z",
-          "start_local": "2026-12-06T13:00:00+01:00",
-          "end_local": "2026-12-06T13:15:00+01:00",
-          "price_per_mwh_eur": 239.59,
-          "price_per_kwh_eur": 0.23959,
-          "price_per_kwh": 0.220973857,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T12:15:00Z",
-          "end_utc": "2026-12-06T12:30:00Z",
-          "start_local": "2026-12-06T13:15:00+01:00",
-          "end_local": "2026-12-06T13:30:00+01:00",
-          "price_per_mwh_eur": 240.85,
-          "price_per_kwh_eur": 0.24084999999999998,
-          "price_per_kwh": 0.222135955,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T12:30:00Z",
-          "end_utc": "2026-12-06T12:45:00Z",
-          "start_local": "2026-12-06T13:30:00+01:00",
-          "end_local": "2026-12-06T13:45:00+01:00",
-          "price_per_mwh_eur": 244.49,
-          "price_per_kwh_eur": 0.24449,
-          "price_per_kwh": 0.22549312700000002,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T12:45:00Z",
-          "end_utc": "2026-12-06T13:00:00Z",
-          "start_local": "2026-12-06T13:45:00+01:00",
-          "end_local": "2026-12-06T14:00:00+01:00",
-          "price_per_mwh_eur": 246.9,
-          "price_per_kwh_eur": 0.2469,
-          "price_per_kwh": 0.22771587000000001,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T13:00:00Z",
-          "end_utc": "2026-12-06T13:15:00Z",
-          "start_local": "2026-12-06T14:00:00+01:00",
-          "end_local": "2026-12-06T14:15:00+01:00",
-          "price_per_mwh_eur": 244.5,
-          "price_per_kwh_eur": 0.2445,
-          "price_per_kwh": 0.22550235,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T13:15:00Z",
-          "end_utc": "2026-12-06T13:30:00Z",
-          "start_local": "2026-12-06T14:15:00+01:00",
-          "end_local": "2026-12-06T14:30:00+01:00",
-          "price_per_mwh_eur": 246.89,
-          "price_per_kwh_eur": 0.24689,
-          "price_per_kwh": 0.227706647,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T13:30:00Z",
-          "end_utc": "2026-12-06T13:45:00Z",
-          "start_local": "2026-12-06T14:30:00+01:00",
-          "end_local": "2026-12-06T14:45:00+01:00",
-          "price_per_mwh_eur": 250.84,
-          "price_per_kwh_eur": 0.25084,
-          "price_per_kwh": 0.231349732,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T13:45:00Z",
-          "end_utc": "2026-12-06T14:00:00Z",
-          "start_local": "2026-12-06T14:45:00+01:00",
-          "end_local": "2026-12-06T15:00:00+01:00",
-          "price_per_mwh_eur": 255.63,
-          "price_per_kwh_eur": 0.25562999999999997,
-          "price_per_kwh": 0.23576754899999997,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T14:00:00Z",
-          "end_utc": "2026-12-06T14:15:00Z",
-          "start_local": "2026-12-06T15:00:00+01:00",
-          "end_local": "2026-12-06T15:15:00+01:00",
-          "price_per_mwh_eur": 263.49,
-          "price_per_kwh_eur": 0.26349,
-          "price_per_kwh": 0.243016827,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T14:15:00Z",
-          "end_utc": "2026-12-06T14:30:00Z",
-          "start_local": "2026-12-06T15:15:00+01:00",
-          "end_local": "2026-12-06T15:30:00+01:00",
-          "price_per_mwh_eur": 272.89,
-          "price_per_kwh_eur": 0.27288999999999997,
-          "price_per_kwh": 0.251686447,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T14:30:00Z",
-          "end_utc": "2026-12-06T14:45:00Z",
-          "start_local": "2026-12-06T15:30:00+01:00",
-          "end_local": "2026-12-06T15:45:00+01:00",
-          "price_per_mwh_eur": 289.02,
-          "price_per_kwh_eur": 0.28902,
-          "price_per_kwh": 0.26656314600000003,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T14:45:00Z",
-          "end_utc": "2026-12-06T15:00:00Z",
-          "start_local": "2026-12-06T15:45:00+01:00",
-          "end_local": "2026-12-06T16:00:00+01:00",
-          "price_per_mwh_eur": 294.59,
-          "price_per_kwh_eur": 0.29458999999999996,
-          "price_per_kwh": 0.27170035699999995,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T15:00:00Z",
-          "end_utc": "2026-12-06T15:15:00Z",
-          "start_local": "2026-12-06T16:00:00+01:00",
-          "end_local": "2026-12-06T16:15:00+01:00",
-          "price_per_mwh_eur": 274.8,
-          "price_per_kwh_eur": 0.2748,
-          "price_per_kwh": 0.25344804,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T15:15:00Z",
-          "end_utc": "2026-12-06T15:30:00Z",
-          "start_local": "2026-12-06T16:15:00+01:00",
-          "end_local": "2026-12-06T16:30:00+01:00",
-          "price_per_mwh_eur": 282.13,
-          "price_per_kwh_eur": 0.28213,
-          "price_per_kwh": 0.260208499,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T15:30:00Z",
-          "end_utc": "2026-12-06T15:45:00Z",
-          "start_local": "2026-12-06T16:30:00+01:00",
-          "end_local": "2026-12-06T16:45:00+01:00",
-          "price_per_mwh_eur": 299.2,
-          "price_per_kwh_eur": 0.29919999999999997,
-          "price_per_kwh": 0.27595215999999995,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T15:45:00Z",
-          "end_utc": "2026-12-06T16:00:00Z",
-          "start_local": "2026-12-06T16:45:00+01:00",
-          "end_local": "2026-12-06T17:00:00+01:00",
-          "price_per_mwh_eur": 299.84,
-          "price_per_kwh_eur": 0.29984,
-          "price_per_kwh": 0.276542432,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T16:00:00Z",
-          "end_utc": "2026-12-06T16:15:00Z",
-          "start_local": "2026-12-06T17:00:00+01:00",
-          "end_local": "2026-12-06T17:15:00+01:00",
-          "price_per_mwh_eur": 299.2,
-          "price_per_kwh_eur": 0.29919999999999997,
-          "price_per_kwh": 0.27595215999999995,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T16:15:00Z",
-          "end_utc": "2026-12-06T16:30:00Z",
-          "start_local": "2026-12-06T17:15:00+01:00",
-          "end_local": "2026-12-06T17:30:00+01:00",
-          "price_per_mwh_eur": 307.81,
-          "price_per_kwh_eur": 0.30781000000000003,
-          "price_per_kwh": 0.283893163,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T16:30:00Z",
-          "end_utc": "2026-12-06T16:45:00Z",
-          "start_local": "2026-12-06T17:30:00+01:00",
-          "end_local": "2026-12-06T17:45:00+01:00",
-          "price_per_mwh_eur": 312.77,
-          "price_per_kwh_eur": 0.31277,
-          "price_per_kwh": 0.288467771,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T16:45:00Z",
-          "end_utc": "2026-12-06T17:00:00Z",
-          "start_local": "2026-12-06T17:45:00+01:00",
-          "end_local": "2026-12-06T18:00:00+01:00",
-          "price_per_mwh_eur": 316.18,
-          "price_per_kwh_eur": 0.31618,
-          "price_per_kwh": 0.291612814,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T17:00:00Z",
-          "end_utc": "2026-12-06T17:15:00Z",
-          "start_local": "2026-12-06T18:00:00+01:00",
-          "end_local": "2026-12-06T18:15:00+01:00",
-          "price_per_mwh_eur": 327.75,
-          "price_per_kwh_eur": 0.32775,
-          "price_per_kwh": 0.302283825,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T17:15:00Z",
-          "end_utc": "2026-12-06T17:30:00Z",
-          "start_local": "2026-12-06T18:15:00+01:00",
-          "end_local": "2026-12-06T18:30:00+01:00",
-          "price_per_mwh_eur": 314.07,
-          "price_per_kwh_eur": 0.31407,
-          "price_per_kwh": 0.289666761,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T17:30:00Z",
-          "end_utc": "2026-12-06T17:45:00Z",
-          "start_local": "2026-12-06T18:30:00+01:00",
-          "end_local": "2026-12-06T18:45:00+01:00",
-          "price_per_mwh_eur": 309.66,
-          "price_per_kwh_eur": 0.30966000000000005,
-          "price_per_kwh": 0.28559941800000005,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T17:45:00Z",
-          "end_utc": "2026-12-06T18:00:00Z",
-          "start_local": "2026-12-06T18:45:00+01:00",
-          "end_local": "2026-12-06T19:00:00+01:00",
-          "price_per_mwh_eur": 309.29,
-          "price_per_kwh_eur": 0.30929,
-          "price_per_kwh": 0.285258167,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T18:00:00Z",
-          "end_utc": "2026-12-06T18:15:00Z",
-          "start_local": "2026-12-06T19:00:00+01:00",
-          "end_local": "2026-12-06T19:15:00+01:00",
-          "price_per_mwh_eur": 310.98,
-          "price_per_kwh_eur": 0.31098000000000003,
-          "price_per_kwh": 0.286816854,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T18:15:00Z",
-          "end_utc": "2026-12-06T18:30:00Z",
-          "start_local": "2026-12-06T19:15:00+01:00",
-          "end_local": "2026-12-06T19:30:00+01:00",
-          "price_per_mwh_eur": 311.58,
-          "price_per_kwh_eur": 0.31157999999999997,
-          "price_per_kwh": 0.28737023399999995,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T18:30:00Z",
-          "end_utc": "2026-12-06T18:45:00Z",
-          "start_local": "2026-12-06T19:30:00+01:00",
-          "end_local": "2026-12-06T19:45:00+01:00",
-          "price_per_mwh_eur": 311.49,
-          "price_per_kwh_eur": 0.31149,
-          "price_per_kwh": 0.287287227,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T18:45:00Z",
-          "end_utc": "2026-12-06T19:00:00Z",
-          "start_local": "2026-12-06T19:45:00+01:00",
-          "end_local": "2026-12-06T20:00:00+01:00",
-          "price_per_mwh_eur": 304.62,
-          "price_per_kwh_eur": 0.30462,
-          "price_per_kwh": 0.280951026,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T19:00:00Z",
-          "end_utc": "2026-12-06T19:15:00Z",
-          "start_local": "2026-12-06T20:00:00+01:00",
-          "end_local": "2026-12-06T20:15:00+01:00",
-          "price_per_mwh_eur": 301.96,
-          "price_per_kwh_eur": 0.30196,
-          "price_per_kwh": 0.278497708,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T19:15:00Z",
-          "end_utc": "2026-12-06T19:30:00Z",
-          "start_local": "2026-12-06T20:15:00+01:00",
-          "end_local": "2026-12-06T20:30:00+01:00",
-          "price_per_mwh_eur": 295.79,
-          "price_per_kwh_eur": 0.29579,
-          "price_per_kwh": 0.272807117,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T19:30:00Z",
-          "end_utc": "2026-12-06T19:45:00Z",
-          "start_local": "2026-12-06T20:30:00+01:00",
-          "end_local": "2026-12-06T20:45:00+01:00",
-          "price_per_mwh_eur": 287.98,
-          "price_per_kwh_eur": 0.28798,
-          "price_per_kwh": 0.26560395400000003,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T19:45:00Z",
-          "end_utc": "2026-12-06T20:00:00Z",
-          "start_local": "2026-12-06T20:45:00+01:00",
-          "end_local": "2026-12-06T21:00:00+01:00",
-          "price_per_mwh_eur": 290.28,
-          "price_per_kwh_eur": 0.29028,
-          "price_per_kwh": 0.267725244,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T20:00:00Z",
-          "end_utc": "2026-12-06T20:15:00Z",
-          "start_local": "2026-12-06T21:00:00+01:00",
-          "end_local": "2026-12-06T21:15:00+01:00",
-          "price_per_mwh_eur": 274.8,
-          "price_per_kwh_eur": 0.2748,
-          "price_per_kwh": 0.25344804,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T20:15:00Z",
-          "end_utc": "2026-12-06T20:30:00Z",
-          "start_local": "2026-12-06T21:15:00+01:00",
-          "end_local": "2026-12-06T21:30:00+01:00",
-          "price_per_mwh_eur": 273.16,
-          "price_per_kwh_eur": 0.27316,
-          "price_per_kwh": 0.251935468,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T20:30:00Z",
-          "end_utc": "2026-12-06T20:45:00Z",
-          "start_local": "2026-12-06T21:30:00+01:00",
-          "end_local": "2026-12-06T21:45:00+01:00",
-          "price_per_mwh_eur": 271.72,
-          "price_per_kwh_eur": 0.27172,
-          "price_per_kwh": 0.250607356,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T20:45:00Z",
-          "end_utc": "2026-12-06T21:00:00Z",
-          "start_local": "2026-12-06T21:45:00+01:00",
-          "end_local": "2026-12-06T22:00:00+01:00",
-          "price_per_mwh_eur": 260.32,
-          "price_per_kwh_eur": 0.26032,
-          "price_per_kwh": 0.24009313599999998,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T21:00:00Z",
-          "end_utc": "2026-12-06T21:15:00Z",
-          "start_local": "2026-12-06T22:00:00+01:00",
-          "end_local": "2026-12-06T22:15:00+01:00",
-          "price_per_mwh_eur": 266.56,
-          "price_per_kwh_eur": 0.26656,
-          "price_per_kwh": 0.24584828800000003,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T21:15:00Z",
-          "end_utc": "2026-12-06T21:30:00Z",
-          "start_local": "2026-12-06T22:15:00+01:00",
-          "end_local": "2026-12-06T22:30:00+01:00",
-          "price_per_mwh_eur": 260.85,
-          "price_per_kwh_eur": 0.26085,
-          "price_per_kwh": 0.24058195500000001,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T21:30:00Z",
-          "end_utc": "2026-12-06T21:45:00Z",
-          "start_local": "2026-12-06T22:30:00+01:00",
-          "end_local": "2026-12-06T22:45:00+01:00",
-          "price_per_mwh_eur": 258.19,
-          "price_per_kwh_eur": 0.25819,
-          "price_per_kwh": 0.23812863699999998,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T21:45:00Z",
-          "end_utc": "2026-12-06T22:00:00Z",
-          "start_local": "2026-12-06T22:45:00+01:00",
-          "end_local": "2026-12-06T23:00:00+01:00",
-          "price_per_mwh_eur": 254.39,
-          "price_per_kwh_eur": 0.25439,
-          "price_per_kwh": 0.234623897,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T22:00:00Z",
-          "end_utc": "2026-12-06T22:15:00Z",
-          "start_local": "2026-12-06T23:00:00+01:00",
-          "end_local": "2026-12-06T23:15:00+01:00",
-          "price_per_mwh_eur": 251.0,
-          "price_per_kwh_eur": 0.251,
-          "price_per_kwh": 0.2314973,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T22:15:00Z",
-          "end_utc": "2026-12-06T22:30:00Z",
-          "start_local": "2026-12-06T23:15:00+01:00",
-          "end_local": "2026-12-06T23:30:00+01:00",
-          "price_per_mwh_eur": 249.3,
-          "price_per_kwh_eur": 0.24930000000000002,
-          "price_per_kwh": 0.22992939,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T22:30:00Z",
-          "end_utc": "2026-12-06T22:45:00Z",
-          "start_local": "2026-12-06T23:30:00+01:00",
-          "end_local": "2026-12-06T23:45:00+01:00",
-          "price_per_mwh_eur": 246.9,
-          "price_per_kwh_eur": 0.2469,
-          "price_per_kwh": 0.22771587000000001,
-          "currency": "CHF"
-        },
-        {
-          "start_utc": "2026-12-06T22:45:00Z",
-          "end_utc": "2026-12-06T23:00:00Z",
-          "start_local": "2026-12-06T23:45:00+01:00",
-          "end_local": "2026-12-07T00:00:00+01:00",
-          "price_per_mwh_eur": 244.33,
-          "price_per_kwh_eur": 0.24433000000000002,
-          "price_per_kwh": 0.22534555900000003,
-          "currency": "CHF"
-        },
-        {
           "start_utc": "2026-12-06T23:00:00Z",
           "end_utc": "2026-12-06T23:15:00Z",
           "start_local": "2026-12-07T00:00:00+01:00",
           "end_local": "2026-12-07T00:15:00+01:00",
           "price_per_mwh_eur": 262.0,
           "price_per_kwh_eur": 0.262,
-          "price_per_kwh": 0.2416426,
+          "price_per_kwh": 0.2425858,
           "currency": "CHF"
         },
         {
@@ -2920,7 +1960,7 @@
           "end_local": "2026-12-07T00:30:00+01:00",
           "price_per_mwh_eur": 255.94,
           "price_per_kwh_eur": 0.25594,
-          "price_per_kwh": 0.236053462,
+          "price_per_kwh": 0.236974846,
           "currency": "CHF"
         },
         {
@@ -2930,7 +1970,7 @@
           "end_local": "2026-12-07T00:45:00+01:00",
           "price_per_mwh_eur": 252.3,
           "price_per_kwh_eur": 0.2523,
-          "price_per_kwh": 0.23269629000000003,
+          "price_per_kwh": 0.23360457,
           "currency": "CHF"
         },
         {
@@ -2940,7 +1980,7 @@
           "end_local": "2026-12-07T01:00:00+01:00",
           "price_per_mwh_eur": 247.2,
           "price_per_kwh_eur": 0.24719999999999998,
-          "price_per_kwh": 0.22799255999999998,
+          "price_per_kwh": 0.22888247999999997,
           "currency": "CHF"
         },
         {
@@ -2950,7 +1990,7 @@
           "end_local": "2026-12-07T01:15:00+01:00",
           "price_per_mwh_eur": 253.24,
           "price_per_kwh_eur": 0.25324,
-          "price_per_kwh": 0.23356325200000003,
+          "price_per_kwh": 0.234474916,
           "currency": "CHF"
         },
         {
@@ -2960,7 +2000,7 @@
           "end_local": "2026-12-07T01:30:00+01:00",
           "price_per_mwh_eur": 248.48,
           "price_per_kwh_eur": 0.24847999999999998,
-          "price_per_kwh": 0.229173104,
+          "price_per_kwh": 0.23006763199999997,
           "currency": "CHF"
         },
         {
@@ -2970,7 +2010,7 @@
           "end_local": "2026-12-07T01:45:00+01:00",
           "price_per_mwh_eur": 245.77,
           "price_per_kwh_eur": 0.24577000000000002,
-          "price_per_kwh": 0.22667367100000002,
+          "price_per_kwh": 0.227558443,
           "currency": "CHF"
         },
         {
@@ -2980,7 +2020,7 @@
           "end_local": "2026-12-07T02:00:00+01:00",
           "price_per_mwh_eur": 243.5,
           "price_per_kwh_eur": 0.2435,
-          "price_per_kwh": 0.22458005,
+          "price_per_kwh": 0.22545664999999998,
           "currency": "CHF"
         },
         {
@@ -2990,7 +2030,7 @@
           "end_local": "2026-12-07T02:15:00+01:00",
           "price_per_mwh_eur": 245.64,
           "price_per_kwh_eur": 0.24564,
-          "price_per_kwh": 0.226553772,
+          "price_per_kwh": 0.227438076,
           "currency": "CHF"
         },
         {
@@ -3000,7 +2040,7 @@
           "end_local": "2026-12-07T02:30:00+01:00",
           "price_per_mwh_eur": 243.63,
           "price_per_kwh_eur": 0.24362999999999999,
-          "price_per_kwh": 0.22469994899999998,
+          "price_per_kwh": 0.22557701699999996,
           "currency": "CHF"
         },
         {
@@ -3010,7 +2050,7 @@
           "end_local": "2026-12-07T02:45:00+01:00",
           "price_per_mwh_eur": 243.5,
           "price_per_kwh_eur": 0.2435,
-          "price_per_kwh": 0.22458005,
+          "price_per_kwh": 0.22545664999999998,
           "currency": "CHF"
         },
         {
@@ -3020,7 +2060,7 @@
           "end_local": "2026-12-07T03:00:00+01:00",
           "price_per_mwh_eur": 243.5,
           "price_per_kwh_eur": 0.2435,
-          "price_per_kwh": 0.22458005,
+          "price_per_kwh": 0.22545664999999998,
           "currency": "CHF"
         },
         {
@@ -3030,7 +2070,7 @@
           "end_local": "2026-12-07T03:15:00+01:00",
           "price_per_mwh_eur": 240.81,
           "price_per_kwh_eur": 0.24081,
-          "price_per_kwh": 0.22209906299999999,
+          "price_per_kwh": 0.22296597899999998,
           "currency": "CHF"
         },
         {
@@ -3040,7 +2080,7 @@
           "end_local": "2026-12-07T03:30:00+01:00",
           "price_per_mwh_eur": 242.04,
           "price_per_kwh_eur": 0.24204,
-          "price_per_kwh": 0.223233492,
+          "price_per_kwh": 0.224104836,
           "currency": "CHF"
         },
         {
@@ -3050,7 +2090,7 @@
           "end_local": "2026-12-07T03:45:00+01:00",
           "price_per_mwh_eur": 241.49,
           "price_per_kwh_eur": 0.24149,
-          "price_per_kwh": 0.222726227,
+          "price_per_kwh": 0.22359559099999998,
           "currency": "CHF"
         },
         {
@@ -3060,7 +2100,7 @@
           "end_local": "2026-12-07T04:00:00+01:00",
           "price_per_mwh_eur": 243.49,
           "price_per_kwh_eur": 0.24349,
-          "price_per_kwh": 0.224570827,
+          "price_per_kwh": 0.225447391,
           "currency": "CHF"
         },
         {
@@ -3070,7 +2110,7 @@
           "end_local": "2026-12-07T04:15:00+01:00",
           "price_per_mwh_eur": 243.49,
           "price_per_kwh_eur": 0.24349,
-          "price_per_kwh": 0.224570827,
+          "price_per_kwh": 0.225447391,
           "currency": "CHF"
         },
         {
@@ -3080,7 +2120,7 @@
           "end_local": "2026-12-07T04:30:00+01:00",
           "price_per_mwh_eur": 242.46,
           "price_per_kwh_eur": 0.24246,
-          "price_per_kwh": 0.223620858,
+          "price_per_kwh": 0.22449371399999998,
           "currency": "CHF"
         },
         {
@@ -3090,7 +2130,7 @@
           "end_local": "2026-12-07T04:45:00+01:00",
           "price_per_mwh_eur": 243.49,
           "price_per_kwh_eur": 0.24349,
-          "price_per_kwh": 0.224570827,
+          "price_per_kwh": 0.225447391,
           "currency": "CHF"
         },
         {
@@ -3100,7 +2140,7 @@
           "end_local": "2026-12-07T05:00:00+01:00",
           "price_per_mwh_eur": 246.45,
           "price_per_kwh_eur": 0.24645,
-          "price_per_kwh": 0.227300835,
+          "price_per_kwh": 0.228188055,
           "currency": "CHF"
         },
         {
@@ -3110,7 +2150,7 @@
           "end_local": "2026-12-07T05:15:00+01:00",
           "price_per_mwh_eur": 256.1,
           "price_per_kwh_eur": 0.25610000000000005,
-          "price_per_kwh": 0.23620103000000006,
+          "price_per_kwh": 0.23712299000000003,
           "currency": "CHF"
         },
         {
@@ -3120,7 +2160,7 @@
           "end_local": "2026-12-07T05:30:00+01:00",
           "price_per_mwh_eur": 261.29,
           "price_per_kwh_eur": 0.26129,
-          "price_per_kwh": 0.24098776700000002,
+          "price_per_kwh": 0.241928411,
           "currency": "CHF"
         },
         {
@@ -3130,7 +2170,7 @@
           "end_local": "2026-12-07T05:45:00+01:00",
           "price_per_mwh_eur": 272.19,
           "price_per_kwh_eur": 0.27219,
-          "price_per_kwh": 0.251040837,
+          "price_per_kwh": 0.25202072099999995,
           "currency": "CHF"
         },
         {
@@ -3140,7 +2180,7 @@
           "end_local": "2026-12-07T06:00:00+01:00",
           "price_per_mwh_eur": 283.89,
           "price_per_kwh_eur": 0.28389,
-          "price_per_kwh": 0.261831747,
+          "price_per_kwh": 0.26285375099999997,
           "currency": "CHF"
         },
         {
@@ -3150,7 +2190,7 @@
           "end_local": "2026-12-07T06:15:00+01:00",
           "price_per_mwh_eur": 284.1,
           "price_per_kwh_eur": 0.2841,
-          "price_per_kwh": 0.26202543,
+          "price_per_kwh": 0.26304819,
           "currency": "CHF"
         },
         {
@@ -3160,7 +2200,7 @@
           "end_local": "2026-12-07T06:30:00+01:00",
           "price_per_mwh_eur": 299.2,
           "price_per_kwh_eur": 0.29919999999999997,
-          "price_per_kwh": 0.27595215999999995,
+          "price_per_kwh": 0.27702927999999993,
           "currency": "CHF"
         },
         {
@@ -3170,7 +2210,7 @@
           "end_local": "2026-12-07T06:45:00+01:00",
           "price_per_mwh_eur": 330.13,
           "price_per_kwh_eur": 0.33013,
-          "price_per_kwh": 0.30447889899999997,
+          "price_per_kwh": 0.30566736699999997,
           "currency": "CHF"
         },
         {
@@ -3180,7 +2220,7 @@
           "end_local": "2026-12-07T07:00:00+01:00",
           "price_per_mwh_eur": 346.57,
           "price_per_kwh_eur": 0.34657,
-          "price_per_kwh": 0.319641511,
+          "price_per_kwh": 0.320889163,
           "currency": "CHF"
         },
         {
@@ -3190,7 +2230,7 @@
           "end_local": "2026-12-07T07:15:00+01:00",
           "price_per_mwh_eur": 299.2,
           "price_per_kwh_eur": 0.29919999999999997,
-          "price_per_kwh": 0.27595215999999995,
+          "price_per_kwh": 0.27702927999999993,
           "currency": "CHF"
         },
         {
@@ -3200,7 +2240,7 @@
           "end_local": "2026-12-07T07:30:00+01:00",
           "price_per_mwh_eur": 316.82,
           "price_per_kwh_eur": 0.31682,
-          "price_per_kwh": 0.292203086,
+          "price_per_kwh": 0.29334363799999996,
           "currency": "CHF"
         },
         {
@@ -3210,7 +2250,7 @@
           "end_local": "2026-12-07T07:45:00+01:00",
           "price_per_mwh_eur": 383.97,
           "price_per_kwh_eur": 0.38397000000000003,
-          "price_per_kwh": 0.35413553100000006,
+          "price_per_kwh": 0.355517823,
           "currency": "CHF"
         },
         {
@@ -3220,7 +2260,7 @@
           "end_local": "2026-12-07T08:00:00+01:00",
           "price_per_mwh_eur": 600.0,
           "price_per_kwh_eur": 0.6,
-          "price_per_kwh": 0.55338,
+          "price_per_kwh": 0.5555399999999999,
           "currency": "CHF"
         },
         {
@@ -3230,7 +2270,7 @@
           "end_local": "2026-12-07T08:15:00+01:00",
           "price_per_mwh_eur": 438.96,
           "price_per_kwh_eur": 0.43895999999999996,
-          "price_per_kwh": 0.40485280799999995,
+          "price_per_kwh": 0.40643306399999996,
           "currency": "CHF"
         },
         {
@@ -3240,7 +2280,7 @@
           "end_local": "2026-12-07T08:30:00+01:00",
           "price_per_mwh_eur": 387.76,
           "price_per_kwh_eur": 0.38776,
-          "price_per_kwh": 0.357631048,
+          "price_per_kwh": 0.359026984,
           "currency": "CHF"
         },
         {
@@ -3250,7 +2290,7 @@
           "end_local": "2026-12-07T08:45:00+01:00",
           "price_per_mwh_eur": 410.76,
           "price_per_kwh_eur": 0.41076,
-          "price_per_kwh": 0.37884394800000004,
+          "price_per_kwh": 0.38032268399999997,
           "currency": "CHF"
         },
         {
@@ -3260,7 +2300,7 @@
           "end_local": "2026-12-07T09:00:00+01:00",
           "price_per_mwh_eur": 362.52,
           "price_per_kwh_eur": 0.36252,
-          "price_per_kwh": 0.334352196,
+          "price_per_kwh": 0.335657268,
           "currency": "CHF"
         },
         {
@@ -3270,7 +2310,7 @@
           "end_local": "2026-12-07T09:15:00+01:00",
           "price_per_mwh_eur": 562.26,
           "price_per_kwh_eur": 0.56226,
-          "price_per_kwh": 0.518572398,
+          "price_per_kwh": 0.5205965339999999,
           "currency": "CHF"
         },
         {
@@ -3280,7 +2320,7 @@
           "end_local": "2026-12-07T09:30:00+01:00",
           "price_per_mwh_eur": 345.26,
           "price_per_kwh_eur": 0.34526,
-          "price_per_kwh": 0.31843329800000003,
+          "price_per_kwh": 0.319676234,
           "currency": "CHF"
         },
         {
@@ -3290,7 +2330,7 @@
           "end_local": "2026-12-07T09:45:00+01:00",
           "price_per_mwh_eur": 360.06,
           "price_per_kwh_eur": 0.36006,
-          "price_per_kwh": 0.332083338,
+          "price_per_kwh": 0.33337955399999997,
           "currency": "CHF"
         },
         {
@@ -3300,7 +2340,7 @@
           "end_local": "2026-12-07T10:00:00+01:00",
           "price_per_mwh_eur": 332.42,
           "price_per_kwh_eur": 0.33242,
-          "price_per_kwh": 0.306590966,
+          "price_per_kwh": 0.30778767799999995,
           "currency": "CHF"
         },
         {
@@ -3310,7 +2350,7 @@
           "end_local": "2026-12-07T10:15:00+01:00",
           "price_per_mwh_eur": 593.59,
           "price_per_kwh_eur": 0.5935900000000001,
-          "price_per_kwh": 0.547468057,
+          "price_per_kwh": 0.549604981,
           "currency": "CHF"
         },
         {
@@ -3320,7 +2360,7 @@
           "end_local": "2026-12-07T10:30:00+01:00",
           "price_per_mwh_eur": 349.82,
           "price_per_kwh_eur": 0.34982,
-          "price_per_kwh": 0.322638986,
+          "price_per_kwh": 0.323898338,
           "currency": "CHF"
         },
         {
@@ -3330,7 +2370,7 @@
           "end_local": "2026-12-07T10:45:00+01:00",
           "price_per_mwh_eur": 335.54,
           "price_per_kwh_eur": 0.33554,
-          "price_per_kwh": 0.309468542,
+          "price_per_kwh": 0.310676486,
           "currency": "CHF"
         },
         {
@@ -3340,7 +2380,7 @@
           "end_local": "2026-12-07T11:00:00+01:00",
           "price_per_mwh_eur": 321.06,
           "price_per_kwh_eur": 0.32106,
-          "price_per_kwh": 0.296113638,
+          "price_per_kwh": 0.297269454,
           "currency": "CHF"
         },
         {
@@ -3350,7 +2390,7 @@
           "end_local": "2026-12-07T11:15:00+01:00",
           "price_per_mwh_eur": 421.0,
           "price_per_kwh_eur": 0.421,
-          "price_per_kwh": 0.3882883,
+          "price_per_kwh": 0.3898039,
           "currency": "CHF"
         },
         {
@@ -3360,7 +2400,7 @@
           "end_local": "2026-12-07T11:30:00+01:00",
           "price_per_mwh_eur": 347.46,
           "price_per_kwh_eur": 0.34746,
-          "price_per_kwh": 0.320462358,
+          "price_per_kwh": 0.32171321399999997,
           "currency": "CHF"
         },
         {
@@ -3370,7 +2410,7 @@
           "end_local": "2026-12-07T11:45:00+01:00",
           "price_per_mwh_eur": 387.53,
           "price_per_kwh_eur": 0.38753,
-          "price_per_kwh": 0.357418919,
+          "price_per_kwh": 0.358814027,
           "currency": "CHF"
         },
         {
@@ -3380,7 +2420,7 @@
           "end_local": "2026-12-07T12:00:00+01:00",
           "price_per_mwh_eur": 344.01,
           "price_per_kwh_eur": 0.34401,
-          "price_per_kwh": 0.317280423,
+          "price_per_kwh": 0.318518859,
           "currency": "CHF"
         },
         {
@@ -3390,7 +2430,7 @@
           "end_local": "2026-12-07T12:15:00+01:00",
           "price_per_mwh_eur": 407.71,
           "price_per_kwh_eur": 0.40770999999999996,
-          "price_per_kwh": 0.37603093299999996,
+          "price_per_kwh": 0.37749868899999994,
           "currency": "CHF"
         },
         {
@@ -3400,7 +2440,7 @@
           "end_local": "2026-12-07T12:30:00+01:00",
           "price_per_mwh_eur": 316.35,
           "price_per_kwh_eur": 0.31635,
-          "price_per_kwh": 0.29176960500000004,
+          "price_per_kwh": 0.292908465,
           "currency": "CHF"
         },
         {
@@ -3410,7 +2450,7 @@
           "end_local": "2026-12-07T12:45:00+01:00",
           "price_per_mwh_eur": 314.79,
           "price_per_kwh_eur": 0.31479,
-          "price_per_kwh": 0.290330817,
+          "price_per_kwh": 0.291464061,
           "currency": "CHF"
         },
         {
@@ -3420,7 +2460,7 @@
           "end_local": "2026-12-07T13:00:00+01:00",
           "price_per_mwh_eur": 307.0,
           "price_per_kwh_eur": 0.307,
-          "price_per_kwh": 0.2831461,
+          "price_per_kwh": 0.2842513,
           "currency": "CHF"
         },
         {
@@ -3430,7 +2470,7 @@
           "end_local": "2026-12-07T13:15:00+01:00",
           "price_per_mwh_eur": 336.92,
           "price_per_kwh_eur": 0.33692,
-          "price_per_kwh": 0.310741316,
+          "price_per_kwh": 0.311954228,
           "currency": "CHF"
         },
         {
@@ -3440,7 +2480,7 @@
           "end_local": "2026-12-07T13:30:00+01:00",
           "price_per_mwh_eur": 330.34,
           "price_per_kwh_eur": 0.33033999999999997,
-          "price_per_kwh": 0.30467258199999997,
+          "price_per_kwh": 0.30586180599999996,
           "currency": "CHF"
         },
         {
@@ -3450,7 +2490,7 @@
           "end_local": "2026-12-07T13:45:00+01:00",
           "price_per_mwh_eur": 345.34,
           "price_per_kwh_eur": 0.34534,
-          "price_per_kwh": 0.318507082,
+          "price_per_kwh": 0.319750306,
           "currency": "CHF"
         },
         {
@@ -3460,7 +2500,7 @@
           "end_local": "2026-12-07T14:00:00+01:00",
           "price_per_mwh_eur": 330.66,
           "price_per_kwh_eur": 0.33066,
-          "price_per_kwh": 0.304967718,
+          "price_per_kwh": 0.306158094,
           "currency": "CHF"
         },
         {
@@ -3470,7 +2510,7 @@
           "end_local": "2026-12-07T14:15:00+01:00",
           "price_per_mwh_eur": 324.63,
           "price_per_kwh_eur": 0.32463,
-          "price_per_kwh": 0.29940624899999996,
+          "price_per_kwh": 0.30057491699999994,
           "currency": "CHF"
         },
         {
@@ -3480,7 +2520,7 @@
           "end_local": "2026-12-07T14:30:00+01:00",
           "price_per_mwh_eur": 335.6,
           "price_per_kwh_eur": 0.3356,
-          "price_per_kwh": 0.30952388000000003,
+          "price_per_kwh": 0.31073204,
           "currency": "CHF"
         },
         {
@@ -3490,7 +2530,7 @@
           "end_local": "2026-12-07T14:45:00+01:00",
           "price_per_mwh_eur": 354.51,
           "price_per_kwh_eur": 0.35451,
-          "price_per_kwh": 0.326964573,
+          "price_per_kwh": 0.32824080899999997,
           "currency": "CHF"
         },
         {
@@ -3500,7 +2540,7 @@
           "end_local": "2026-12-07T15:00:00+01:00",
           "price_per_mwh_eur": 347.79,
           "price_per_kwh_eur": 0.34779000000000004,
-          "price_per_kwh": 0.32076671700000003,
+          "price_per_kwh": 0.32201876100000004,
           "currency": "CHF"
         },
         {
@@ -3510,7 +2550,7 @@
           "end_local": "2026-12-07T15:15:00+01:00",
           "price_per_mwh_eur": 316.91,
           "price_per_kwh_eur": 0.31691,
-          "price_per_kwh": 0.292286093,
+          "price_per_kwh": 0.293426969,
           "currency": "CHF"
         },
         {
@@ -3520,7 +2560,7 @@
           "end_local": "2026-12-07T15:30:00+01:00",
           "price_per_mwh_eur": 324.5,
           "price_per_kwh_eur": 0.3245,
-          "price_per_kwh": 0.29928635000000003,
+          "price_per_kwh": 0.30045455,
           "currency": "CHF"
         },
         {
@@ -3530,7 +2570,7 @@
           "end_local": "2026-12-07T15:45:00+01:00",
           "price_per_mwh_eur": 438.56,
           "price_per_kwh_eur": 0.43856,
-          "price_per_kwh": 0.404483888,
+          "price_per_kwh": 0.406062704,
           "currency": "CHF"
         },
         {
@@ -3540,7 +2580,7 @@
           "end_local": "2026-12-07T16:00:00+01:00",
           "price_per_mwh_eur": 477.49,
           "price_per_kwh_eur": 0.47749,
-          "price_per_kwh": 0.44038902700000004,
+          "price_per_kwh": 0.442107991,
           "currency": "CHF"
         },
         {
@@ -3550,7 +2590,7 @@
           "end_local": "2026-12-07T16:15:00+01:00",
           "price_per_mwh_eur": 381.74,
           "price_per_kwh_eur": 0.38174,
-          "price_per_kwh": 0.352078802,
+          "price_per_kwh": 0.353453066,
           "currency": "CHF"
         },
         {
@@ -3560,7 +2600,7 @@
           "end_local": "2026-12-07T16:30:00+01:00",
           "price_per_mwh_eur": 432.38,
           "price_per_kwh_eur": 0.43238,
-          "price_per_kwh": 0.398784074,
+          "price_per_kwh": 0.40034064199999997,
           "currency": "CHF"
         },
         {
@@ -3570,7 +2610,7 @@
           "end_local": "2026-12-07T16:45:00+01:00",
           "price_per_mwh_eur": 446.0,
           "price_per_kwh_eur": 0.446,
-          "price_per_kwh": 0.4113458,
+          "price_per_kwh": 0.41295139999999997,
           "currency": "CHF"
         },
         {
@@ -3580,7 +2620,7 @@
           "end_local": "2026-12-07T17:00:00+01:00",
           "price_per_mwh_eur": 470.0,
           "price_per_kwh_eur": 0.47,
-          "price_per_kwh": 0.433481,
+          "price_per_kwh": 0.435173,
           "currency": "CHF"
         },
         {
@@ -3590,7 +2630,7 @@
           "end_local": "2026-12-07T17:15:00+01:00",
           "price_per_mwh_eur": 341.37,
           "price_per_kwh_eur": 0.34137,
-          "price_per_kwh": 0.314845551,
+          "price_per_kwh": 0.31607448299999996,
           "currency": "CHF"
         },
         {
@@ -3600,7 +2640,7 @@
           "end_local": "2026-12-07T17:30:00+01:00",
           "price_per_mwh_eur": 343.7,
           "price_per_kwh_eur": 0.3437,
-          "price_per_kwh": 0.31699451,
+          "price_per_kwh": 0.31823183,
           "currency": "CHF"
         },
         {
@@ -3610,7 +2650,7 @@
           "end_local": "2026-12-07T17:45:00+01:00",
           "price_per_mwh_eur": 384.02,
           "price_per_kwh_eur": 0.38402,
-          "price_per_kwh": 0.35418164599999996,
+          "price_per_kwh": 0.35556411799999993,
           "currency": "CHF"
         },
         {
@@ -3620,7 +2660,7 @@
           "end_local": "2026-12-07T18:00:00+01:00",
           "price_per_mwh_eur": 420.56,
           "price_per_kwh_eur": 0.42056,
-          "price_per_kwh": 0.38788248799999997,
+          "price_per_kwh": 0.389396504,
           "currency": "CHF"
         },
         {
@@ -3630,7 +2670,7 @@
           "end_local": "2026-12-07T18:15:00+01:00",
           "price_per_mwh_eur": 349.19,
           "price_per_kwh_eur": 0.34919,
-          "price_per_kwh": 0.322057937,
+          "price_per_kwh": 0.323315021,
           "currency": "CHF"
         },
         {
@@ -3640,7 +2680,7 @@
           "end_local": "2026-12-07T18:30:00+01:00",
           "price_per_mwh_eur": 340.25,
           "price_per_kwh_eur": 0.34025,
-          "price_per_kwh": 0.313812575,
+          "price_per_kwh": 0.31503747499999996,
           "currency": "CHF"
         },
         {
@@ -3650,7 +2690,7 @@
           "end_local": "2026-12-07T18:45:00+01:00",
           "price_per_mwh_eur": 340.54,
           "price_per_kwh_eur": 0.34054,
-          "price_per_kwh": 0.314080042,
+          "price_per_kwh": 0.315305986,
           "currency": "CHF"
         },
         {
@@ -3660,7 +2700,7 @@
           "end_local": "2026-12-07T19:00:00+01:00",
           "price_per_mwh_eur": 339.35,
           "price_per_kwh_eur": 0.33935000000000004,
-          "price_per_kwh": 0.312982505,
+          "price_per_kwh": 0.31420416500000004,
           "currency": "CHF"
         },
         {
@@ -3670,7 +2710,7 @@
           "end_local": "2026-12-07T19:15:00+01:00",
           "price_per_mwh_eur": 362.0,
           "price_per_kwh_eur": 0.362,
-          "price_per_kwh": 0.3338726,
+          "price_per_kwh": 0.33517579999999997,
           "currency": "CHF"
         },
         {
@@ -3680,7 +2720,7 @@
           "end_local": "2026-12-07T19:30:00+01:00",
           "price_per_mwh_eur": 346.1,
           "price_per_kwh_eur": 0.3461,
-          "price_per_kwh": 0.31920803000000003,
+          "price_per_kwh": 0.32045399,
           "currency": "CHF"
         },
         {
@@ -3690,7 +2730,7 @@
           "end_local": "2026-12-07T19:45:00+01:00",
           "price_per_mwh_eur": 336.6,
           "price_per_kwh_eur": 0.3366,
-          "price_per_kwh": 0.31044618,
+          "price_per_kwh": 0.31165793999999997,
           "currency": "CHF"
         },
         {
@@ -3700,7 +2740,7 @@
           "end_local": "2026-12-07T20:00:00+01:00",
           "price_per_mwh_eur": 315.7,
           "price_per_kwh_eur": 0.3157,
-          "price_per_kwh": 0.29117011,
+          "price_per_kwh": 0.29230662999999996,
           "currency": "CHF"
         },
         {
@@ -3710,7 +2750,7 @@
           "end_local": "2026-12-07T20:15:00+01:00",
           "price_per_mwh_eur": 321.29,
           "price_per_kwh_eur": 0.32129,
-          "price_per_kwh": 0.296325767,
+          "price_per_kwh": 0.297482411,
           "currency": "CHF"
         },
         {
@@ -3720,7 +2760,7 @@
           "end_local": "2026-12-07T20:30:00+01:00",
           "price_per_mwh_eur": 315.01,
           "price_per_kwh_eur": 0.31501,
-          "price_per_kwh": 0.290533723,
+          "price_per_kwh": 0.29166775899999997,
           "currency": "CHF"
         },
         {
@@ -3730,7 +2770,7 @@
           "end_local": "2026-12-07T20:45:00+01:00",
           "price_per_mwh_eur": 303.0,
           "price_per_kwh_eur": 0.303,
-          "price_per_kwh": 0.2794569,
+          "price_per_kwh": 0.28054769999999996,
           "currency": "CHF"
         },
         {
@@ -3740,7 +2780,7 @@
           "end_local": "2026-12-07T21:00:00+01:00",
           "price_per_mwh_eur": 299.2,
           "price_per_kwh_eur": 0.29919999999999997,
-          "price_per_kwh": 0.27595215999999995,
+          "price_per_kwh": 0.27702927999999993,
           "currency": "CHF"
         },
         {
@@ -3750,7 +2790,7 @@
           "end_local": "2026-12-07T21:15:00+01:00",
           "price_per_mwh_eur": 296.0,
           "price_per_kwh_eur": 0.296,
-          "price_per_kwh": 0.2730008,
+          "price_per_kwh": 0.2740664,
           "currency": "CHF"
         },
         {
@@ -3760,7 +2800,7 @@
           "end_local": "2026-12-07T21:30:00+01:00",
           "price_per_mwh_eur": 284.09,
           "price_per_kwh_eur": 0.28408999999999995,
-          "price_per_kwh": 0.26201620699999995,
+          "price_per_kwh": 0.2630389309999999,
           "currency": "CHF"
         },
         {
@@ -3770,7 +2810,7 @@
           "end_local": "2026-12-07T21:45:00+01:00",
           "price_per_mwh_eur": 273.57,
           "price_per_kwh_eur": 0.27357,
-          "price_per_kwh": 0.252313611,
+          "price_per_kwh": 0.253298463,
           "currency": "CHF"
         },
         {
@@ -3780,7 +2820,7 @@
           "end_local": "2026-12-07T22:00:00+01:00",
           "price_per_mwh_eur": 266.35,
           "price_per_kwh_eur": 0.26635000000000003,
-          "price_per_kwh": 0.24565460500000003,
+          "price_per_kwh": 0.246613465,
           "currency": "CHF"
         },
         {
@@ -3790,7 +2830,7 @@
           "end_local": "2026-12-07T22:15:00+01:00",
           "price_per_mwh_eur": 272.35,
           "price_per_kwh_eur": 0.27235000000000004,
-          "price_per_kwh": 0.25118840500000006,
+          "price_per_kwh": 0.252168865,
           "currency": "CHF"
         },
         {
@@ -3800,7 +2840,7 @@
           "end_local": "2026-12-07T22:30:00+01:00",
           "price_per_mwh_eur": 263.85,
           "price_per_kwh_eur": 0.26385000000000003,
-          "price_per_kwh": 0.24334885500000003,
+          "price_per_kwh": 0.244298715,
           "currency": "CHF"
         },
         {
@@ -3810,7 +2850,7 @@
           "end_local": "2026-12-07T22:45:00+01:00",
           "price_per_mwh_eur": 254.69,
           "price_per_kwh_eur": 0.25468999999999997,
-          "price_per_kwh": 0.23490058699999997,
+          "price_per_kwh": 0.23581747099999997,
           "currency": "CHF"
         },
         {
@@ -3820,7 +2860,7 @@
           "end_local": "2026-12-07T23:00:00+01:00",
           "price_per_mwh_eur": 245.31,
           "price_per_kwh_eur": 0.24531,
-          "price_per_kwh": 0.226249413,
+          "price_per_kwh": 0.227132529,
           "currency": "CHF"
         },
         {
@@ -3830,7 +2870,7 @@
           "end_local": "2026-12-07T23:15:00+01:00",
           "price_per_mwh_eur": 257.2,
           "price_per_kwh_eur": 0.2572,
-          "price_per_kwh": 0.23721556,
+          "price_per_kwh": 0.23814147999999996,
           "currency": "CHF"
         },
         {
@@ -3840,7 +2880,7 @@
           "end_local": "2026-12-07T23:30:00+01:00",
           "price_per_mwh_eur": 250.53,
           "price_per_kwh_eur": 0.25053,
-          "price_per_kwh": 0.23106381899999998,
+          "price_per_kwh": 0.23196572699999995,
           "currency": "CHF"
         },
         {
@@ -3850,7 +2890,7 @@
           "end_local": "2026-12-07T23:45:00+01:00",
           "price_per_mwh_eur": 244.77,
           "price_per_kwh_eur": 0.24477000000000002,
-          "price_per_kwh": 0.225751371,
+          "price_per_kwh": 0.226632543,
           "currency": "CHF"
         },
         {
@@ -3860,7 +2900,967 @@
           "end_local": "2026-12-08T00:00:00+01:00",
           "price_per_mwh_eur": 240.3,
           "price_per_kwh_eur": 0.2403,
-          "price_per_kwh": 0.22162869000000002,
+          "price_per_kwh": 0.22249377,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-07T23:00:00Z",
+          "end_utc": "2026-12-07T23:15:00Z",
+          "start_local": "2026-12-08T00:00:00+01:00",
+          "end_local": "2026-12-08T00:15:00+01:00",
+          "price_per_mwh_eur": 244.09,
+          "price_per_kwh_eur": 0.24409,
+          "price_per_kwh": 0.226002931,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-07T23:15:00Z",
+          "end_utc": "2026-12-07T23:30:00Z",
+          "start_local": "2026-12-08T00:15:00+01:00",
+          "end_local": "2026-12-08T00:30:00+01:00",
+          "price_per_mwh_eur": 244.09,
+          "price_per_kwh_eur": 0.24409,
+          "price_per_kwh": 0.226002931,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-07T23:30:00Z",
+          "end_utc": "2026-12-07T23:45:00Z",
+          "start_local": "2026-12-08T00:30:00+01:00",
+          "end_local": "2026-12-08T00:45:00+01:00",
+          "price_per_mwh_eur": 236.41,
+          "price_per_kwh_eur": 0.23641,
+          "price_per_kwh": 0.218892019,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-07T23:45:00Z",
+          "end_utc": "2026-12-08T00:00:00Z",
+          "start_local": "2026-12-08T00:45:00+01:00",
+          "end_local": "2026-12-08T01:00:00+01:00",
+          "price_per_mwh_eur": 236.4,
+          "price_per_kwh_eur": 0.2364,
+          "price_per_kwh": 0.21888275999999998,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T00:00:00Z",
+          "end_utc": "2026-12-08T00:15:00Z",
+          "start_local": "2026-12-08T01:00:00+01:00",
+          "end_local": "2026-12-08T01:15:00+01:00",
+          "price_per_mwh_eur": 244.1,
+          "price_per_kwh_eur": 0.24409999999999998,
+          "price_per_kwh": 0.22601218999999997,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T00:15:00Z",
+          "end_utc": "2026-12-08T00:30:00Z",
+          "start_local": "2026-12-08T01:15:00+01:00",
+          "end_local": "2026-12-08T01:30:00+01:00",
+          "price_per_mwh_eur": 236.55,
+          "price_per_kwh_eur": 0.23655,
+          "price_per_kwh": 0.219021645,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T00:30:00Z",
+          "end_utc": "2026-12-08T00:45:00Z",
+          "start_local": "2026-12-08T01:30:00+01:00",
+          "end_local": "2026-12-08T01:45:00+01:00",
+          "price_per_mwh_eur": 236.41,
+          "price_per_kwh_eur": 0.23641,
+          "price_per_kwh": 0.218892019,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T00:45:00Z",
+          "end_utc": "2026-12-08T01:00:00Z",
+          "start_local": "2026-12-08T01:45:00+01:00",
+          "end_local": "2026-12-08T02:00:00+01:00",
+          "price_per_mwh_eur": 236.4,
+          "price_per_kwh_eur": 0.2364,
+          "price_per_kwh": 0.21888275999999998,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T01:00:00Z",
+          "end_utc": "2026-12-08T01:15:00Z",
+          "start_local": "2026-12-08T02:00:00+01:00",
+          "end_local": "2026-12-08T02:15:00+01:00",
+          "price_per_mwh_eur": 238.82,
+          "price_per_kwh_eur": 0.23882,
+          "price_per_kwh": 0.22112343799999998,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T01:15:00Z",
+          "end_utc": "2026-12-08T01:30:00Z",
+          "start_local": "2026-12-08T02:15:00+01:00",
+          "end_local": "2026-12-08T02:30:00+01:00",
+          "price_per_mwh_eur": 236.41,
+          "price_per_kwh_eur": 0.23641,
+          "price_per_kwh": 0.218892019,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T01:30:00Z",
+          "end_utc": "2026-12-08T01:45:00Z",
+          "start_local": "2026-12-08T02:30:00+01:00",
+          "end_local": "2026-12-08T02:45:00+01:00",
+          "price_per_mwh_eur": 236.41,
+          "price_per_kwh_eur": 0.23641,
+          "price_per_kwh": 0.218892019,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T01:45:00Z",
+          "end_utc": "2026-12-08T02:00:00Z",
+          "start_local": "2026-12-08T02:45:00+01:00",
+          "end_local": "2026-12-08T03:00:00+01:00",
+          "price_per_mwh_eur": 236.4,
+          "price_per_kwh_eur": 0.2364,
+          "price_per_kwh": 0.21888275999999998,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T02:00:00Z",
+          "end_utc": "2026-12-08T02:15:00Z",
+          "start_local": "2026-12-08T03:00:00+01:00",
+          "end_local": "2026-12-08T03:15:00+01:00",
+          "price_per_mwh_eur": 236.41,
+          "price_per_kwh_eur": 0.23641,
+          "price_per_kwh": 0.218892019,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T02:15:00Z",
+          "end_utc": "2026-12-08T02:30:00Z",
+          "start_local": "2026-12-08T03:15:00+01:00",
+          "end_local": "2026-12-08T03:30:00+01:00",
+          "price_per_mwh_eur": 236.4,
+          "price_per_kwh_eur": 0.2364,
+          "price_per_kwh": 0.21888275999999998,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T02:30:00Z",
+          "end_utc": "2026-12-08T02:45:00Z",
+          "start_local": "2026-12-08T03:30:00+01:00",
+          "end_local": "2026-12-08T03:45:00+01:00",
+          "price_per_mwh_eur": 236.4,
+          "price_per_kwh_eur": 0.2364,
+          "price_per_kwh": 0.21888275999999998,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T02:45:00Z",
+          "end_utc": "2026-12-08T03:00:00Z",
+          "start_local": "2026-12-08T03:45:00+01:00",
+          "end_local": "2026-12-08T04:00:00+01:00",
+          "price_per_mwh_eur": 236.39,
+          "price_per_kwh_eur": 0.23639,
+          "price_per_kwh": 0.21887350099999997,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T03:00:00Z",
+          "end_utc": "2026-12-08T03:15:00Z",
+          "start_local": "2026-12-08T04:00:00+01:00",
+          "end_local": "2026-12-08T04:15:00+01:00",
+          "price_per_mwh_eur": 235.28,
+          "price_per_kwh_eur": 0.23528,
+          "price_per_kwh": 0.21784575199999998,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T03:15:00Z",
+          "end_utc": "2026-12-08T03:30:00Z",
+          "start_local": "2026-12-08T04:15:00+01:00",
+          "end_local": "2026-12-08T04:30:00+01:00",
+          "price_per_mwh_eur": 236.39,
+          "price_per_kwh_eur": 0.23639,
+          "price_per_kwh": 0.21887350099999997,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T03:30:00Z",
+          "end_utc": "2026-12-08T03:45:00Z",
+          "start_local": "2026-12-08T04:30:00+01:00",
+          "end_local": "2026-12-08T04:45:00+01:00",
+          "price_per_mwh_eur": 236.39,
+          "price_per_kwh_eur": 0.23639,
+          "price_per_kwh": 0.21887350099999997,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T03:45:00Z",
+          "end_utc": "2026-12-08T04:00:00Z",
+          "start_local": "2026-12-08T04:45:00+01:00",
+          "end_local": "2026-12-08T05:00:00+01:00",
+          "price_per_mwh_eur": 236.39,
+          "price_per_kwh_eur": 0.23639,
+          "price_per_kwh": 0.21887350099999997,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T04:00:00Z",
+          "end_utc": "2026-12-08T04:15:00Z",
+          "start_local": "2026-12-08T05:00:00+01:00",
+          "end_local": "2026-12-08T05:15:00+01:00",
+          "price_per_mwh_eur": 233.04,
+          "price_per_kwh_eur": 0.23304,
+          "price_per_kwh": 0.215771736,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T04:15:00Z",
+          "end_utc": "2026-12-08T04:30:00Z",
+          "start_local": "2026-12-08T05:15:00+01:00",
+          "end_local": "2026-12-08T05:30:00+01:00",
+          "price_per_mwh_eur": 236.4,
+          "price_per_kwh_eur": 0.2364,
+          "price_per_kwh": 0.21888275999999998,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T04:30:00Z",
+          "end_utc": "2026-12-08T04:45:00Z",
+          "start_local": "2026-12-08T05:30:00+01:00",
+          "end_local": "2026-12-08T05:45:00+01:00",
+          "price_per_mwh_eur": 243.92,
+          "price_per_kwh_eur": 0.24392,
+          "price_per_kwh": 0.225845528,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T04:45:00Z",
+          "end_utc": "2026-12-08T05:00:00Z",
+          "start_local": "2026-12-08T05:45:00+01:00",
+          "end_local": "2026-12-08T06:00:00+01:00",
+          "price_per_mwh_eur": 244.1,
+          "price_per_kwh_eur": 0.24409999999999998,
+          "price_per_kwh": 0.22601218999999997,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T05:00:00Z",
+          "end_utc": "2026-12-08T05:15:00Z",
+          "start_local": "2026-12-08T06:00:00+01:00",
+          "end_local": "2026-12-08T06:15:00+01:00",
+          "price_per_mwh_eur": 237.75,
+          "price_per_kwh_eur": 0.23775,
+          "price_per_kwh": 0.22013272499999997,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T05:15:00Z",
+          "end_utc": "2026-12-08T05:30:00Z",
+          "start_local": "2026-12-08T06:15:00+01:00",
+          "end_local": "2026-12-08T06:30:00+01:00",
+          "price_per_mwh_eur": 244.1,
+          "price_per_kwh_eur": 0.24409999999999998,
+          "price_per_kwh": 0.22601218999999997,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T05:30:00Z",
+          "end_utc": "2026-12-08T05:45:00Z",
+          "start_local": "2026-12-08T06:30:00+01:00",
+          "end_local": "2026-12-08T06:45:00+01:00",
+          "price_per_mwh_eur": 246.69,
+          "price_per_kwh_eur": 0.24669,
+          "price_per_kwh": 0.22841027099999997,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T05:45:00Z",
+          "end_utc": "2026-12-08T06:00:00Z",
+          "start_local": "2026-12-08T06:45:00+01:00",
+          "end_local": "2026-12-08T07:00:00+01:00",
+          "price_per_mwh_eur": 250.47,
+          "price_per_kwh_eur": 0.25047,
+          "price_per_kwh": 0.231910173,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T06:00:00Z",
+          "end_utc": "2026-12-08T06:15:00Z",
+          "start_local": "2026-12-08T07:00:00+01:00",
+          "end_local": "2026-12-08T07:15:00+01:00",
+          "price_per_mwh_eur": 257.69,
+          "price_per_kwh_eur": 0.25769,
+          "price_per_kwh": 0.23859517099999997,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T06:15:00Z",
+          "end_utc": "2026-12-08T06:30:00Z",
+          "start_local": "2026-12-08T07:15:00+01:00",
+          "end_local": "2026-12-08T07:30:00+01:00",
+          "price_per_mwh_eur": 264.99,
+          "price_per_kwh_eur": 0.26499,
+          "price_per_kwh": 0.245354241,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T06:30:00Z",
+          "end_utc": "2026-12-08T06:45:00Z",
+          "start_local": "2026-12-08T07:30:00+01:00",
+          "end_local": "2026-12-08T07:45:00+01:00",
+          "price_per_mwh_eur": 276.82,
+          "price_per_kwh_eur": 0.27682,
+          "price_per_kwh": 0.256307638,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T06:45:00Z",
+          "end_utc": "2026-12-08T07:00:00Z",
+          "start_local": "2026-12-08T07:45:00+01:00",
+          "end_local": "2026-12-08T08:00:00+01:00",
+          "price_per_mwh_eur": 272.5,
+          "price_per_kwh_eur": 0.2725,
+          "price_per_kwh": 0.25230775,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T07:00:00Z",
+          "end_utc": "2026-12-08T07:15:00Z",
+          "start_local": "2026-12-08T08:00:00+01:00",
+          "end_local": "2026-12-08T08:15:00+01:00",
+          "price_per_mwh_eur": 281.99,
+          "price_per_kwh_eur": 0.28199,
+          "price_per_kwh": 0.261094541,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T07:15:00Z",
+          "end_utc": "2026-12-08T07:30:00Z",
+          "start_local": "2026-12-08T08:15:00+01:00",
+          "end_local": "2026-12-08T08:30:00+01:00",
+          "price_per_mwh_eur": 289.54,
+          "price_per_kwh_eur": 0.28954,
+          "price_per_kwh": 0.26808508600000003,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T07:30:00Z",
+          "end_utc": "2026-12-08T07:45:00Z",
+          "start_local": "2026-12-08T08:30:00+01:00",
+          "end_local": "2026-12-08T08:45:00+01:00",
+          "price_per_mwh_eur": 295.79,
+          "price_per_kwh_eur": 0.29579,
+          "price_per_kwh": 0.273871961,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T07:45:00Z",
+          "end_utc": "2026-12-08T08:00:00Z",
+          "start_local": "2026-12-08T08:45:00+01:00",
+          "end_local": "2026-12-08T09:00:00+01:00",
+          "price_per_mwh_eur": 298.74,
+          "price_per_kwh_eur": 0.29874,
+          "price_per_kwh": 0.27660336599999996,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T08:00:00Z",
+          "end_utc": "2026-12-08T08:15:00Z",
+          "start_local": "2026-12-08T09:00:00+01:00",
+          "end_local": "2026-12-08T09:15:00+01:00",
+          "price_per_mwh_eur": 292.89,
+          "price_per_kwh_eur": 0.29289,
+          "price_per_kwh": 0.27118685099999995,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T08:15:00Z",
+          "end_utc": "2026-12-08T08:30:00Z",
+          "start_local": "2026-12-08T09:15:00+01:00",
+          "end_local": "2026-12-08T09:30:00+01:00",
+          "price_per_mwh_eur": 296.4,
+          "price_per_kwh_eur": 0.2964,
+          "price_per_kwh": 0.27443676,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T08:30:00Z",
+          "end_utc": "2026-12-08T08:45:00Z",
+          "start_local": "2026-12-08T09:30:00+01:00",
+          "end_local": "2026-12-08T09:45:00+01:00",
+          "price_per_mwh_eur": 296.34,
+          "price_per_kwh_eur": 0.29634,
+          "price_per_kwh": 0.274381206,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T08:45:00Z",
+          "end_utc": "2026-12-08T09:00:00Z",
+          "start_local": "2026-12-08T09:45:00+01:00",
+          "end_local": "2026-12-08T10:00:00+01:00",
+          "price_per_mwh_eur": 299.0,
+          "price_per_kwh_eur": 0.299,
+          "price_per_kwh": 0.2768441,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T09:00:00Z",
+          "end_utc": "2026-12-08T09:15:00Z",
+          "start_local": "2026-12-08T10:00:00+01:00",
+          "end_local": "2026-12-08T10:15:00+01:00",
+          "price_per_mwh_eur": 299.0,
+          "price_per_kwh_eur": 0.299,
+          "price_per_kwh": 0.2768441,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T09:15:00Z",
+          "end_utc": "2026-12-08T09:30:00Z",
+          "start_local": "2026-12-08T10:15:00+01:00",
+          "end_local": "2026-12-08T10:30:00+01:00",
+          "price_per_mwh_eur": 297.28,
+          "price_per_kwh_eur": 0.29728,
+          "price_per_kwh": 0.27525155199999995,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T09:30:00Z",
+          "end_utc": "2026-12-08T09:45:00Z",
+          "start_local": "2026-12-08T10:30:00+01:00",
+          "end_local": "2026-12-08T10:45:00+01:00",
+          "price_per_mwh_eur": 296.52,
+          "price_per_kwh_eur": 0.29652,
+          "price_per_kwh": 0.274547868,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T09:45:00Z",
+          "end_utc": "2026-12-08T10:00:00Z",
+          "start_local": "2026-12-08T10:45:00+01:00",
+          "end_local": "2026-12-08T11:00:00+01:00",
+          "price_per_mwh_eur": 283.2,
+          "price_per_kwh_eur": 0.2832,
+          "price_per_kwh": 0.26221488,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T10:00:00Z",
+          "end_utc": "2026-12-08T10:15:00Z",
+          "start_local": "2026-12-08T11:00:00+01:00",
+          "end_local": "2026-12-08T11:15:00+01:00",
+          "price_per_mwh_eur": 292.9,
+          "price_per_kwh_eur": 0.2929,
+          "price_per_kwh": 0.27119611,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T10:15:00Z",
+          "end_utc": "2026-12-08T10:30:00Z",
+          "start_local": "2026-12-08T11:15:00+01:00",
+          "end_local": "2026-12-08T11:30:00+01:00",
+          "price_per_mwh_eur": 294.45,
+          "price_per_kwh_eur": 0.29445,
+          "price_per_kwh": 0.27263125499999996,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T10:30:00Z",
+          "end_utc": "2026-12-08T10:45:00Z",
+          "start_local": "2026-12-08T11:30:00+01:00",
+          "end_local": "2026-12-08T11:45:00+01:00",
+          "price_per_mwh_eur": 289.29,
+          "price_per_kwh_eur": 0.28929000000000005,
+          "price_per_kwh": 0.26785361100000005,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T10:45:00Z",
+          "end_utc": "2026-12-08T11:00:00Z",
+          "start_local": "2026-12-08T11:45:00+01:00",
+          "end_local": "2026-12-08T12:00:00+01:00",
+          "price_per_mwh_eur": 289.3,
+          "price_per_kwh_eur": 0.2893,
+          "price_per_kwh": 0.26786287,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T11:00:00Z",
+          "end_utc": "2026-12-08T11:15:00Z",
+          "start_local": "2026-12-08T12:00:00+01:00",
+          "end_local": "2026-12-08T12:15:00+01:00",
+          "price_per_mwh_eur": 292.75,
+          "price_per_kwh_eur": 0.29275,
+          "price_per_kwh": 0.271057225,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T11:15:00Z",
+          "end_utc": "2026-12-08T11:30:00Z",
+          "start_local": "2026-12-08T12:15:00+01:00",
+          "end_local": "2026-12-08T12:30:00+01:00",
+          "price_per_mwh_eur": 294.22,
+          "price_per_kwh_eur": 0.29422000000000004,
+          "price_per_kwh": 0.272418298,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T11:30:00Z",
+          "end_utc": "2026-12-08T11:45:00Z",
+          "start_local": "2026-12-08T12:30:00+01:00",
+          "end_local": "2026-12-08T12:45:00+01:00",
+          "price_per_mwh_eur": 293.36,
+          "price_per_kwh_eur": 0.29336,
+          "price_per_kwh": 0.271622024,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T11:45:00Z",
+          "end_utc": "2026-12-08T12:00:00Z",
+          "start_local": "2026-12-08T12:45:00+01:00",
+          "end_local": "2026-12-08T13:00:00+01:00",
+          "price_per_mwh_eur": 286.22,
+          "price_per_kwh_eur": 0.28622000000000003,
+          "price_per_kwh": 0.265011098,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T12:00:00Z",
+          "end_utc": "2026-12-08T12:15:00Z",
+          "start_local": "2026-12-08T13:00:00+01:00",
+          "end_local": "2026-12-08T13:15:00+01:00",
+          "price_per_mwh_eur": 299.0,
+          "price_per_kwh_eur": 0.299,
+          "price_per_kwh": 0.2768441,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T12:15:00Z",
+          "end_utc": "2026-12-08T12:30:00Z",
+          "start_local": "2026-12-08T13:15:00+01:00",
+          "end_local": "2026-12-08T13:30:00+01:00",
+          "price_per_mwh_eur": 300.33,
+          "price_per_kwh_eur": 0.30033,
+          "price_per_kwh": 0.278075547,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T12:30:00Z",
+          "end_utc": "2026-12-08T12:45:00Z",
+          "start_local": "2026-12-08T13:30:00+01:00",
+          "end_local": "2026-12-08T13:45:00+01:00",
+          "price_per_mwh_eur": 301.67,
+          "price_per_kwh_eur": 0.30167,
+          "price_per_kwh": 0.27931625299999996,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T12:45:00Z",
+          "end_utc": "2026-12-08T13:00:00Z",
+          "start_local": "2026-12-08T13:45:00+01:00",
+          "end_local": "2026-12-08T14:00:00+01:00",
+          "price_per_mwh_eur": 299.0,
+          "price_per_kwh_eur": 0.299,
+          "price_per_kwh": 0.2768441,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T13:00:00Z",
+          "end_utc": "2026-12-08T13:15:00Z",
+          "start_local": "2026-12-08T14:00:00+01:00",
+          "end_local": "2026-12-08T14:15:00+01:00",
+          "price_per_mwh_eur": 303.74,
+          "price_per_kwh_eur": 0.30374,
+          "price_per_kwh": 0.28123286599999997,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T13:15:00Z",
+          "end_utc": "2026-12-08T13:30:00Z",
+          "start_local": "2026-12-08T14:15:00+01:00",
+          "end_local": "2026-12-08T14:30:00+01:00",
+          "price_per_mwh_eur": 306.36,
+          "price_per_kwh_eur": 0.30636,
+          "price_per_kwh": 0.28365872400000003,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T13:30:00Z",
+          "end_utc": "2026-12-08T13:45:00Z",
+          "start_local": "2026-12-08T14:30:00+01:00",
+          "end_local": "2026-12-08T14:45:00+01:00",
+          "price_per_mwh_eur": 316.48,
+          "price_per_kwh_eur": 0.31648000000000004,
+          "price_per_kwh": 0.293028832,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T13:45:00Z",
+          "end_utc": "2026-12-08T14:00:00Z",
+          "start_local": "2026-12-08T14:45:00+01:00",
+          "end_local": "2026-12-08T15:00:00+01:00",
+          "price_per_mwh_eur": 319.96,
+          "price_per_kwh_eur": 0.31995999999999997,
+          "price_per_kwh": 0.29625096399999995,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T14:00:00Z",
+          "end_utc": "2026-12-08T14:15:00Z",
+          "start_local": "2026-12-08T15:00:00+01:00",
+          "end_local": "2026-12-08T15:15:00+01:00",
+          "price_per_mwh_eur": 310.0,
+          "price_per_kwh_eur": 0.31,
+          "price_per_kwh": 0.287029,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T14:15:00Z",
+          "end_utc": "2026-12-08T14:30:00Z",
+          "start_local": "2026-12-08T15:15:00+01:00",
+          "end_local": "2026-12-08T15:30:00+01:00",
+          "price_per_mwh_eur": 309.78,
+          "price_per_kwh_eur": 0.30978,
+          "price_per_kwh": 0.286825302,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T14:30:00Z",
+          "end_utc": "2026-12-08T14:45:00Z",
+          "start_local": "2026-12-08T15:30:00+01:00",
+          "end_local": "2026-12-08T15:45:00+01:00",
+          "price_per_mwh_eur": 319.03,
+          "price_per_kwh_eur": 0.31903,
+          "price_per_kwh": 0.29538987699999997,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T14:45:00Z",
+          "end_utc": "2026-12-08T15:00:00Z",
+          "start_local": "2026-12-08T15:45:00+01:00",
+          "end_local": "2026-12-08T16:00:00+01:00",
+          "price_per_mwh_eur": 331.43,
+          "price_per_kwh_eur": 0.33143,
+          "price_per_kwh": 0.30687103699999996,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T15:00:00Z",
+          "end_utc": "2026-12-08T15:15:00Z",
+          "start_local": "2026-12-08T16:00:00+01:00",
+          "end_local": "2026-12-08T16:15:00+01:00",
+          "price_per_mwh_eur": 308.31,
+          "price_per_kwh_eur": 0.30831000000000003,
+          "price_per_kwh": 0.285464229,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T15:15:00Z",
+          "end_utc": "2026-12-08T15:30:00Z",
+          "start_local": "2026-12-08T16:15:00+01:00",
+          "end_local": "2026-12-08T16:30:00+01:00",
+          "price_per_mwh_eur": 310.07,
+          "price_per_kwh_eur": 0.31007,
+          "price_per_kwh": 0.287093813,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T15:30:00Z",
+          "end_utc": "2026-12-08T15:45:00Z",
+          "start_local": "2026-12-08T16:30:00+01:00",
+          "end_local": "2026-12-08T16:45:00+01:00",
+          "price_per_mwh_eur": 341.35,
+          "price_per_kwh_eur": 0.34135000000000004,
+          "price_per_kwh": 0.316055965,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T15:45:00Z",
+          "end_utc": "2026-12-08T16:00:00Z",
+          "start_local": "2026-12-08T16:45:00+01:00",
+          "end_local": "2026-12-08T17:00:00+01:00",
+          "price_per_mwh_eur": 369.12,
+          "price_per_kwh_eur": 0.36912,
+          "price_per_kwh": 0.34176820799999996,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T16:00:00Z",
+          "end_utc": "2026-12-08T16:15:00Z",
+          "start_local": "2026-12-08T17:00:00+01:00",
+          "end_local": "2026-12-08T17:15:00+01:00",
+          "price_per_mwh_eur": 304.62,
+          "price_per_kwh_eur": 0.30462,
+          "price_per_kwh": 0.282047658,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T16:15:00Z",
+          "end_utc": "2026-12-08T16:30:00Z",
+          "start_local": "2026-12-08T17:15:00+01:00",
+          "end_local": "2026-12-08T17:30:00+01:00",
+          "price_per_mwh_eur": 299.0,
+          "price_per_kwh_eur": 0.299,
+          "price_per_kwh": 0.2768441,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T16:30:00Z",
+          "end_utc": "2026-12-08T16:45:00Z",
+          "start_local": "2026-12-08T17:30:00+01:00",
+          "end_local": "2026-12-08T17:45:00+01:00",
+          "price_per_mwh_eur": 307.97,
+          "price_per_kwh_eur": 0.30797,
+          "price_per_kwh": 0.285149423,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T16:45:00Z",
+          "end_utc": "2026-12-08T17:00:00Z",
+          "start_local": "2026-12-08T17:45:00+01:00",
+          "end_local": "2026-12-08T18:00:00+01:00",
+          "price_per_mwh_eur": 308.81,
+          "price_per_kwh_eur": 0.30881000000000003,
+          "price_per_kwh": 0.28592717900000003,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T17:00:00Z",
+          "end_utc": "2026-12-08T17:15:00Z",
+          "start_local": "2026-12-08T18:00:00+01:00",
+          "end_local": "2026-12-08T18:15:00+01:00",
+          "price_per_mwh_eur": 323.65,
+          "price_per_kwh_eur": 0.32365,
+          "price_per_kwh": 0.299667535,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T17:15:00Z",
+          "end_utc": "2026-12-08T17:30:00Z",
+          "start_local": "2026-12-08T18:15:00+01:00",
+          "end_local": "2026-12-08T18:30:00+01:00",
+          "price_per_mwh_eur": 313.69,
+          "price_per_kwh_eur": 0.31369,
+          "price_per_kwh": 0.290445571,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T17:30:00Z",
+          "end_utc": "2026-12-08T17:45:00Z",
+          "start_local": "2026-12-08T18:30:00+01:00",
+          "end_local": "2026-12-08T18:45:00+01:00",
+          "price_per_mwh_eur": 310.59,
+          "price_per_kwh_eur": 0.31059,
+          "price_per_kwh": 0.28757528099999996,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T17:45:00Z",
+          "end_utc": "2026-12-08T18:00:00Z",
+          "start_local": "2026-12-08T18:45:00+01:00",
+          "end_local": "2026-12-08T19:00:00+01:00",
+          "price_per_mwh_eur": 310.07,
+          "price_per_kwh_eur": 0.31007,
+          "price_per_kwh": 0.287093813,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T18:00:00Z",
+          "end_utc": "2026-12-08T18:15:00Z",
+          "start_local": "2026-12-08T19:00:00+01:00",
+          "end_local": "2026-12-08T19:15:00+01:00",
+          "price_per_mwh_eur": 319.07,
+          "price_per_kwh_eur": 0.31907,
+          "price_per_kwh": 0.295426913,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T18:15:00Z",
+          "end_utc": "2026-12-08T18:30:00Z",
+          "start_local": "2026-12-08T19:15:00+01:00",
+          "end_local": "2026-12-08T19:30:00+01:00",
+          "price_per_mwh_eur": 311.09,
+          "price_per_kwh_eur": 0.31109,
+          "price_per_kwh": 0.288038231,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T18:30:00Z",
+          "end_utc": "2026-12-08T18:45:00Z",
+          "start_local": "2026-12-08T19:30:00+01:00",
+          "end_local": "2026-12-08T19:45:00+01:00",
+          "price_per_mwh_eur": 310.09,
+          "price_per_kwh_eur": 0.31009,
+          "price_per_kwh": 0.28711233099999994,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T18:45:00Z",
+          "end_utc": "2026-12-08T19:00:00Z",
+          "start_local": "2026-12-08T19:45:00+01:00",
+          "end_local": "2026-12-08T20:00:00+01:00",
+          "price_per_mwh_eur": 300.47,
+          "price_per_kwh_eur": 0.30047,
+          "price_per_kwh": 0.278205173,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T19:00:00Z",
+          "end_utc": "2026-12-08T19:15:00Z",
+          "start_local": "2026-12-08T20:00:00+01:00",
+          "end_local": "2026-12-08T20:15:00+01:00",
+          "price_per_mwh_eur": 299.0,
+          "price_per_kwh_eur": 0.299,
+          "price_per_kwh": 0.2768441,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T19:15:00Z",
+          "end_utc": "2026-12-08T19:30:00Z",
+          "start_local": "2026-12-08T20:15:00+01:00",
+          "end_local": "2026-12-08T20:30:00+01:00",
+          "price_per_mwh_eur": 289.94,
+          "price_per_kwh_eur": 0.28994,
+          "price_per_kwh": 0.268455446,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T19:30:00Z",
+          "end_utc": "2026-12-08T19:45:00Z",
+          "start_local": "2026-12-08T20:30:00+01:00",
+          "end_local": "2026-12-08T20:45:00+01:00",
+          "price_per_mwh_eur": 279.94,
+          "price_per_kwh_eur": 0.27994,
+          "price_per_kwh": 0.259196446,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T19:45:00Z",
+          "end_utc": "2026-12-08T20:00:00Z",
+          "start_local": "2026-12-08T20:45:00+01:00",
+          "end_local": "2026-12-08T21:00:00+01:00",
+          "price_per_mwh_eur": 269.04,
+          "price_per_kwh_eur": 0.26904,
+          "price_per_kwh": 0.24910413599999998,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T20:00:00Z",
+          "end_utc": "2026-12-08T20:15:00Z",
+          "start_local": "2026-12-08T21:00:00+01:00",
+          "end_local": "2026-12-08T21:15:00+01:00",
+          "price_per_mwh_eur": 262.99,
+          "price_per_kwh_eur": 0.26299,
+          "price_per_kwh": 0.243502441,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T20:15:00Z",
+          "end_utc": "2026-12-08T20:30:00Z",
+          "start_local": "2026-12-08T21:15:00+01:00",
+          "end_local": "2026-12-08T21:30:00+01:00",
+          "price_per_mwh_eur": 248.8,
+          "price_per_kwh_eur": 0.24880000000000002,
+          "price_per_kwh": 0.23036392,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T20:30:00Z",
+          "end_utc": "2026-12-08T20:45:00Z",
+          "start_local": "2026-12-08T21:30:00+01:00",
+          "end_local": "2026-12-08T21:45:00+01:00",
+          "price_per_mwh_eur": 244.5,
+          "price_per_kwh_eur": 0.2445,
+          "price_per_kwh": 0.22638255,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T20:45:00Z",
+          "end_utc": "2026-12-08T21:00:00Z",
+          "start_local": "2026-12-08T21:45:00+01:00",
+          "end_local": "2026-12-08T22:00:00+01:00",
+          "price_per_mwh_eur": 243.71,
+          "price_per_kwh_eur": 0.24371,
+          "price_per_kwh": 0.225651089,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T21:00:00Z",
+          "end_utc": "2026-12-08T21:15:00Z",
+          "start_local": "2026-12-08T22:00:00+01:00",
+          "end_local": "2026-12-08T22:15:00+01:00",
+          "price_per_mwh_eur": 246.7,
+          "price_per_kwh_eur": 0.24669999999999997,
+          "price_per_kwh": 0.22841952999999995,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T21:15:00Z",
+          "end_utc": "2026-12-08T21:30:00Z",
+          "start_local": "2026-12-08T22:15:00+01:00",
+          "end_local": "2026-12-08T22:30:00+01:00",
+          "price_per_mwh_eur": 246.42,
+          "price_per_kwh_eur": 0.24642,
+          "price_per_kwh": 0.228160278,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T21:30:00Z",
+          "end_utc": "2026-12-08T21:45:00Z",
+          "start_local": "2026-12-08T22:30:00+01:00",
+          "end_local": "2026-12-08T22:45:00+01:00",
+          "price_per_mwh_eur": 244.3,
+          "price_per_kwh_eur": 0.24430000000000002,
+          "price_per_kwh": 0.22619737,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T21:45:00Z",
+          "end_utc": "2026-12-08T22:00:00Z",
+          "start_local": "2026-12-08T22:45:00+01:00",
+          "end_local": "2026-12-08T23:00:00+01:00",
+          "price_per_mwh_eur": 242.58,
+          "price_per_kwh_eur": 0.24258000000000002,
+          "price_per_kwh": 0.224604822,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T22:00:00Z",
+          "end_utc": "2026-12-08T22:15:00Z",
+          "start_local": "2026-12-08T23:00:00+01:00",
+          "end_local": "2026-12-08T23:15:00+01:00",
+          "price_per_mwh_eur": 241.01,
+          "price_per_kwh_eur": 0.24101,
+          "price_per_kwh": 0.223151159,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T22:15:00Z",
+          "end_utc": "2026-12-08T22:30:00Z",
+          "start_local": "2026-12-08T23:15:00+01:00",
+          "end_local": "2026-12-08T23:30:00+01:00",
+          "price_per_mwh_eur": 236.4,
+          "price_per_kwh_eur": 0.2364,
+          "price_per_kwh": 0.21888275999999998,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T22:30:00Z",
+          "end_utc": "2026-12-08T22:45:00Z",
+          "start_local": "2026-12-08T23:30:00+01:00",
+          "end_local": "2026-12-08T23:45:00+01:00",
+          "price_per_mwh_eur": 228.25,
+          "price_per_kwh_eur": 0.22825,
+          "price_per_kwh": 0.211336675,
+          "currency": "CHF"
+        },
+        {
+          "start_utc": "2026-12-08T22:45:00Z",
+          "end_utc": "2026-12-08T23:00:00Z",
+          "start_local": "2026-12-08T23:45:00+01:00",
+          "end_local": "2026-12-09T00:00:00+01:00",
+          "price_per_mwh_eur": 207.62,
+          "price_per_kwh_eur": 0.20762,
+          "price_per_kwh": 0.192235358,
           "currency": "CHF"
         }
       ]
