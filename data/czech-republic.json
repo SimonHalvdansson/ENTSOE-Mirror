@@ -3863,9 +3863,16 @@
           "price_per_kwh": 4.08209175,
           "currency": "CZK"
         }
+      ],
+      "error": "The read operation timed out",
+      "retained_dates": [
+        "2026-12-11",
+        "2026-12-12"
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "The read operation timed out"
+  ],
+  "error": "No areas fetched successfully for CZ."
 }

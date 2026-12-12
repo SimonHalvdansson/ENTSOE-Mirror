@@ -3863,6 +3863,11 @@
           "price_per_kwh": 0.18731,
           "currency": "EUR"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-11",
+        "2026-12-12"
       ]
     },
     {
@@ -5789,6 +5794,11 @@
           "price_per_kwh": 0.18731,
           "currency": "EUR"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-11",
+        "2026-12-12"
       ]
     },
     {
@@ -7715,6 +7725,11 @@
           "price_per_kwh": 0.18731,
           "currency": "EUR"
         }
+      ],
+      "error": "HTTP Error 527: status code 527",
+      "retained_dates": [
+        "2026-12-11",
+        "2026-12-12"
       ]
     },
     {
@@ -9641,6 +9656,11 @@
           "price_per_kwh": 0.18731,
           "currency": "EUR"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-11",
+        "2026-12-12"
       ]
     },
     {
@@ -11567,6 +11587,11 @@
           "price_per_kwh": 0.18731,
           "currency": "EUR"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-11",
+        "2026-12-12"
       ]
     },
     {
@@ -13493,6 +13518,11 @@
           "price_per_kwh": 0.18731,
           "currency": "EUR"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-11",
+        "2026-12-12"
       ]
     },
     {
@@ -15419,9 +15449,22 @@
           "price_per_kwh": 0.18731,
           "currency": "EUR"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-11",
+        "2026-12-12"
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "HTTP Error 599: status code 599",
+    "HTTP Error 599: status code 599",
+    "HTTP Error 527: status code 527",
+    "HTTP Error 599: status code 599",
+    "HTTP Error 599: status code 599",
+    "HTTP Error 599: status code 599",
+    "HTTP Error 599: status code 599"
+  ],
+  "error": "No areas fetched successfully for IT."
 }

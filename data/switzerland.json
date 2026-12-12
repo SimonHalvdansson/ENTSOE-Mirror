@@ -3863,9 +3863,16 @@
           "price_per_kwh": 0.160447626,
           "currency": "CHF"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-11",
+        "2026-12-12"
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "HTTP Error 599: status code 599"
+  ],
+  "error": "No areas fetched successfully for CH."
 }
