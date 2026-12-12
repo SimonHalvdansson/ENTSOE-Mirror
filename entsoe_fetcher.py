@@ -3,13 +3,16 @@ from __future__ import annotations
 import json
 import os
 import re
+import time as wall_time
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from datetime import date, datetime, time, timedelta, timezone, tzinfo
+from email.utils import parsedate_to_datetime
+from http.client import IncompleteRead
 from math import isfinite
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode
+from urllib.parse import quote_plus, urlencode
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
@@ -25,6 +28,8 @@ USER_AGENT = "spotprice-fetcher/1.0 (+github-actions)"
 QUARTER_HOUR = timedelta(minutes=15)
 RETAINED_PAST_DAYS = 1
 RETAINED_FUTURE_DAYS = 1
+TRANSIENT_HTTP_STATUS = {408, 429, 500, 502, 503, 504}
+MAX_RETRY_WAIT_SECONDS = 5
 
 
 @dataclass(frozen=True)
@@ -314,6 +319,47 @@ def fetch_text(url: str, timeout: int) -> str:
         return response.read().decode("utf-8")
 
 
+def retry_after_seconds(error: HTTPError) -> float:
+    value = error.headers.get("Retry-After") if error.headers else None
+    if value is not None:
+        try:
+            return max(0, int(value))
+        except ValueError:
+            try:
+                return max(0, (parsedate_to_datetime(value) - datetime.now(timezone.utc)).total_seconds())
+            except (TypeError, ValueError, OverflowError):
+                pass
+    return 1
+
+
+def fetch_entsoe_text(url: str) -> str:
+    """Retry once only on likely transient transport or HTTP failures."""
+    try:
+        return fetch_text(url=url, timeout=30)
+    except HTTPError as exc:
+        if exc.code not in TRANSIENT_HTTP_STATUS:
+            raise
+        delay = retry_after_seconds(exc)
+        if delay > MAX_RETRY_WAIT_SECONDS:
+            # Do not violate upstream backoff or stall every other bidding zone.
+            raise
+    except URLError as exc:
+        if not isinstance(exc.reason, (TimeoutError, ConnectionError, IncompleteRead)):
+            raise
+        delay = 1
+    except (TimeoutError, ConnectionError, IncompleteRead):
+        delay = 1
+    wall_time.sleep(delay)
+    return fetch_text(url=url, timeout=30)
+
+
+def redact_error(error: Exception, api_key: str) -> str:
+    message = str(error) or type(error).__name__
+    if api_key:
+        message = message.replace(quote_plus(api_key), "[redacted]").replace(api_key, "[redacted]")
+    return message
+
+
 def fetch_exchange_rates() -> dict[str, float]:
     xml_text = fetch_text(url=ECB_RATES_URL, timeout=20)
     root = ET.fromstring(xml_text)
@@ -449,6 +495,7 @@ def parse_entsoe_prices(xml_text: str, zone: ZoneInfo) -> list[dict]:
             find_first_text(time_series, "classificationSequence_AttributeInstanceComponent.position")
         )
         series_mrid = parse_optional_int(find_first_text(time_series, "mRID"))
+        curve_type = find_first_text(time_series, "curveType")
 
         for period in time_series:
             if xml_local_name(period.tag) != "Period":
@@ -460,40 +507,74 @@ def parse_entsoe_prices(xml_text: str, zone: ZoneInfo) -> list[dict]:
                 continue
 
             base_start = datetime.fromisoformat(start_str.replace("Z", "+00:00"))
+            end_str = find_first_text(period, "end")
+            period_end = datetime.fromisoformat(end_str.replace("Z", "+00:00")) if end_str else None
             resolution = parse_duration(resolution_str)
+            if resolution <= timedelta(0) or base_start.utcoffset() is None:
+                continue
+            if period_end is not None and (
+                period_end.utcoffset() is None or period_end <= base_start
+            ):
+                continue
+            if curve_type == "A03" and period_end is None:
+                # An open-ended step is not a recoverable source interval.
+                continue
+
             points = [node for node in period if xml_local_name(node.tag) == "Point"]
-            series_point_count = len(points)
-
+            values: dict[int, float | None] = {}
             for point in points:
-                position_str = find_first_text(point, "position")
-                price_str = find_first_text(point, "price.amount")
-                if not position_str or not price_str:
+                position = parse_optional_int(find_first_text(point, "position"))
+                if position is None or position < 1:
+                    if curve_type == "A03":
+                        # A malformed change point makes the extent of the other steps ambiguous.
+                        values.clear()
+                        break
                     continue
-
                 try:
-                    position = int(position_str)
-                    price_per_mwh_eur = float(price_str)
+                    price = float(find_first_text(point, "price.amount") or "nan")
                 except ValueError:
+                    price = float("nan")
+                if position in values:
+                    # Conflicting values at the same position cannot define a trustworthy step.
+                    if values[position] != price:
+                        values[position] = None
+                else:
+                    values[position] = price if isfinite(price) else None
+
+            positions = sorted(values)
+            for index, position in enumerate(positions):
+                price_per_mwh_eur = values[position]
+                if price_per_mwh_eur is None:
                     continue
+                start = base_start + (position - 1) * resolution
+                # A03 is a variable-sized block: a value remains in force through
+                # the next change point, but never past this Period's stated end.
+                # A01 (and an unspecified curve type) only defines its actual points.
+                if curve_type == "A03":
+                    stop = period_end
+                    if index + 1 < len(positions):
+                        stop = min(stop, base_start + (positions[index + 1] - 1) * resolution)
+                else:
+                    stop = start + resolution
+                    if period_end is not None:
+                        stop = min(stop, period_end)
 
-                period_start_utc = base_start + (max(position - 1, 0) * resolution)
-                period_end_utc = period_start_utc + resolution
-                period_start_local = period_start_utc.astimezone(zone)
-                period_end_local = period_end_utc.astimezone(zone)
-
-                prices.append(
-                    {
-                        "start_utc": iso_z(period_start_utc),
-                        "end_utc": iso_z(period_end_utc),
-                        "start_local": period_start_local.isoformat(),
-                        "end_local": period_end_local.isoformat(),
-                        "price_per_mwh_eur": price_per_mwh_eur,
-                        "price_per_kwh_eur": price_per_mwh_eur / 1000.0,
-                        "_classification_sequence": classification_sequence,
-                        "_series_mrid": series_mrid,
-                        "_series_point_count": series_point_count,
-                    }
-                )
+                while start + resolution <= stop:
+                    end = start + resolution
+                    prices.append(
+                        {
+                            "start_utc": iso_z(start),
+                            "end_utc": iso_z(end),
+                            "start_local": start.astimezone(zone).isoformat(),
+                            "end_local": end.astimezone(zone).isoformat(),
+                            "price_per_mwh_eur": price_per_mwh_eur,
+                            "price_per_kwh_eur": price_per_mwh_eur / 1000.0,
+                            "_classification_sequence": classification_sequence,
+                            "_series_mrid": series_mrid,
+                            "_series_point_count": len(points),
+                        }
+                    )
+                    start = end
 
     return dedupe_entsoe_prices(prices)
 
@@ -510,41 +591,6 @@ def parse_entsoe_error(xml_text: str) -> str | None:
     return f"{code}: {reason}" if code else reason
 
 
-def fill_missing_quarter_hour_prices(prices: list[dict], zone: ZoneInfo) -> list[dict]:
-    if len(prices) < 2:
-        return prices
-
-    filled_prices = [prices[0]]
-    for entry in prices[1:]:
-        previous = filled_prices[-1]
-        previous_start_utc = datetime.fromisoformat(previous["start_utc"].replace("Z", "+00:00"))
-        previous_end_utc = datetime.fromisoformat(previous["end_utc"].replace("Z", "+00:00"))
-        entry_start_utc = datetime.fromisoformat(entry["start_utc"].replace("Z", "+00:00"))
-        previous_duration = previous_end_utc - previous_start_utc
-
-        if previous_duration == QUARTER_HOUR and entry_start_utc > previous_end_utc:
-            fill_start_utc = previous_end_utc
-            while fill_start_utc < entry_start_utc:
-                fill_end_utc = fill_start_utc + QUARTER_HOUR
-                fill_start_local = fill_start_utc.astimezone(zone)
-                fill_end_local = fill_end_utc.astimezone(zone)
-                filled_prices.append(
-                    {
-                        **previous,
-                        "start_utc": iso_z(fill_start_utc),
-                        "end_utc": iso_z(fill_end_utc),
-                        "start_local": fill_start_local.isoformat(),
-                        "end_local": fill_end_local.isoformat(),
-                    }
-                )
-                fill_start_utc = fill_end_utc
-                previous = filled_prices[-1]
-
-        filled_prices.append(entry)
-
-    return filled_prices
-
-
 def fetch_area_prices(
     api_key: str,
     area: AreaConfig,
@@ -556,7 +602,7 @@ def fetch_area_prices(
     rates: dict[str, float],
 ) -> dict:
     url = build_entsoe_url(api_key=api_key, eic_code=area.eic_code, start_utc=start_utc, end_utc=end_utc)
-    xml_text = fetch_text(url=url, timeout=30)
+    xml_text = fetch_entsoe_text(url)
 
     prices_all = parse_entsoe_prices(xml_text=xml_text, zone=zone)
     if not prices_all:
@@ -571,16 +617,7 @@ def fetch_area_prices(
     )
 
     if not prices_eur:
-        # If no data exists in the expected delivery window yet, keep the
-        # freshest complete delivery day instead of failing the area.
-        day_buckets: dict = {}
-        for entry in prices_all:
-            day = datetime.fromisoformat(entry["start_local"]).date()
-            day_buckets.setdefault(day, []).append(entry)
-        selected_day = max(day_buckets.keys(), key=lambda day: (len(day_buckets[day]), day))
-        prices_eur = day_buckets[selected_day]
-
-    prices_eur = fill_missing_quarter_hour_prices(prices=prices_eur, zone=zone)
+        raise RuntimeError("No ENTSOE prices in the retained delivery window.")
 
     prices_local = []
     for entry in prices_eur:
@@ -599,7 +636,114 @@ def fetch_area_prices(
     }
 
 
-def fetch_country_payload(country: CountryConfig, api_key: str, rates: dict[str, float]) -> dict:
+def load_previous_payload(destination: Path) -> dict:
+    try:
+        payload = json.loads(destination.read_text(encoding="utf-8"))
+        return payload if isinstance(payload, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def previous_exchange_rate(payload: dict, country: CountryConfig) -> dict | None:
+    info = payload.get("exchange_rate")
+    if not isinstance(info, dict) or (info.get("base"), info.get("quote")) != ("EUR", country.currency):
+        return None
+    rate = info.get("rate")
+    if type(rate) not in (int, float) or not isfinite(rate) or rate <= 0:
+        return None
+    if country.currency == "RSD" and (info.get("source") != RSD_RATE_SOURCE or rate == 1):
+        return None
+    return info
+
+
+def day_bounds(day: date, zone: ZoneInfo) -> tuple[datetime, datetime]:
+    return (
+        datetime.combine(day, time.min, zone).astimezone(timezone.utc),
+        datetime.combine(day + timedelta(days=1), time.min, zone).astimezone(timezone.utc),
+    )
+
+
+def source_days(
+    rows: list[dict], zone: ZoneInfo, delivery_dates: set[date],
+) -> dict[date, tuple[timedelta, list[dict]]]:
+    groups: dict[date, list[tuple[datetime, datetime, dict]]] = {}
+    if not isinstance(rows, list):
+        return {}
+    for row in rows:
+        try:
+            start = datetime.fromisoformat(row["start_utc"])
+            end = datetime.fromisoformat(row["end_utc"])
+            euro = row["price_per_kwh_eur"]
+            if start.utcoffset() is None or end.utcoffset() is None:
+                continue
+            day = start.astimezone(zone).date()
+            if day not in delivery_dates:
+                continue
+            day_start, day_end = day_bounds(day, zone)
+            if not day_start <= start < end <= day_end or type(euro) not in (float, int) or not isfinite(euro):
+                continue
+        except (KeyError, TypeError, ValueError, OverflowError):
+            continue
+        groups.setdefault(day, []).append((start, end, row))
+
+    days = {}
+    for day, group in groups.items():
+        group.sort(key=lambda item: item[0])
+        # Do not count one hourly quote and its overlapping quarter hours as two
+        # independent reports or mix partial snapshots into an apparent full day.
+        if any(left[1] > right[0] for left, right in zip(group, group[1:])):
+            continue
+        coverage = sum((end - start for start, end, _ in group), timedelta(0))
+        days[day] = (coverage, [row for _, _, row in group])
+    return days
+
+
+def merge_area_days(
+    fresh: dict,
+    previous: dict,
+    delivery_dates: set[date],
+    zone: ZoneInfo,
+    currency: str,
+    exchange_rate: dict | None,
+) -> dict:
+    fresh_days = source_days(fresh["prices"], zone, delivery_dates)
+    previous_days = source_days(previous.get("prices", []), zone, delivery_dates)
+    retained_dates = []
+    incomplete_dates = []
+    prices = []
+    for day in sorted(delivery_dates):
+        coverage, rows = fresh_days.get(day, (timedelta(0), []))
+        old_coverage, old_rows = previous_days.get(day, (timedelta(0), []))
+        if exchange_rate is not None and old_coverage > coverage:
+            coverage = old_coverage
+            rows = [
+                {
+                    **row,
+                    "price_per_kwh": row["price_per_kwh_eur"] * exchange_rate["rate"],
+                    "currency": currency,
+                }
+                for row in old_rows
+            ]
+            retained_dates.append(day.isoformat())
+        if rows:
+            start, end = day_bounds(day, zone)
+            if coverage < end - start:
+                incomplete_dates.append(day.isoformat())
+            prices.extend(rows)
+
+    result = {**fresh, "prices": prices}
+    if retained_dates:
+        result["retained_dates"] = retained_dates
+    if incomplete_dates:
+        result["incomplete_dates"] = incomplete_dates
+    if fresh["prices"] and not fresh_days:
+        result["error"] = "No usable ENTSOE price intervals in the retained delivery window."
+    return result
+
+
+def fetch_country_payload(
+    country: CountryConfig, api_key: str, rates: dict[str, float], previous: dict | None = None,
+) -> dict:
     zone = ZoneInfo(country.timezone_name)
     now_local = datetime.now(zone)
     # Some bidding zones return 999 for A44 unless the requested interval
@@ -630,34 +774,49 @@ def fetch_country_payload(country: CountryConfig, api_key: str, rates: dict[str,
     except (URLError, TimeoutError, ValueError) as exc:
         rate_error = str(exc)
 
+    delivery_dates = retained_delivery_dates(now_local)
+    previous = previous or {}
+    old_rate = previous_exchange_rate(previous, country)
+    old_areas = previous.get("areas", [])
+    previous_by_area = {
+        (item.get("area_code"), item.get("eic_code")): item
+        for item in old_areas
+        if isinstance(item, dict)
+    } if isinstance(old_areas, list) else {}
+    if not previous_by_area:
+        previous_by_area[(previous.get("area_code"), previous.get("eic_code"))] = previous
+    # Do not resurrect old unconverted Serbia snapshots.
+    if country.currency == "RSD" and old_rate is None:
+        previous_by_area = {}
+    rate_for_retained = exchange_rate or old_rate
+
     area_results: list[dict] = []
+    fetched_fresh_area = False
     for area in country.areas:
         try:
             if rate_error is not None:
                 raise ValueError(rate_error)
-            area_results.append(
-                fetch_area_prices(
-                    api_key=api_key,
-                    area=area,
-                    zone=zone,
-                    now_local=now_local,
-                    start_utc=start_utc,
-                    end_utc=end_utc,
-                    currency=country.currency,
-                    rates=rates,
-                )
+            fresh = fetch_area_prices(
+                api_key=api_key, area=area, zone=zone, now_local=now_local,
+                start_utc=start_utc, end_utc=end_utc, currency=country.currency, rates=rates,
             )
-        except (HTTPError, URLError, RuntimeError, TimeoutError, ET.ParseError, ValueError) as exc:
-            print(f"Warning: {country.country_code}/{area.code} failed: {exc}")
-            area_results.append(
-                {
-                    "area_code": area.code,
-                    "eic_code": area.eic_code,
-                    "prices": [],
-                    "error": str(exc),
-                }
-            )
+        except (URLError, RuntimeError, TimeoutError, ConnectionError, IncompleteRead, ET.ParseError, ValueError) as exc:
+            error = redact_error(exc, api_key)
+            print(f"Warning: {country.country_code}/{area.code} failed: {error}")
+            fresh = {"area_code": area.code, "eic_code": area.eic_code, "prices": [], "error": error}
+        area_result = merge_area_days(
+            fresh, previous_by_area.get((area.code, area.eic_code), {}),
+            delivery_dates, zone, country.currency, rate_for_retained,
+        )
+        area_results.append(area_result)
+        kept = set(area_result.get("retained_dates", []))
+        fetched_fresh_area |= any(
+            datetime.fromisoformat(row["start_local"]).date().isoformat() not in kept
+            for row in area_result["prices"]
+        )
 
+    if exchange_rate is None and any(item.get("retained_dates") for item in area_results):
+        exchange_rate = rate_for_retained
     successful_areas = [item for item in area_results if item.get("prices")]
     default_area_code = country.areas[0].code
     default_area = next((item for item in area_results if item["area_code"] == default_area_code), None)
@@ -665,7 +824,7 @@ def fetch_country_payload(country: CountryConfig, api_key: str, rates: dict[str,
         default_area = successful_areas[0] if successful_areas else area_results[0]
 
     country_error = None
-    if not successful_areas:
+    if not fetched_fresh_area:
         country_error = f"No areas fetched successfully for {country.country_code}."
 
     return {
@@ -731,30 +890,6 @@ def write_country_index() -> None:
     print(f"Wrote {destination}")
 
 
-def can_keep_previous_payload(destination: Path, country: CountryConfig) -> bool:
-    if not destination.exists():
-        return False
-    if country.currency != "RSD":
-        return True
-
-    # Older Serbia snapshots labelled unconverted euro prices as dinars.
-    # Only retain a previously converted Serbia snapshot when a refresh fails.
-    try:
-        previous = json.loads(destination.read_text(encoding="utf-8"))
-        rate = previous["exchange_rate"]
-        return bool(previous["prices"]) and (
-            rate["source"] == RSD_RATE_SOURCE
-            and rate["base"] == "EUR"
-            and rate["quote"] == "RSD"
-            and type(rate["rate"]) in (int, float)
-            and isfinite(rate["rate"])
-            and rate["rate"] > 0
-            and rate["rate"] != 1
-        )
-    except (OSError, KeyError, TypeError, ValueError):
-        return False
-
-
 def main() -> None:
     api_key = os.environ.get("ENTSOE_API_KEY", "").strip()
     if not api_key:
@@ -766,19 +901,17 @@ def main() -> None:
 
     for country in COUNTRIES:
         try:
-            payload = fetch_country_payload(country=country, api_key=api_key, rates=rates)
-
-            # Avoid overwriting a previously good country file with an all-error payload.
             destination = OUTPUT_DIR / f"{country.slug}.json"
-            if payload.get("error") and can_keep_previous_payload(destination, country):
-                failures.append(f"{country.country_code}: {payload['error']} (kept previous file)")
-                continue
+            payload = fetch_country_payload(
+                country=country, api_key=api_key, rates=rates,
+                previous=load_previous_payload(destination),
+            )
 
             write_payload(country_slug=country.slug, payload=payload)
             if payload.get("error"):
                 failures.append(f"{country.country_code}: {payload['error']}")
         except Exception as exc:  # noqa: BLE001
-            failures.append(f"{country.country_code}: {exc}")
+            failures.append(f"{country.country_code}: {redact_error(exc, api_key)}")
 
     write_country_index()
 

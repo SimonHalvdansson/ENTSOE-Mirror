@@ -6,3 +6,33 @@ This site is GitHub Pages friendly and does not require a runtime API.
 
 - Country list comes from [`data/countries.json`](data/countries.json).
 - Country data comes from `data/<slug>.json`.
+## Price feeds
+
+The refresh publishes **both** formats in the same Git commit. Existing clients
+can keep using `data/` (no migration required). The dashboard reads current
+prices directly from the repository's raw `main` assets, so refreshes do not
+depend on a separate Pages deployment.
+
+- `data-v2/countries.json`: `{"version":2,"countries":[...]}`, with the same
+  country entries as the legacy catalog.
+- `data-v2/<country>.json`: country metadata, one currency and exchange-rate
+  record for the country, and one `areas` entry per bidding zone. The
+  `default_area_code` refers to a zone; its prices are not duplicated.
+- An area's `runs` are arrays of
+  `[startEpochSeconds, stepSeconds, pricesPerMWhEUR, optionalLocalPricesPerKWh]`.
+  Each price at index `i` covers the half-open UTC interval
+  `[start + i*step, start + (i+1)*step)`. A break in coverage or change of
+  interval length starts a new run; missing prices are not represented as zero.
+  Use the IANA `timezone` for delivery dates and display, including DST.
+- Divide EUR/MWh by 1,000 for EUR/kWh, then multiply by the published
+  `exchange_rate.rate` for local currency (1 for EUR). When present, the last
+  array gives exact local prices instead. Negative prices are valid.
+- An area can have zero runs. `retained_dates` identifies local delivery dates
+  carried forward after an unsuccessful or incomplete refresh;
+  `incomplete_dates` identifies days where the published coverage is partial.
+  The metadata never shifts an older delivery price to a new date.
+
+Run `python compact_feed.py` to regenerate and report raw and per-file gzip
+sizes on the same snapshots. `python compact_feed.py --check` checks the
+committed output without rewriting it. The live website also falls back to the
+legacy feed if v2 is unavailable or invalid, not when a valid area is empty.

@@ -75,10 +75,15 @@ class ExchangeRateTests(unittest.TestCase):
         for source, rate, keep in (("ECB eurofxref-daily", 1.0, False), (fetcher.RSD_RATE_SOURCE, 117.6479, True)):
             with self.subTest(source=source), tempfile.TemporaryDirectory() as temporary:
                 directory = Path(temporary)
+                area = SERBIA.areas[0]
+                prices = [{
+                    **fetcher.parse_entsoe_prices(PRICE_XML, fetcher.ZoneInfo(SERBIA.timezone_name))[0],
+                    "price_per_kwh": 0.492 * rate, "currency": "RSD",
+                }]
                 previous = {
-                    "currency": "RSD",
+                    "area_code": area.code, "eic_code": area.eic_code, "currency": "RSD",
                     "exchange_rate": {**RSD_QUOTE, "rate": rate, "source": source},
-                    "prices": [{"price_per_kwh": 0.492 * rate}],
+                    "prices": prices,
                 }
                 path = directory / "serbia.json"
                 path.write_text(json.dumps(previous), encoding="utf-8")
@@ -94,7 +99,10 @@ class ExchangeRateTests(unittest.TestCase):
 
                 serbia = json.loads(path.read_text(encoding="utf-8"))
                 if keep:
-                    self.assertEqual(serbia, previous)
+                    self.assertEqual(serbia["prices"], previous["prices"])
+                    self.assertEqual(serbia["exchange_rate"], previous["exchange_rate"])
+                    self.assertEqual(serbia["areas"][0]["retained_dates"], [DAY.isoformat()])
+                    self.assertIn("provider unavailable", serbia["errors"][0])
                 else:
                     self.assertEqual(serbia["prices"], [])
                     self.assertIsNone(serbia["exchange_rate"])

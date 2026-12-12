@@ -1,4 +1,5 @@
 import { createPriceChart } from "./chart.js";
+import { createFeedClient } from "./feed.js";
 import { dayBounds, findCheapestWindow, localDateKey, shiftDateKey, summarizeDay } from "./prices.js";
 
 const elements = {
@@ -13,6 +14,7 @@ const elements = {
   priceValue: document.getElementById("price-value"),
   priceUnit: document.getElementById("price-unit"),
   priceSubtitle: document.getElementById("price-subtitle"),
+  priceFeedStatus: document.getElementById("price-feed-status"),
   curveDate: document.getElementById("curve-date"),
   curveUnit: document.getElementById("curve-unit"),
   curveModes: document.getElementById("curve-modes"),
@@ -33,7 +35,7 @@ const elements = {
 const chart = createPriceChart(document.getElementById("chart"));
 const STORAGE_KEY = "entsoe-selection";
 // Read refreshed data independently of the GitHub Pages deployment.
-const LIVE_DATA_BASE_URL = "https://raw.githubusercontent.com/SimonHalvdansson/ENTSOE-Mirror/refs/heads/main/data/";
+const feed = createFeedClient("https://raw.githubusercontent.com/SimonHalvdansson/ENTSOE-Mirror/refs/heads/main/");
 const IP_LOOKUP_URL = "https://ipapi.co/json/";
 const IP_LOOKUP_TIMEOUT_MS = 5000;
 const DEVICE_LOCATION_TIMEOUT_MS = 8000;
@@ -134,16 +136,8 @@ async function init() {
   }
 }
 
-async function fetchCountryList() {
-  const response = await fetch(new URL("countries.json", LIVE_DATA_BASE_URL), { cache: "no-store" });
-  if (!response.ok) {
-    throw new Error(`Country list failed (${response.status}).`);
-  }
-  const payload = await response.json();
-  if (Array.isArray(payload)) {
-    return payload;
-  }
-  return Array.isArray(payload.countries) ? payload.countries : [];
+function fetchCountryList() {
+  return feed.getCatalog();
 }
 
 function renderCountryOptions(countries) {
@@ -176,12 +170,7 @@ async function loadCountryData(slug, options = {}) {
   renderUnavailable(`Loading ${market?.display_name || slugToTitle(slug)} prices…`, { loading: true });
 
   try {
-    const response = await fetch(new URL(`${encodeURIComponent(slug)}.json`, LIVE_DATA_BASE_URL), { cache: "no-store" });
-    if (!response.ok) {
-      throw new Error(`Data fetch failed (${response.status}).`);
-    }
-
-    const data = await response.json();
+    const data = await feed.getCountry(slug);
     if (request !== state.request) return false;
     state.data = data;
     syncAreaOptions();
@@ -675,10 +664,18 @@ function normalizePoints(entries) {
 }
 
 function renderDashboard() {
-  const points = normalizePoints(getSelectedAreaData().prices || []);
+  const area = getSelectedAreaData();
+  const points = normalizePoints(area.prices);
   if (!points.length) {
-    renderUnavailable("No prices have been published for this price zone.");
+    renderUnavailable(area.error ? "The latest refresh could not load prices for this zone."
+      : "No prices have been published for this price zone.");
     return;
+  }
+  if (area.retainedDates.length) {
+    elements.priceFeedStatus.textContent =
+      `Showing previously fetched prices for ${area.retainedDates.join(", ")}.`;
+  } else {
+    elements.priceFeedStatus.textContent = area.error ? "The latest refresh for this zone failed." : "";
   }
 
   const now = new Date();
@@ -877,6 +874,7 @@ function renderEmptyIntervals(message) {
 }
 
 function renderUnavailable(message, { loading = false } = {}) {
+  elements.priceFeedStatus.textContent = "";
   state.view = null;
   setDashboardEnabled(false);
   elements.dashboard.setAttribute("aria-busy", String(loading));
@@ -1000,7 +998,7 @@ function getAreaEntries(data) {
 function getSelectedAreaData() {
   const areas = getAreaEntries(state.data);
   if (!areas.length) {
-    return { areaCode: "", prices: [] };
+    return { areaCode: "", prices: [], retainedDates: [], error: null };
   }
 
   const selected =
@@ -1009,6 +1007,8 @@ function getSelectedAreaData() {
   return {
     areaCode: selected.area_code,
     prices: selected.prices,
+    retainedDates: Array.isArray(selected.retained_dates) ? selected.retained_dates : [],
+    error: selected.error,
   };
 }
 
