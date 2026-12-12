@@ -35,9 +35,19 @@ export function createPriceChart(container) {
     selection = index;
     const { point, x, y } = interval;
     const time = series.formatInterval(point);
-    const { unit } = series.options;
+    const { unit, best } = series.options;
     const price = `${point.value.toFixed(5)} ${unit}`;
-    const detail = series.isBar ? (point.end - point.start === HOUR ? "Hourly average" : "Partial-hour average") : "";
+    let detail = series.isBar ? (point.end - point.start === HOUR ? "Hourly average" : "Partial-hour average") : "";
+    if (best && point.start < best.end && point.end > best.start) {
+      detail += `${detail ? "\n" : ""}Cheapest window\n${series.formatInterval(best)}`;
+    }
+    showTooltip(time, price, detail, x, y, announce);
+    plot.cursor.setAttribute("visibility", "visible");
+    plot.cursor.setAttribute("transform", `translate(${x} 0)`);
+    plot.cursor.lastElementChild.setAttribute("cy", y);
+  }
+
+  function showTooltip(time, price, detail, x, y, announce) {
     tooltipTime.textContent = time;
     tooltipPrice.textContent = price;
     tooltipDetail.textContent = detail;
@@ -46,11 +56,9 @@ export function createPriceChart(container) {
     const left = Math.max(0, Math.min(x - tooltip.offsetWidth / 2, plot.width - tooltip.offsetWidth));
     const above = y - tooltip.offsetHeight - 10;
     tooltip.style.left = `${left}px`;
-    tooltip.style.top = `${above < 0 ? y + 10 : above}px`;
+    const below = Math.min(y + 10, plot.height - tooltip.offsetHeight);
+    tooltip.style.top = `${Math.max(0, above < 0 ? below : above)}px`;
 
-    plot.cursor.setAttribute("visibility", "visible");
-    plot.cursor.setAttribute("transform", `translate(${x} 0)`);
-    plot.cursor.lastElementChild.setAttribute("cy", y);
     if (announce) {
       announcement.textContent = detail ? `${time}, ${price}, ${detail}` : `${time}, ${price}`;
     }
@@ -159,6 +167,20 @@ export function createPriceChart(container) {
       container.setAttribute("aria-label", `Spot price chart${display} in ${options.unit}. Use the arrow keys to inspect intervals.`);
       redraw();
     },
+    showWindow() {
+      const best = series?.options.best;
+      if (!best || !plot) return;
+      const range = plot.intervals.filter(({ point }) => point.start < best.end && point.end > best.start);
+      if (!range.length) return;
+      hideSelection();
+      const price = `${best.average.toFixed(5)} ${series.options.unit} avg`;
+      const x = (range[0].left + range.at(-1).right) / 2;
+      const y = Math.min(...range.map((interval) => interval.y));
+      showTooltip("Cheapest window", price, series.formatInterval(best), x, y, true);
+      const space = tooltip.offsetWidth + 8;
+      if (range[0].left > space) tooltip.style.left = `${range[0].left - space}px`;
+      else if (range.at(-1).right + space < plot.width) tooltip.style.left = `${range.at(-1).right + 8}px`;
+    },
     clear,
   };
 }
@@ -195,7 +217,7 @@ function hourlyBars(points, start, end, timezone) {
 }
 
 function buildPlot({ points, options, start, end, isBar }, width, height, gradientId) {
-  const { timezone, mode, activePoint } = options;
+  const { timezone, mode, activePoint, best, average } = options;
   const cut = activePoint ? +activePoint.start : Date.now();
   const { ticks, decimals } = priceTicks(points);
   const labels = ticks.map((value) => value.toFixed(decimals));
@@ -245,17 +267,44 @@ function buildPlot({ points, options, start, end, isBar }, width, height, gradie
     ? `<line class="curve-guide" x1="${round(active.x)}" x2="${round(active.x)}" y1="${top}" y2="${bottom}" />
       <circle class="curve-marker" cx="${round(active.x)}" cy="${round(active.y)}" r="4" />`
     : "";
+  const guide = Number.isFinite(average)
+    ? `<line class="curve-mean" x1="${left}" x2="${right}" y1="${round(yAt(average))}" y2="${round(yAt(average))}" />`
+    : "";
+  const now = active ? nowLabel(active, left, right) : "";
+  // Clip a second pass of the same marks to the exact window. A quarter-hour
+  // boundary can split an hourly bar, and a window can cross midnight.
+  let highlight = "";
+  if (best && best.start < end && best.end > start) {
+    const x = xAt(Math.max(start, best.start));
+    const until = xAt(Math.min(end, best.end));
+    highlight = `<clipPath id="${gradientId}-window">
+        <rect x="${round(x)}" y="0" width="${round(until - x)}" height="${height}" />
+      </clipPath>
+      <use class="curve-window" href="#${gradientId}-marks" clip-path="url(#${gradientId}-window)" />`;
+  }
 
   return {
     width, height, intervals, top, bottom,
     markup: `<svg class="curve-svg" viewBox="0 0 ${width} ${height}" aria-hidden="true">
-      ${grid}${marks}${marker}${axis}
+      ${grid}<g id="${gradientId}-marks">${marks}</g>${highlight}${guide}${marker}${now}${axis}
       <g class="curve-cursor" visibility="hidden">
         <line class="curve-scrub-guide" x1="0" x2="0" y1="${top}" y2="${bottom}" />
         <circle class="curve-scrub-dot" cx="0" cy="0" r="4" />
       </g>
     </svg>`,
   };
+}
+
+function nowLabel(active, left, right) {
+  const x = Math.min(right - 23, Math.max(left + 23, active.x));
+  const below = active.y < 39;
+  const y = below ? active.y + 11 : active.y - 34;
+  const tip = round(active.x - x);
+  return `<g class="curve-now" transform="translate(${round(x)} ${round(y)})">
+    <rect x="-23" width="46" height="22" rx="6" />
+    <path d="M${tip - 5} ${below ? 0 : 22}h10l-5 ${below ? -6 : 6}Z" />
+    <text text-anchor="middle" y="15.5">Now</text>
+  </g>`;
 }
 
 function priceTicks(points) {
@@ -315,14 +364,15 @@ function barMark(interval, zero) {
   const negative = interval.point.value < 0;
   const standardColor = `var(--curve-${interval.kind})`;
   const color = negative ? `var(--curve-negative-${interval.kind}, ${standardColor})` : standardColor;
-  return `<path class="curve-bar curve-${interval.kind}${negative ? " curve-negative" : ""}" fill="${color}"
+  return `<path class="curve-bar curve-${interval.kind}${negative ? " curve-negative" : ""}" fill="var(--highlight, ${color})"
     d="M${round(left + rootRadius)},${base}Q${left},${base} ${left},${foot}V${shoulder}Q${left},${target} ${round(left + radius)},${target}H${round(right - radius)}Q${right},${target} ${right},${shoulder}V${foot}Q${right},${base} ${round(right - rootRadius)},${base}Z" />`;
 }
 
 function lineMarks(intervals, mode, zero, { left, right, gradientId, split }) {
   const fullPast = split === 1;
   const fullFuture = split === 0;
-  const stroke = fullPast ? "var(--curve-past)" : fullFuture ? "var(--curve-future)" : `url(#${gradientId})`;
+  const ink = fullPast ? "var(--curve-past)" : fullFuture ? "var(--curve-future)" : `url(#${gradientId})`;
+  const stroke = `var(--highlight, ${ink})`;
   const definition = !fullPast && !fullFuture ? `<defs>
     <linearGradient id="${gradientId}" gradientUnits="userSpaceOnUse" x1="${left}" x2="${right}" y1="0" y2="0">
       <stop offset="${split}" stop-color="var(--curve-past)" />

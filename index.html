@@ -8,7 +8,7 @@
   <title>Flux — Electricity spot prices</title>
   <link rel="icon" type="image/webp" href="assets/flux-mark.webp">
   <link rel="preload" href="assets/google-sans-flex-rounded.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
   <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -26,6 +26,8 @@
       <path d="M2 17c2.5 0 3.5-6 6.5-6s3.5 3 6 3S18 7 22 7"/>
     </symbol>
     <symbol id="icon-exact" viewBox="0 0 24 24"><path d="M2 8h7v8h6v-6h7"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7" stroke-width="2.5"/></symbol>
+    <symbol id="icon-jump" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12" stroke-width="2.4"/></symbol>
   </svg>
 
   <div class="app-shell">
@@ -66,6 +68,14 @@
             <span id="price-unit" class="current-unit"></span>
           </p>
           <p id="price-subtitle" class="current-meta">Loading prices…</p>
+          <div id="price-range" class="price-range" hidden>
+            <p>Today's low<strong id="price-low"></strong></p>
+            <p>Today's high<strong id="price-high"></strong></p>
+          </div>
+          <p id="price-comparison" class="price-comparison" hidden>
+            <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            <span id="comparison-text"></span>
+          </p>
           <p id="price-feed-status" class="current-meta feed-status" role="status"></p>
         </section>
 
@@ -75,7 +85,8 @@
               <h2 id="curve-heading">Price curve</h2>
               <p id="curve-date" class="panel-subtitle" aria-live="polite"></p>
             </div>
-            <span id="curve-unit" class="curve-unit"></span>
+            <div id="curve-days" class="segments segments--days" role="group" aria-label="Chart day" hidden></div>
+            <span class="curve-unit"><span id="curve-average" hidden></span><span id="curve-unit"></span></span>
           </div>
           <div id="chart" class="price-chart"><p class="curve-empty">Loading prices…</p></div>
           <div id="curve-modes" class="segments segments--curve" role="group" aria-label="Chart style">
@@ -94,10 +105,15 @@
 
       <div class="summary-column">
         <section class="panel planner-panel" aria-labelledby="planner-heading">
-          <h2 id="planner-heading" class="icon-heading">
-            <svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg>
-            Cheapest window
-          </h2>
+          <div class="panel-heading">
+            <h2 id="planner-heading" class="icon-heading">
+              <svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg>
+              Cheapest window
+            </h2>
+            <button id="show-window" class="text-button" type="button" aria-controls="chart" aria-label="Show on chart" hidden>
+              <span>Show on chart</span> <svg class="icon" aria-hidden="true"><use href="#icon-jump"/></svg>
+            </button>
+          </div>
           <div id="planner-result" class="planner-result" aria-live="polite" aria-atomic="true">
             <p id="planner-day" class="planner-day"></p>
             <p id="planner-time" class="planner-time">—</p>
@@ -132,7 +148,11 @@
         </div>
         <table class="interval-table">
           <thead>
-            <tr><th id="upcoming-time" scope="col">Time</th><th scope="col">Spot price</th></tr>
+            <tr>
+              <th id="upcoming-time" scope="col">Time</th>
+              <th scope="col">Spot price</th>
+              <th id="change-heading" scope="col" hidden>vs now</th>
+            </tr>
           </thead>
           <tbody id="future-list">
             <tr><td colspan="2">Loading prices…</td></tr>
@@ -144,6 +164,6 @@
     <footer class="app-footer">Wholesale spot prices from ENTSO-E · Excludes taxes and grid fees</footer>
   </div>
 
-  <script type="module" src="script.js"></script>
+  <script type="module" src="script.js?v=2"></script>
 </body>
 </html>

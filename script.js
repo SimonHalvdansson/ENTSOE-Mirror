@@ -1,4 +1,4 @@
-import { createPriceChart } from "./chart.js";
+import { createPriceChart } from "./chart.js?v=3";
 import { createFeedClient } from "./feed.js";
 import { dayBounds, findCheapestWindow, localDateKey, shiftDateKey, summarizeDay } from "./prices.js";
 
@@ -15,6 +15,10 @@ const elements = {
   priceUnit: document.getElementById("price-unit"),
   priceSubtitle: document.getElementById("price-subtitle"),
   priceFeedStatus: document.getElementById("price-feed-status"),
+  priceRange: document.getElementById("price-range"),
+  priceComparison: document.getElementById("price-comparison"),
+  curveDays: document.getElementById("curve-days"),
+  curveAverage: document.getElementById("curve-average"),
   curveDate: document.getElementById("curve-date"),
   curveUnit: document.getElementById("curve-unit"),
   curveModes: document.getElementById("curve-modes"),
@@ -26,8 +30,10 @@ const elements = {
   plannerStart: document.getElementById("planner-start"),
   plannerEnd: document.getElementById("planner-end"),
   plannerDurations: document.getElementById("planner-durations"),
+  showWindow: document.getElementById("show-window"),
   dailyAverages: document.getElementById("daily-averages"),
   upcomingTime: document.getElementById("upcoming-time"),
+  changeHeading: document.getElementById("change-heading"),
   futureList: document.getElementById("future-list"),
   showIntervals: document.getElementById("show-intervals"),
 };
@@ -92,19 +98,29 @@ async function init() {
     state.duration = Number(button.dataset.hours);
     setPressedOption(elements.plannerDurations, button);
     renderPlanner();
+    renderCurve();
   });
-  elements.dailyAverages.addEventListener("click", (event) => {
+  elements.showWindow.addEventListener("click", () => {
+    const view = state.view;
+    if (!view?.best) return;
+    selectDay(localDateKey(view.best.start, view.timezone));
+    const panel = elements.curveDate.closest("section");
+    panel.scrollIntoView({ block: "nearest" });
+    document.getElementById("chart").focus({ preventScroll: true });
+    chart.showWindow();
+  });
+  elements.curveDays.addEventListener("click", handleDayClick);
+  elements.dailyAverages.addEventListener("click", handleDayClick);
+  function handleDayClick(event) {
     const button = event.target.closest("button[data-day]");
     if (!button || !state.view) return;
-    state.chartDay = button.dataset.day;
-    setPressedOption(elements.dailyAverages, button);
-    renderCurve();
+    selectDay(button.dataset.day);
     const curvePanel = elements.curveDate.closest("section");
     if (curvePanel.getBoundingClientRect().top < 0) {
       curvePanel.scrollIntoView({ block: "start" });
       if (event.detail === 0) document.getElementById("chart").focus({ preventScroll: true });
     }
-  });
+  }
   elements.showIntervals.addEventListener("click", () => {
     state.showAllIntervals = !state.showAllIntervals;
     renderFutureList();
@@ -719,27 +735,68 @@ function renderDashboard() {
   elements.priceSubtitle.textContent = date + formatInterval(featured, state.view, true);
 
   setDashboardEnabled(true);
-  renderCurve();
+  renderPriceContext();
   renderPlanner();
   renderDailyAverages();
+  renderCurve();
   renderFutureList();
   elements.dashboard.setAttribute("aria-busy", "false");
 }
 
+function renderPriceContext() {
+  const { activePoint, days, unit } = state.view;
+  const summary = days[1].summary;
+  const visible = activePoint && summary;
+  elements.priceRange.hidden = !visible;
+  elements.priceComparison.hidden = !visible;
+  if (!visible) return;
+
+  document.getElementById("price-low").textContent = formatPrice(summary.min);
+  document.getElementById("price-high").textContent = formatPrice(summary.max);
+  const delta = activePoint.value - summary.average;
+  const direction = Math.abs(delta) < 0.000005 ? "equal" : delta < 0 ? "below" : "above";
+  // A percentage is misleading when the comparison price is zero or negative.
+  const percent = Math.round(Math.abs(delta) * 100 / summary.average);
+  const amount = summary.average > 0 && percent < 1000
+    ? (percent ? `${percent}%` : "<1%")
+    : `${formatPrice(Math.abs(delta))} ${unit}`;
+  elements.priceComparison.dataset.direction = direction;
+  document.getElementById("comparison-text").textContent = direction === "equal"
+    ? "At today's average" : `${amount} ${direction} today's average`;
+}
+
+function selectDay(key) {
+  state.chartDay = key;
+  for (const button of elements.dailyAverages.querySelectorAll("button")) {
+    button.setAttribute("aria-pressed", String(button.dataset.day === key));
+  }
+  renderCurve();
+}
+
 function renderCurve() {
-  const { points, timezone, unit, activePoint, dayFormatter } = state.view;
+  const { points, timezone, unit, activePoint, dayFormatter, days, best } = state.view;
+  const average = days.find((day) => day.key === state.chartDay)?.summary?.average;
+  elements.curveDays.hidden = false;
+  for (const button of elements.curveDays.children) {
+    button.setAttribute("aria-pressed", String(button.dataset.day === state.chartDay));
+  }
+  elements.curveAverage.hidden = average == null;
+  elements.curveAverage.textContent = average == null ? "" : `Avg ${formatPrice(average)} `;
   const { start, end } = dayBounds(state.chartDay, timezone);
   const date = dayFormatter.format(start);
   elements.curveDate.textContent = state.chartMode === "bar" ? `${date} · Hourly averages` : date;
   elements.curveUnit.textContent = unit;
   chart.render(points, {
     timezone, unit, activePoint, mode: state.chartMode, dayStart: start, dayEnd: end,
+    average, best,
   });
 }
 
 function renderPlanner() {
   const view = state.view;
   const best = findCheapestWindow(view.points, view.now, state.duration);
+  view.best = best;
+  elements.showWindow.hidden = !best;
   const timeline = view.upcoming;
   elements.plannerTimeline.hidden = !timeline.length;
   elements.plannerDay.textContent = best ? plannerDayLabel(best, view) : "";
@@ -795,6 +852,14 @@ function plannerDayLabel(window, view) {
 
 function renderDailyAverages() {
   const { days, unit, today } = state.view;
+  elements.curveDays.replaceChildren(...days.map(({ key, label, hasPrices }) => {
+    const button = makeText("button", "", label);
+    button.type = "button";
+    button.disabled = !hasPrices;
+    button.dataset.day = key;
+    button.setAttribute("aria-controls", "chart");
+    return button;
+  }));
   const items = days.map(({ key, label, hasPrices, summary }) => {
     const item = document.createElement("li");
     const row = document.createElement(hasPrices ? "button" : "div");
@@ -846,13 +911,18 @@ function renderFutureList() {
   elements.showIntervals.hidden = upcoming.length <= INTERVAL_PREVIEW_COUNT;
   elements.showIntervals.setAttribute("aria-expanded", String(state.showAllIntervals));
   elements.showIntervals.textContent = state.showAllIntervals ? "Show fewer" : "Show all";
+  const compare = view.activePoint && upcoming.length > 0;
+  elements.changeHeading.hidden = !compare;
 
   if (!upcoming.length) {
     renderEmptyIntervals("No upcoming prices are available.");
     return;
   }
 
-  const rows = upcoming.slice(0, limit).map((point) => {
+  const visible = upcoming.slice(0, limit);
+  const changes = compare ? visible.map((point) => Number((point.value - view.activePoint.value).toFixed(5))) : [];
+  const scale = Math.max(0, ...changes.map(Math.abs));
+  const rows = visible.map((point, index) => {
     const row = document.createElement("tr");
     const time = document.createElement("td");
     if (showDate && localDateKey(point.start, timezone) !== today) {
@@ -860,6 +930,19 @@ function renderFutureList() {
     }
     time.append(formatInterval(point, view, zone !== endZone));
     row.append(time, makeText("td", "", `${formatPrice(point.value, true)} ${unit}`));
+    if (compare) {
+      const delta = changes[index];
+      const cell = document.createElement("td");
+      const change = document.createElement("div");
+      change.className = "price-change";
+      change.dataset.direction = delta > 0 ? "above" : delta < 0 ? "below" : "equal";
+      const bar = document.createElement("span");
+      bar.setAttribute("aria-hidden", "true");
+      bar.style.setProperty("--extent", scale ? `${Math.abs(delta) / scale * 50}%` : "0%");
+      change.append(bar, `${delta > 0 ? "+" : ""}${formatPrice(delta, true)}`);
+      cell.append(change);
+      row.append(cell);
+    }
     return row;
   });
   elements.futureList.replaceChildren(...rows);
@@ -875,6 +958,12 @@ function renderEmptyIntervals(message) {
 
 function renderUnavailable(message, { loading = false } = {}) {
   elements.priceFeedStatus.textContent = "";
+  elements.priceRange.hidden = true;
+  elements.priceComparison.hidden = true;
+  elements.curveDays.hidden = true;
+  elements.curveAverage.hidden = true;
+  elements.showWindow.hidden = true;
+  elements.changeHeading.hidden = true;
   state.view = null;
   setDashboardEnabled(false);
   elements.dashboard.setAttribute("aria-busy", String(loading));
