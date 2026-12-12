@@ -3,14 +3,14 @@
   "country_code": "CZ",
   "display_name": "Czech Republic",
   "timezone": "Europe/Prague",
-  "target_date_local": "2026-12-11",
-  "window_start_local": "2026-12-10T00:00:00+01:00",
-  "window_end_local": "2026-12-13T00:00:00+01:00",
+  "target_date_local": "2026-12-12",
+  "window_start_local": "2026-12-11T00:00:00+01:00",
+  "window_end_local": "2026-12-14T00:00:00+01:00",
   "currency": "CZK",
   "exchange_rate": {
     "base": "EUR",
     "quote": "CZK",
-    "rate": 24.474,
+    "rate": 24.495,
     "source": "ECB eurofxref-daily"
   },
   "default_area_code": "CZ",
@@ -18,973 +18,13 @@
   "eic_code": "10YCZ-CEPS-----N",
   "prices": [
     {
-      "start_utc": "2026-12-09T23:00:00Z",
-      "end_utc": "2026-12-09T23:15:00Z",
-      "start_local": "2026-12-10T00:00:00+01:00",
-      "end_local": "2026-12-10T00:15:00+01:00",
-      "price_per_mwh_eur": 188.0,
-      "price_per_kwh_eur": 0.188,
-      "price_per_kwh": 4.601112,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-09T23:15:00Z",
-      "end_utc": "2026-12-09T23:30:00Z",
-      "start_local": "2026-12-10T00:15:00+01:00",
-      "end_local": "2026-12-10T00:30:00+01:00",
-      "price_per_mwh_eur": 188.14,
-      "price_per_kwh_eur": 0.18813999999999997,
-      "price_per_kwh": 4.604538359999999,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-09T23:30:00Z",
-      "end_utc": "2026-12-09T23:45:00Z",
-      "start_local": "2026-12-10T00:30:00+01:00",
-      "end_local": "2026-12-10T00:45:00+01:00",
-      "price_per_mwh_eur": 183.03,
-      "price_per_kwh_eur": 0.18303,
-      "price_per_kwh": 4.47947622,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-09T23:45:00Z",
-      "end_utc": "2026-12-10T00:00:00Z",
-      "start_local": "2026-12-10T00:45:00+01:00",
-      "end_local": "2026-12-10T01:00:00+01:00",
-      "price_per_mwh_eur": 173.94,
-      "price_per_kwh_eur": 0.17394,
-      "price_per_kwh": 4.25700756,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T00:00:00Z",
-      "end_utc": "2026-12-10T00:15:00Z",
-      "start_local": "2026-12-10T01:00:00+01:00",
-      "end_local": "2026-12-10T01:15:00+01:00",
-      "price_per_mwh_eur": 212.84,
-      "price_per_kwh_eur": 0.21284,
-      "price_per_kwh": 5.20904616,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T00:15:00Z",
-      "end_utc": "2026-12-10T00:30:00Z",
-      "start_local": "2026-12-10T01:15:00+01:00",
-      "end_local": "2026-12-10T01:30:00+01:00",
-      "price_per_mwh_eur": 182.38,
-      "price_per_kwh_eur": 0.18238,
-      "price_per_kwh": 4.46356812,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T00:30:00Z",
-      "end_utc": "2026-12-10T00:45:00Z",
-      "start_local": "2026-12-10T01:30:00+01:00",
-      "end_local": "2026-12-10T01:45:00+01:00",
-      "price_per_mwh_eur": 171.06,
-      "price_per_kwh_eur": 0.17106,
-      "price_per_kwh": 4.18652244,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T00:45:00Z",
-      "end_utc": "2026-12-10T01:00:00Z",
-      "start_local": "2026-12-10T01:45:00+01:00",
-      "end_local": "2026-12-10T02:00:00+01:00",
-      "price_per_mwh_eur": 159.4,
-      "price_per_kwh_eur": 0.15940000000000001,
-      "price_per_kwh": 3.9011556000000005,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T01:00:00Z",
-      "end_utc": "2026-12-10T01:15:00Z",
-      "start_local": "2026-12-10T02:00:00+01:00",
-      "end_local": "2026-12-10T02:15:00+01:00",
-      "price_per_mwh_eur": 188.91,
-      "price_per_kwh_eur": 0.18891,
-      "price_per_kwh": 4.62338334,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T01:15:00Z",
-      "end_utc": "2026-12-10T01:30:00Z",
-      "start_local": "2026-12-10T02:15:00+01:00",
-      "end_local": "2026-12-10T02:30:00+01:00",
-      "price_per_mwh_eur": 181.12,
-      "price_per_kwh_eur": 0.18112,
-      "price_per_kwh": 4.43273088,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T01:30:00Z",
-      "end_utc": "2026-12-10T01:45:00Z",
-      "start_local": "2026-12-10T02:30:00+01:00",
-      "end_local": "2026-12-10T02:45:00+01:00",
-      "price_per_mwh_eur": 175.2,
-      "price_per_kwh_eur": 0.1752,
-      "price_per_kwh": 4.2878448,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T01:45:00Z",
-      "end_utc": "2026-12-10T02:00:00Z",
-      "start_local": "2026-12-10T02:45:00+01:00",
-      "end_local": "2026-12-10T03:00:00+01:00",
-      "price_per_mwh_eur": 172.95,
-      "price_per_kwh_eur": 0.17295,
-      "price_per_kwh": 4.2327783,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T02:00:00Z",
-      "end_utc": "2026-12-10T02:15:00Z",
-      "start_local": "2026-12-10T03:00:00+01:00",
-      "end_local": "2026-12-10T03:15:00+01:00",
-      "price_per_mwh_eur": 198.62,
-      "price_per_kwh_eur": 0.19862,
-      "price_per_kwh": 4.86102588,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T02:15:00Z",
-      "end_utc": "2026-12-10T02:30:00Z",
-      "start_local": "2026-12-10T03:15:00+01:00",
-      "end_local": "2026-12-10T03:30:00+01:00",
-      "price_per_mwh_eur": 182.43,
-      "price_per_kwh_eur": 0.18243,
-      "price_per_kwh": 4.46479182,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T02:30:00Z",
-      "end_utc": "2026-12-10T02:45:00Z",
-      "start_local": "2026-12-10T03:30:00+01:00",
-      "end_local": "2026-12-10T03:45:00+01:00",
-      "price_per_mwh_eur": 157.17,
-      "price_per_kwh_eur": 0.15716999999999998,
-      "price_per_kwh": 3.8465785799999996,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T02:45:00Z",
-      "end_utc": "2026-12-10T03:00:00Z",
-      "start_local": "2026-12-10T03:45:00+01:00",
-      "end_local": "2026-12-10T04:00:00+01:00",
-      "price_per_mwh_eur": 147.74,
-      "price_per_kwh_eur": 0.14774,
-      "price_per_kwh": 3.6157887600000005,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T03:00:00Z",
-      "end_utc": "2026-12-10T03:15:00Z",
-      "start_local": "2026-12-10T04:00:00+01:00",
-      "end_local": "2026-12-10T04:15:00+01:00",
-      "price_per_mwh_eur": 149.4,
-      "price_per_kwh_eur": 0.1494,
-      "price_per_kwh": 3.6564156000000003,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T03:15:00Z",
-      "end_utc": "2026-12-10T03:30:00Z",
-      "start_local": "2026-12-10T04:15:00+01:00",
-      "end_local": "2026-12-10T04:30:00+01:00",
-      "price_per_mwh_eur": 138.54,
-      "price_per_kwh_eur": 0.13854,
-      "price_per_kwh": 3.3906279599999998,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T03:30:00Z",
-      "end_utc": "2026-12-10T03:45:00Z",
-      "start_local": "2026-12-10T04:30:00+01:00",
-      "end_local": "2026-12-10T04:45:00+01:00",
-      "price_per_mwh_eur": 159.23,
-      "price_per_kwh_eur": 0.15922999999999998,
-      "price_per_kwh": 3.8969950199999994,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T03:45:00Z",
-      "end_utc": "2026-12-10T04:00:00Z",
-      "start_local": "2026-12-10T04:45:00+01:00",
-      "end_local": "2026-12-10T05:00:00+01:00",
-      "price_per_mwh_eur": 164.95,
-      "price_per_kwh_eur": 0.16494999999999999,
-      "price_per_kwh": 4.0369863,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T04:00:00Z",
-      "end_utc": "2026-12-10T04:15:00Z",
-      "start_local": "2026-12-10T05:00:00+01:00",
-      "end_local": "2026-12-10T05:15:00+01:00",
-      "price_per_mwh_eur": 170.24,
-      "price_per_kwh_eur": 0.17024,
-      "price_per_kwh": 4.1664537600000005,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T04:15:00Z",
-      "end_utc": "2026-12-10T04:30:00Z",
-      "start_local": "2026-12-10T05:15:00+01:00",
-      "end_local": "2026-12-10T05:30:00+01:00",
-      "price_per_mwh_eur": 185.51,
-      "price_per_kwh_eur": 0.18550999999999998,
-      "price_per_kwh": 4.54017174,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T04:30:00Z",
-      "end_utc": "2026-12-10T04:45:00Z",
-      "start_local": "2026-12-10T05:30:00+01:00",
-      "end_local": "2026-12-10T05:45:00+01:00",
-      "price_per_mwh_eur": 187.05,
-      "price_per_kwh_eur": 0.18705000000000002,
-      "price_per_kwh": 4.577861700000001,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T04:45:00Z",
-      "end_utc": "2026-12-10T05:00:00Z",
-      "start_local": "2026-12-10T05:45:00+01:00",
-      "end_local": "2026-12-10T06:00:00+01:00",
-      "price_per_mwh_eur": 196.86,
-      "price_per_kwh_eur": 0.19686,
-      "price_per_kwh": 4.81795164,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T05:00:00Z",
-      "end_utc": "2026-12-10T05:15:00Z",
-      "start_local": "2026-12-10T06:00:00+01:00",
-      "end_local": "2026-12-10T06:15:00+01:00",
-      "price_per_mwh_eur": 185.76,
-      "price_per_kwh_eur": 0.18575999999999998,
-      "price_per_kwh": 4.546290239999999,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T05:15:00Z",
-      "end_utc": "2026-12-10T05:30:00Z",
-      "start_local": "2026-12-10T06:15:00+01:00",
-      "end_local": "2026-12-10T06:30:00+01:00",
-      "price_per_mwh_eur": 196.06,
-      "price_per_kwh_eur": 0.19606,
-      "price_per_kwh": 4.7983724400000005,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T05:30:00Z",
-      "end_utc": "2026-12-10T05:45:00Z",
-      "start_local": "2026-12-10T06:30:00+01:00",
-      "end_local": "2026-12-10T06:45:00+01:00",
-      "price_per_mwh_eur": 213.58,
-      "price_per_kwh_eur": 0.21358000000000002,
-      "price_per_kwh": 5.2271569200000005,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T05:45:00Z",
-      "end_utc": "2026-12-10T06:00:00Z",
-      "start_local": "2026-12-10T06:45:00+01:00",
-      "end_local": "2026-12-10T07:00:00+01:00",
-      "price_per_mwh_eur": 210.6,
-      "price_per_kwh_eur": 0.21059999999999998,
-      "price_per_kwh": 5.1542243999999995,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T06:00:00Z",
-      "end_utc": "2026-12-10T06:15:00Z",
-      "start_local": "2026-12-10T07:00:00+01:00",
-      "end_local": "2026-12-10T07:15:00+01:00",
-      "price_per_mwh_eur": 262.33,
-      "price_per_kwh_eur": 0.26233,
-      "price_per_kwh": 6.4202644200000005,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T06:15:00Z",
-      "end_utc": "2026-12-10T06:30:00Z",
-      "start_local": "2026-12-10T07:15:00+01:00",
-      "end_local": "2026-12-10T07:30:00+01:00",
-      "price_per_mwh_eur": 271.98,
-      "price_per_kwh_eur": 0.27198,
-      "price_per_kwh": 6.65643852,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T06:30:00Z",
-      "end_utc": "2026-12-10T06:45:00Z",
-      "start_local": "2026-12-10T07:30:00+01:00",
-      "end_local": "2026-12-10T07:45:00+01:00",
-      "price_per_mwh_eur": 276.37,
-      "price_per_kwh_eur": 0.27637,
-      "price_per_kwh": 6.7638793800000006,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T06:45:00Z",
-      "end_utc": "2026-12-10T07:00:00Z",
-      "start_local": "2026-12-10T07:45:00+01:00",
-      "end_local": "2026-12-10T08:00:00+01:00",
-      "price_per_mwh_eur": 274.38,
-      "price_per_kwh_eur": 0.27438,
-      "price_per_kwh": 6.715176120000001,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T07:00:00Z",
-      "end_utc": "2026-12-10T07:15:00Z",
-      "start_local": "2026-12-10T08:00:00+01:00",
-      "end_local": "2026-12-10T08:15:00+01:00",
-      "price_per_mwh_eur": 297.54,
-      "price_per_kwh_eur": 0.29754,
-      "price_per_kwh": 7.28199396,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T07:15:00Z",
-      "end_utc": "2026-12-10T07:30:00Z",
-      "start_local": "2026-12-10T08:15:00+01:00",
-      "end_local": "2026-12-10T08:30:00+01:00",
-      "price_per_mwh_eur": 307.95,
-      "price_per_kwh_eur": 0.30795,
-      "price_per_kwh": 7.5367683,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T07:30:00Z",
-      "end_utc": "2026-12-10T07:45:00Z",
-      "start_local": "2026-12-10T08:30:00+01:00",
-      "end_local": "2026-12-10T08:45:00+01:00",
-      "price_per_mwh_eur": 314.64,
-      "price_per_kwh_eur": 0.31464,
-      "price_per_kwh": 7.700499359999999,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T07:45:00Z",
-      "end_utc": "2026-12-10T08:00:00Z",
-      "start_local": "2026-12-10T08:45:00+01:00",
-      "end_local": "2026-12-10T09:00:00+01:00",
-      "price_per_mwh_eur": 319.43,
-      "price_per_kwh_eur": 0.31943,
-      "price_per_kwh": 7.81772982,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T08:00:00Z",
-      "end_utc": "2026-12-10T08:15:00Z",
-      "start_local": "2026-12-10T09:00:00+01:00",
-      "end_local": "2026-12-10T09:15:00+01:00",
-      "price_per_mwh_eur": 319.05,
-      "price_per_kwh_eur": 0.31905,
-      "price_per_kwh": 7.8084297000000005,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T08:15:00Z",
-      "end_utc": "2026-12-10T08:30:00Z",
-      "start_local": "2026-12-10T09:15:00+01:00",
-      "end_local": "2026-12-10T09:30:00+01:00",
-      "price_per_mwh_eur": 322.6,
-      "price_per_kwh_eur": 0.3226,
-      "price_per_kwh": 7.8953124,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T08:30:00Z",
-      "end_utc": "2026-12-10T08:45:00Z",
-      "start_local": "2026-12-10T09:30:00+01:00",
-      "end_local": "2026-12-10T09:45:00+01:00",
-      "price_per_mwh_eur": 315.21,
-      "price_per_kwh_eur": 0.31521,
-      "price_per_kwh": 7.7144495399999995,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T08:45:00Z",
-      "end_utc": "2026-12-10T09:00:00Z",
-      "start_local": "2026-12-10T09:45:00+01:00",
-      "end_local": "2026-12-10T10:00:00+01:00",
-      "price_per_mwh_eur": 309.38,
-      "price_per_kwh_eur": 0.30938,
-      "price_per_kwh": 7.5717661199999995,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T09:00:00Z",
-      "end_utc": "2026-12-10T09:15:00Z",
-      "start_local": "2026-12-10T10:00:00+01:00",
-      "end_local": "2026-12-10T10:15:00+01:00",
-      "price_per_mwh_eur": 312.85,
-      "price_per_kwh_eur": 0.31285,
-      "price_per_kwh": 7.6566909,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T09:15:00Z",
-      "end_utc": "2026-12-10T09:30:00Z",
-      "start_local": "2026-12-10T10:15:00+01:00",
-      "end_local": "2026-12-10T10:30:00+01:00",
-      "price_per_mwh_eur": 303.17,
-      "price_per_kwh_eur": 0.30317,
-      "price_per_kwh": 7.41978258,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T09:30:00Z",
-      "end_utc": "2026-12-10T09:45:00Z",
-      "start_local": "2026-12-10T10:30:00+01:00",
-      "end_local": "2026-12-10T10:45:00+01:00",
-      "price_per_mwh_eur": 306.61,
-      "price_per_kwh_eur": 0.30661,
-      "price_per_kwh": 7.50397314,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T09:45:00Z",
-      "end_utc": "2026-12-10T10:00:00Z",
-      "start_local": "2026-12-10T10:45:00+01:00",
-      "end_local": "2026-12-10T11:00:00+01:00",
-      "price_per_mwh_eur": 296.18,
-      "price_per_kwh_eur": 0.29618,
-      "price_per_kwh": 7.24870932,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T10:00:00Z",
-      "end_utc": "2026-12-10T10:15:00Z",
-      "start_local": "2026-12-10T11:00:00+01:00",
-      "end_local": "2026-12-10T11:15:00+01:00",
-      "price_per_mwh_eur": 294.61,
-      "price_per_kwh_eur": 0.29461000000000004,
-      "price_per_kwh": 7.210285140000001,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T10:15:00Z",
-      "end_utc": "2026-12-10T10:30:00Z",
-      "start_local": "2026-12-10T11:15:00+01:00",
-      "end_local": "2026-12-10T11:30:00+01:00",
-      "price_per_mwh_eur": 296.37,
-      "price_per_kwh_eur": 0.29637,
-      "price_per_kwh": 7.253359380000001,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T10:30:00Z",
-      "end_utc": "2026-12-10T10:45:00Z",
-      "start_local": "2026-12-10T11:30:00+01:00",
-      "end_local": "2026-12-10T11:45:00+01:00",
-      "price_per_mwh_eur": 295.94,
-      "price_per_kwh_eur": 0.29594,
-      "price_per_kwh": 7.24283556,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T10:45:00Z",
-      "end_utc": "2026-12-10T11:00:00Z",
-      "start_local": "2026-12-10T11:45:00+01:00",
-      "end_local": "2026-12-10T12:00:00+01:00",
-      "price_per_mwh_eur": 298.68,
-      "price_per_kwh_eur": 0.29868,
-      "price_per_kwh": 7.30989432,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T11:00:00Z",
-      "end_utc": "2026-12-10T11:15:00Z",
-      "start_local": "2026-12-10T12:00:00+01:00",
-      "end_local": "2026-12-10T12:15:00+01:00",
-      "price_per_mwh_eur": 295.34,
-      "price_per_kwh_eur": 0.29534,
-      "price_per_kwh": 7.2281511599999995,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T11:15:00Z",
-      "end_utc": "2026-12-10T11:30:00Z",
-      "start_local": "2026-12-10T12:15:00+01:00",
-      "end_local": "2026-12-10T12:30:00+01:00",
-      "price_per_mwh_eur": 289.5,
-      "price_per_kwh_eur": 0.2895,
-      "price_per_kwh": 7.085222999999999,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T11:30:00Z",
-      "end_utc": "2026-12-10T11:45:00Z",
-      "start_local": "2026-12-10T12:30:00+01:00",
-      "end_local": "2026-12-10T12:45:00+01:00",
-      "price_per_mwh_eur": 304.01,
-      "price_per_kwh_eur": 0.30401,
-      "price_per_kwh": 7.44034074,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T11:45:00Z",
-      "end_utc": "2026-12-10T12:00:00Z",
-      "start_local": "2026-12-10T12:45:00+01:00",
-      "end_local": "2026-12-10T13:00:00+01:00",
-      "price_per_mwh_eur": 311.21,
-      "price_per_kwh_eur": 0.31121,
-      "price_per_kwh": 7.61655354,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T12:00:00Z",
-      "end_utc": "2026-12-10T12:15:00Z",
-      "start_local": "2026-12-10T13:00:00+01:00",
-      "end_local": "2026-12-10T13:15:00+01:00",
-      "price_per_mwh_eur": 330.0,
-      "price_per_kwh_eur": 0.33,
-      "price_per_kwh": 8.07642,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T12:15:00Z",
-      "end_utc": "2026-12-10T12:30:00Z",
-      "start_local": "2026-12-10T13:15:00+01:00",
-      "end_local": "2026-12-10T13:30:00+01:00",
-      "price_per_mwh_eur": 319.32,
-      "price_per_kwh_eur": 0.31932,
-      "price_per_kwh": 7.81503768,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T12:30:00Z",
-      "end_utc": "2026-12-10T12:45:00Z",
-      "start_local": "2026-12-10T13:30:00+01:00",
-      "end_local": "2026-12-10T13:45:00+01:00",
-      "price_per_mwh_eur": 340.0,
-      "price_per_kwh_eur": 0.34,
-      "price_per_kwh": 8.32116,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T12:45:00Z",
-      "end_utc": "2026-12-10T13:00:00Z",
-      "start_local": "2026-12-10T13:45:00+01:00",
-      "end_local": "2026-12-10T14:00:00+01:00",
-      "price_per_mwh_eur": 299.78,
-      "price_per_kwh_eur": 0.29978,
-      "price_per_kwh": 7.33681572,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T13:00:00Z",
-      "end_utc": "2026-12-10T13:15:00Z",
-      "start_local": "2026-12-10T14:00:00+01:00",
-      "end_local": "2026-12-10T14:15:00+01:00",
-      "price_per_mwh_eur": 310.23,
-      "price_per_kwh_eur": 0.31023,
-      "price_per_kwh": 7.59256902,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T13:15:00Z",
-      "end_utc": "2026-12-10T13:30:00Z",
-      "start_local": "2026-12-10T14:15:00+01:00",
-      "end_local": "2026-12-10T14:30:00+01:00",
-      "price_per_mwh_eur": 324.09,
-      "price_per_kwh_eur": 0.32409,
-      "price_per_kwh": 7.93177866,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T13:30:00Z",
-      "end_utc": "2026-12-10T13:45:00Z",
-      "start_local": "2026-12-10T14:30:00+01:00",
-      "end_local": "2026-12-10T14:45:00+01:00",
-      "price_per_mwh_eur": 330.04,
-      "price_per_kwh_eur": 0.33004,
-      "price_per_kwh": 8.07739896,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T13:45:00Z",
-      "end_utc": "2026-12-10T14:00:00Z",
-      "start_local": "2026-12-10T14:45:00+01:00",
-      "end_local": "2026-12-10T15:00:00+01:00",
-      "price_per_mwh_eur": 352.21,
-      "price_per_kwh_eur": 0.35220999999999997,
-      "price_per_kwh": 8.619987539999999,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T14:00:00Z",
-      "end_utc": "2026-12-10T14:15:00Z",
-      "start_local": "2026-12-10T15:00:00+01:00",
-      "end_local": "2026-12-10T15:15:00+01:00",
-      "price_per_mwh_eur": 287.84,
-      "price_per_kwh_eur": 0.28784,
-      "price_per_kwh": 7.044596159999999,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T14:15:00Z",
-      "end_utc": "2026-12-10T14:30:00Z",
-      "start_local": "2026-12-10T15:15:00+01:00",
-      "end_local": "2026-12-10T15:30:00+01:00",
-      "price_per_mwh_eur": 271.14,
-      "price_per_kwh_eur": 0.27114,
-      "price_per_kwh": 6.63588036,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T14:30:00Z",
-      "end_utc": "2026-12-10T14:45:00Z",
-      "start_local": "2026-12-10T15:30:00+01:00",
-      "end_local": "2026-12-10T15:45:00+01:00",
-      "price_per_mwh_eur": 276.46,
-      "price_per_kwh_eur": 0.27646,
-      "price_per_kwh": 6.76608204,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T14:45:00Z",
-      "end_utc": "2026-12-10T15:00:00Z",
-      "start_local": "2026-12-10T15:45:00+01:00",
-      "end_local": "2026-12-10T16:00:00+01:00",
-      "price_per_mwh_eur": 296.72,
-      "price_per_kwh_eur": 0.29672000000000004,
-      "price_per_kwh": 7.261925280000001,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T15:00:00Z",
-      "end_utc": "2026-12-10T15:15:00Z",
-      "start_local": "2026-12-10T16:00:00+01:00",
-      "end_local": "2026-12-10T16:15:00+01:00",
-      "price_per_mwh_eur": 274.22,
-      "price_per_kwh_eur": 0.27422,
-      "price_per_kwh": 6.71126028,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T15:15:00Z",
-      "end_utc": "2026-12-10T15:30:00Z",
-      "start_local": "2026-12-10T16:15:00+01:00",
-      "end_local": "2026-12-10T16:30:00+01:00",
-      "price_per_mwh_eur": 317.35,
-      "price_per_kwh_eur": 0.31735,
-      "price_per_kwh": 7.7668239,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T15:30:00Z",
-      "end_utc": "2026-12-10T15:45:00Z",
-      "start_local": "2026-12-10T16:30:00+01:00",
-      "end_local": "2026-12-10T16:45:00+01:00",
-      "price_per_mwh_eur": 353.1,
-      "price_per_kwh_eur": 0.3531,
-      "price_per_kwh": 8.641769400000001,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T15:45:00Z",
-      "end_utc": "2026-12-10T16:00:00Z",
-      "start_local": "2026-12-10T16:45:00+01:00",
-      "end_local": "2026-12-10T17:00:00+01:00",
-      "price_per_mwh_eur": 335.32,
-      "price_per_kwh_eur": 0.33532,
-      "price_per_kwh": 8.20662168,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T16:00:00Z",
-      "end_utc": "2026-12-10T16:15:00Z",
-      "start_local": "2026-12-10T17:00:00+01:00",
-      "end_local": "2026-12-10T17:15:00+01:00",
-      "price_per_mwh_eur": 309.34,
-      "price_per_kwh_eur": 0.30933999999999995,
-      "price_per_kwh": 7.570787159999999,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T16:15:00Z",
-      "end_utc": "2026-12-10T16:30:00Z",
-      "start_local": "2026-12-10T17:15:00+01:00",
-      "end_local": "2026-12-10T17:30:00+01:00",
-      "price_per_mwh_eur": 321.76,
-      "price_per_kwh_eur": 0.32176,
-      "price_per_kwh": 7.87475424,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T16:30:00Z",
-      "end_utc": "2026-12-10T16:45:00Z",
-      "start_local": "2026-12-10T17:30:00+01:00",
-      "end_local": "2026-12-10T17:45:00+01:00",
-      "price_per_mwh_eur": 319.88,
-      "price_per_kwh_eur": 0.31988,
-      "price_per_kwh": 7.82874312,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T16:45:00Z",
-      "end_utc": "2026-12-10T17:00:00Z",
-      "start_local": "2026-12-10T17:45:00+01:00",
-      "end_local": "2026-12-10T18:00:00+01:00",
-      "price_per_mwh_eur": 329.02,
-      "price_per_kwh_eur": 0.32902,
-      "price_per_kwh": 8.05243548,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T17:00:00Z",
-      "end_utc": "2026-12-10T17:15:00Z",
-      "start_local": "2026-12-10T18:00:00+01:00",
-      "end_local": "2026-12-10T18:15:00+01:00",
-      "price_per_mwh_eur": 268.05,
-      "price_per_kwh_eur": 0.26805,
-      "price_per_kwh": 6.5602557,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T17:15:00Z",
-      "end_utc": "2026-12-10T17:30:00Z",
-      "start_local": "2026-12-10T18:15:00+01:00",
-      "end_local": "2026-12-10T18:30:00+01:00",
-      "price_per_mwh_eur": 265.74,
-      "price_per_kwh_eur": 0.26574000000000003,
-      "price_per_kwh": 6.503720760000001,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T17:30:00Z",
-      "end_utc": "2026-12-10T17:45:00Z",
-      "start_local": "2026-12-10T18:30:00+01:00",
-      "end_local": "2026-12-10T18:45:00+01:00",
-      "price_per_mwh_eur": 265.93,
-      "price_per_kwh_eur": 0.26593,
-      "price_per_kwh": 6.50837082,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T17:45:00Z",
-      "end_utc": "2026-12-10T18:00:00Z",
-      "start_local": "2026-12-10T18:45:00+01:00",
-      "end_local": "2026-12-10T19:00:00+01:00",
-      "price_per_mwh_eur": 246.74,
-      "price_per_kwh_eur": 0.24674000000000001,
-      "price_per_kwh": 6.03871476,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T18:00:00Z",
-      "end_utc": "2026-12-10T18:15:00Z",
-      "start_local": "2026-12-10T19:00:00+01:00",
-      "end_local": "2026-12-10T19:15:00+01:00",
-      "price_per_mwh_eur": 361.33,
-      "price_per_kwh_eur": 0.36133,
-      "price_per_kwh": 8.843190419999999,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T18:15:00Z",
-      "end_utc": "2026-12-10T18:30:00Z",
-      "start_local": "2026-12-10T19:15:00+01:00",
-      "end_local": "2026-12-10T19:30:00+01:00",
-      "price_per_mwh_eur": 310.79,
-      "price_per_kwh_eur": 0.31079,
-      "price_per_kwh": 7.606274460000001,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T18:30:00Z",
-      "end_utc": "2026-12-10T18:45:00Z",
-      "start_local": "2026-12-10T19:30:00+01:00",
-      "end_local": "2026-12-10T19:45:00+01:00",
-      "price_per_mwh_eur": 278.9,
-      "price_per_kwh_eur": 0.2789,
-      "price_per_kwh": 6.8257986,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T18:45:00Z",
-      "end_utc": "2026-12-10T19:00:00Z",
-      "start_local": "2026-12-10T19:45:00+01:00",
-      "end_local": "2026-12-10T20:00:00+01:00",
-      "price_per_mwh_eur": 260.0,
-      "price_per_kwh_eur": 0.26,
-      "price_per_kwh": 6.36324,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T19:00:00Z",
-      "end_utc": "2026-12-10T19:15:00Z",
-      "start_local": "2026-12-10T20:00:00+01:00",
-      "end_local": "2026-12-10T20:15:00+01:00",
-      "price_per_mwh_eur": 228.26,
-      "price_per_kwh_eur": 0.22826,
-      "price_per_kwh": 5.58643524,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T19:15:00Z",
-      "end_utc": "2026-12-10T19:30:00Z",
-      "start_local": "2026-12-10T20:15:00+01:00",
-      "end_local": "2026-12-10T20:30:00+01:00",
-      "price_per_mwh_eur": 244.13,
-      "price_per_kwh_eur": 0.24412999999999999,
-      "price_per_kwh": 5.97483762,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T19:30:00Z",
-      "end_utc": "2026-12-10T19:45:00Z",
-      "start_local": "2026-12-10T20:30:00+01:00",
-      "end_local": "2026-12-10T20:45:00+01:00",
-      "price_per_mwh_eur": 224.95,
-      "price_per_kwh_eur": 0.22494999999999998,
-      "price_per_kwh": 5.5054263,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T19:45:00Z",
-      "end_utc": "2026-12-10T20:00:00Z",
-      "start_local": "2026-12-10T20:45:00+01:00",
-      "end_local": "2026-12-10T21:00:00+01:00",
-      "price_per_mwh_eur": 216.51,
-      "price_per_kwh_eur": 0.21650999999999998,
-      "price_per_kwh": 5.298865739999999,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T20:00:00Z",
-      "end_utc": "2026-12-10T20:15:00Z",
-      "start_local": "2026-12-10T21:00:00+01:00",
-      "end_local": "2026-12-10T21:15:00+01:00",
-      "price_per_mwh_eur": 233.75,
-      "price_per_kwh_eur": 0.23375,
-      "price_per_kwh": 5.720797500000001,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T20:15:00Z",
-      "end_utc": "2026-12-10T20:30:00Z",
-      "start_local": "2026-12-10T21:15:00+01:00",
-      "end_local": "2026-12-10T21:30:00+01:00",
-      "price_per_mwh_eur": 225.2,
-      "price_per_kwh_eur": 0.22519999999999998,
-      "price_per_kwh": 5.511544799999999,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T20:30:00Z",
-      "end_utc": "2026-12-10T20:45:00Z",
-      "start_local": "2026-12-10T21:30:00+01:00",
-      "end_local": "2026-12-10T21:45:00+01:00",
-      "price_per_mwh_eur": 224.98,
-      "price_per_kwh_eur": 0.22497999999999999,
-      "price_per_kwh": 5.50616052,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T20:45:00Z",
-      "end_utc": "2026-12-10T21:00:00Z",
-      "start_local": "2026-12-10T21:45:00+01:00",
-      "end_local": "2026-12-10T22:00:00+01:00",
-      "price_per_mwh_eur": 189.88,
-      "price_per_kwh_eur": 0.18988,
-      "price_per_kwh": 4.64712312,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T21:00:00Z",
-      "end_utc": "2026-12-10T21:15:00Z",
-      "start_local": "2026-12-10T22:00:00+01:00",
-      "end_local": "2026-12-10T22:15:00+01:00",
-      "price_per_mwh_eur": 234.75,
-      "price_per_kwh_eur": 0.23475,
-      "price_per_kwh": 5.745271499999999,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T21:15:00Z",
-      "end_utc": "2026-12-10T21:30:00Z",
-      "start_local": "2026-12-10T22:15:00+01:00",
-      "end_local": "2026-12-10T22:30:00+01:00",
-      "price_per_mwh_eur": 222.47,
-      "price_per_kwh_eur": 0.22247,
-      "price_per_kwh": 5.44473078,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T21:30:00Z",
-      "end_utc": "2026-12-10T21:45:00Z",
-      "start_local": "2026-12-10T22:30:00+01:00",
-      "end_local": "2026-12-10T22:45:00+01:00",
-      "price_per_mwh_eur": 215.25,
-      "price_per_kwh_eur": 0.21525,
-      "price_per_kwh": 5.2680285,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T21:45:00Z",
-      "end_utc": "2026-12-10T22:00:00Z",
-      "start_local": "2026-12-10T22:45:00+01:00",
-      "end_local": "2026-12-10T23:00:00+01:00",
-      "price_per_mwh_eur": 176.58,
-      "price_per_kwh_eur": 0.17658000000000001,
-      "price_per_kwh": 4.321618920000001,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T22:00:00Z",
-      "end_utc": "2026-12-10T22:15:00Z",
-      "start_local": "2026-12-10T23:00:00+01:00",
-      "end_local": "2026-12-10T23:15:00+01:00",
-      "price_per_mwh_eur": 229.44,
-      "price_per_kwh_eur": 0.22944,
-      "price_per_kwh": 5.61531456,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T22:15:00Z",
-      "end_utc": "2026-12-10T22:30:00Z",
-      "start_local": "2026-12-10T23:15:00+01:00",
-      "end_local": "2026-12-10T23:30:00+01:00",
-      "price_per_mwh_eur": 213.46,
-      "price_per_kwh_eur": 0.21346,
-      "price_per_kwh": 5.2242200400000005,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T22:30:00Z",
-      "end_utc": "2026-12-10T22:45:00Z",
-      "start_local": "2026-12-10T23:30:00+01:00",
-      "end_local": "2026-12-10T23:45:00+01:00",
-      "price_per_mwh_eur": 170.35,
-      "price_per_kwh_eur": 0.17035,
-      "price_per_kwh": 4.1691459,
-      "currency": "CZK"
-    },
-    {
-      "start_utc": "2026-12-10T22:45:00Z",
-      "end_utc": "2026-12-10T23:00:00Z",
-      "start_local": "2026-12-10T23:45:00+01:00",
-      "end_local": "2026-12-11T00:00:00+01:00",
-      "price_per_mwh_eur": 161.67,
-      "price_per_kwh_eur": 0.16166999999999998,
-      "price_per_kwh": 3.9567115799999995,
-      "currency": "CZK"
-    },
-    {
       "start_utc": "2026-12-10T23:00:00Z",
       "end_utc": "2026-12-10T23:15:00Z",
       "start_local": "2026-12-11T00:00:00+01:00",
       "end_local": "2026-12-11T00:15:00+01:00",
       "price_per_mwh_eur": 173.0,
       "price_per_kwh_eur": 0.173,
-      "price_per_kwh": 4.234001999999999,
+      "price_per_kwh": 4.237635,
       "currency": "CZK"
     },
     {
@@ -994,7 +34,7 @@
       "end_local": "2026-12-11T00:30:00+01:00",
       "price_per_mwh_eur": 196.25,
       "price_per_kwh_eur": 0.19625,
-      "price_per_kwh": 4.8030225,
+      "price_per_kwh": 4.807143750000001,
       "currency": "CZK"
     },
     {
@@ -1004,7 +44,7 @@
       "end_local": "2026-12-11T00:45:00+01:00",
       "price_per_mwh_eur": 173.65,
       "price_per_kwh_eur": 0.17365,
-      "price_per_kwh": 4.2499101,
+      "price_per_kwh": 4.25355675,
       "currency": "CZK"
     },
     {
@@ -1014,7 +54,7 @@
       "end_local": "2026-12-11T01:00:00+01:00",
       "price_per_mwh_eur": 184.33,
       "price_per_kwh_eur": 0.18433000000000002,
-      "price_per_kwh": 4.51129242,
+      "price_per_kwh": 4.515163350000001,
       "currency": "CZK"
     },
     {
@@ -1024,7 +64,7 @@
       "end_local": "2026-12-11T01:15:00+01:00",
       "price_per_mwh_eur": 207.6,
       "price_per_kwh_eur": 0.2076,
-      "price_per_kwh": 5.0808024000000005,
+      "price_per_kwh": 5.085162,
       "currency": "CZK"
     },
     {
@@ -1034,7 +74,7 @@
       "end_local": "2026-12-11T01:30:00+01:00",
       "price_per_mwh_eur": 171.52,
       "price_per_kwh_eur": 0.17152,
-      "price_per_kwh": 4.1977804800000005,
+      "price_per_kwh": 4.2013824,
       "currency": "CZK"
     },
     {
@@ -1044,7 +84,7 @@
       "end_local": "2026-12-11T01:45:00+01:00",
       "price_per_mwh_eur": 151.99,
       "price_per_kwh_eur": 0.15199000000000001,
-      "price_per_kwh": 3.7198032600000004,
+      "price_per_kwh": 3.7229950500000006,
       "currency": "CZK"
     },
     {
@@ -1054,7 +94,7 @@
       "end_local": "2026-12-11T02:00:00+01:00",
       "price_per_mwh_eur": 151.85,
       "price_per_kwh_eur": 0.15184999999999998,
-      "price_per_kwh": 3.7163768999999998,
+      "price_per_kwh": 3.7195657499999997,
       "currency": "CZK"
     },
     {
@@ -1064,7 +104,7 @@
       "end_local": "2026-12-11T02:15:00+01:00",
       "price_per_mwh_eur": 169.16,
       "price_per_kwh_eur": 0.16916,
-      "price_per_kwh": 4.14002184,
+      "price_per_kwh": 4.143574200000001,
       "currency": "CZK"
     },
     {
@@ -1074,7 +114,7 @@
       "end_local": "2026-12-11T02:30:00+01:00",
       "price_per_mwh_eur": 167.0,
       "price_per_kwh_eur": 0.167,
-      "price_per_kwh": 4.0871580000000005,
+      "price_per_kwh": 4.090665,
       "currency": "CZK"
     },
     {
@@ -1084,7 +124,7 @@
       "end_local": "2026-12-11T02:45:00+01:00",
       "price_per_mwh_eur": 165.06,
       "price_per_kwh_eur": 0.16506,
-      "price_per_kwh": 4.03967844,
+      "price_per_kwh": 4.0431447,
       "currency": "CZK"
     },
     {
@@ -1094,7 +134,7 @@
       "end_local": "2026-12-11T03:00:00+01:00",
       "price_per_mwh_eur": 162.49,
       "price_per_kwh_eur": 0.16249,
-      "price_per_kwh": 3.97678026,
+      "price_per_kwh": 3.98019255,
       "currency": "CZK"
     },
     {
@@ -1104,7 +144,7 @@
       "end_local": "2026-12-11T03:15:00+01:00",
       "price_per_mwh_eur": 164.85,
       "price_per_kwh_eur": 0.16485,
-      "price_per_kwh": 4.0345389,
+      "price_per_kwh": 4.03800075,
       "currency": "CZK"
     },
     {
@@ -1114,7 +154,7 @@
       "end_local": "2026-12-11T03:30:00+01:00",
       "price_per_mwh_eur": 161.12,
       "price_per_kwh_eur": 0.16112,
-      "price_per_kwh": 3.9432508800000003,
+      "price_per_kwh": 3.9466344000000007,
       "currency": "CZK"
     },
     {
@@ -1124,7 +164,7 @@
       "end_local": "2026-12-11T03:45:00+01:00",
       "price_per_mwh_eur": 156.3,
       "price_per_kwh_eur": 0.15630000000000002,
-      "price_per_kwh": 3.8252862000000007,
+      "price_per_kwh": 3.8285685000000007,
       "currency": "CZK"
     },
     {
@@ -1134,7 +174,7 @@
       "end_local": "2026-12-11T04:00:00+01:00",
       "price_per_mwh_eur": 159.73,
       "price_per_kwh_eur": 0.15972999999999998,
-      "price_per_kwh": 3.9092320199999997,
+      "price_per_kwh": 3.9125863499999998,
       "currency": "CZK"
     },
     {
@@ -1144,7 +184,7 @@
       "end_local": "2026-12-11T04:15:00+01:00",
       "price_per_mwh_eur": 150.07,
       "price_per_kwh_eur": 0.15006999999999998,
-      "price_per_kwh": 3.6728131799999995,
+      "price_per_kwh": 3.6759646499999996,
       "currency": "CZK"
     },
     {
@@ -1154,7 +194,7 @@
       "end_local": "2026-12-11T04:30:00+01:00",
       "price_per_mwh_eur": 160.79,
       "price_per_kwh_eur": 0.16079,
-      "price_per_kwh": 3.93517446,
+      "price_per_kwh": 3.93855105,
       "currency": "CZK"
     },
     {
@@ -1164,7 +204,7 @@
       "end_local": "2026-12-11T04:45:00+01:00",
       "price_per_mwh_eur": 162.61,
       "price_per_kwh_eur": 0.16261,
-      "price_per_kwh": 3.97971714,
+      "price_per_kwh": 3.98313195,
       "currency": "CZK"
     },
     {
@@ -1174,7 +214,7 @@
       "end_local": "2026-12-11T05:00:00+01:00",
       "price_per_mwh_eur": 168.53,
       "price_per_kwh_eur": 0.16853,
-      "price_per_kwh": 4.12460322,
+      "price_per_kwh": 4.12814235,
       "currency": "CZK"
     },
     {
@@ -1184,7 +224,7 @@
       "end_local": "2026-12-11T05:15:00+01:00",
       "price_per_mwh_eur": 163.52,
       "price_per_kwh_eur": 0.16352,
-      "price_per_kwh": 4.00198848,
+      "price_per_kwh": 4.0054224000000005,
       "currency": "CZK"
     },
     {
@@ -1194,7 +234,7 @@
       "end_local": "2026-12-11T05:30:00+01:00",
       "price_per_mwh_eur": 168.0,
       "price_per_kwh_eur": 0.168,
-      "price_per_kwh": 4.111632,
+      "price_per_kwh": 4.11516,
       "currency": "CZK"
     },
     {
@@ -1204,7 +244,7 @@
       "end_local": "2026-12-11T05:45:00+01:00",
       "price_per_mwh_eur": 185.91,
       "price_per_kwh_eur": 0.18591,
-      "price_per_kwh": 4.549961339999999,
+      "price_per_kwh": 4.55386545,
       "currency": "CZK"
     },
     {
@@ -1214,7 +254,7 @@
       "end_local": "2026-12-11T06:00:00+01:00",
       "price_per_mwh_eur": 222.31,
       "price_per_kwh_eur": 0.22231,
-      "price_per_kwh": 5.44081494,
+      "price_per_kwh": 5.44548345,
       "currency": "CZK"
     },
     {
@@ -1224,7 +264,7 @@
       "end_local": "2026-12-11T06:15:00+01:00",
       "price_per_mwh_eur": 212.7,
       "price_per_kwh_eur": 0.2127,
-      "price_per_kwh": 5.2056198,
+      "price_per_kwh": 5.2100865,
       "currency": "CZK"
     },
     {
@@ -1234,7 +274,7 @@
       "end_local": "2026-12-11T06:30:00+01:00",
       "price_per_mwh_eur": 334.17,
       "price_per_kwh_eur": 0.33417,
-      "price_per_kwh": 8.17847658,
+      "price_per_kwh": 8.18549415,
       "currency": "CZK"
     },
     {
@@ -1244,7 +284,7 @@
       "end_local": "2026-12-11T06:45:00+01:00",
       "price_per_mwh_eur": 323.87,
       "price_per_kwh_eur": 0.32387,
-      "price_per_kwh": 7.92639438,
+      "price_per_kwh": 7.93319565,
       "currency": "CZK"
     },
     {
@@ -1254,7 +294,7 @@
       "end_local": "2026-12-11T07:00:00+01:00",
       "price_per_mwh_eur": 308.53,
       "price_per_kwh_eur": 0.30852999999999997,
-      "price_per_kwh": 7.550963219999999,
+      "price_per_kwh": 7.55744235,
       "currency": "CZK"
     },
     {
@@ -1264,7 +304,7 @@
       "end_local": "2026-12-11T07:15:00+01:00",
       "price_per_mwh_eur": 308.79,
       "price_per_kwh_eur": 0.30879,
-      "price_per_kwh": 7.5573264600000005,
+      "price_per_kwh": 7.563811050000001,
       "currency": "CZK"
     },
     {
@@ -1274,7 +314,7 @@
       "end_local": "2026-12-11T07:30:00+01:00",
       "price_per_mwh_eur": 265.02,
       "price_per_kwh_eur": 0.26502,
-      "price_per_kwh": 6.486099479999999,
+      "price_per_kwh": 6.4916649,
       "currency": "CZK"
     },
     {
@@ -1284,7 +324,7 @@
       "end_local": "2026-12-11T07:45:00+01:00",
       "price_per_mwh_eur": 264.84,
       "price_per_kwh_eur": 0.26483999999999996,
-      "price_per_kwh": 6.481694159999999,
+      "price_per_kwh": 6.4872558,
       "currency": "CZK"
     },
     {
@@ -1294,7 +334,7 @@
       "end_local": "2026-12-11T08:00:00+01:00",
       "price_per_mwh_eur": 260.32,
       "price_per_kwh_eur": 0.26032,
-      "price_per_kwh": 6.37107168,
+      "price_per_kwh": 6.3765384,
       "currency": "CZK"
     },
     {
@@ -1304,7 +344,7 @@
       "end_local": "2026-12-11T08:15:00+01:00",
       "price_per_mwh_eur": 261.16,
       "price_per_kwh_eur": 0.26116,
-      "price_per_kwh": 6.39162984,
+      "price_per_kwh": 6.397114200000001,
       "currency": "CZK"
     },
     {
@@ -1314,7 +354,7 @@
       "end_local": "2026-12-11T08:30:00+01:00",
       "price_per_mwh_eur": 255.89,
       "price_per_kwh_eur": 0.25589,
-      "price_per_kwh": 6.26265186,
+      "price_per_kwh": 6.268025550000001,
       "currency": "CZK"
     },
     {
@@ -1324,7 +364,7 @@
       "end_local": "2026-12-11T08:45:00+01:00",
       "price_per_mwh_eur": 250.0,
       "price_per_kwh_eur": 0.25,
-      "price_per_kwh": 6.1185,
+      "price_per_kwh": 6.12375,
       "currency": "CZK"
     },
     {
@@ -1334,7 +374,7 @@
       "end_local": "2026-12-11T09:00:00+01:00",
       "price_per_mwh_eur": 218.22,
       "price_per_kwh_eur": 0.21822,
-      "price_per_kwh": 5.34071628,
+      "price_per_kwh": 5.3452989,
       "currency": "CZK"
     },
     {
@@ -1344,7 +384,7 @@
       "end_local": "2026-12-11T09:15:00+01:00",
       "price_per_mwh_eur": 249.57,
       "price_per_kwh_eur": 0.24957,
-      "price_per_kwh": 6.10797618,
+      "price_per_kwh": 6.11321715,
       "currency": "CZK"
     },
     {
@@ -1354,7 +394,7 @@
       "end_local": "2026-12-11T09:30:00+01:00",
       "price_per_mwh_eur": 232.22,
       "price_per_kwh_eur": 0.23222,
-      "price_per_kwh": 5.68335228,
+      "price_per_kwh": 5.6882289,
       "currency": "CZK"
     },
     {
@@ -1364,7 +404,7 @@
       "end_local": "2026-12-11T09:45:00+01:00",
       "price_per_mwh_eur": 230.69,
       "price_per_kwh_eur": 0.23069,
-      "price_per_kwh": 5.64590706,
+      "price_per_kwh": 5.650751550000001,
       "currency": "CZK"
     },
     {
@@ -1374,7 +414,7 @@
       "end_local": "2026-12-11T10:00:00+01:00",
       "price_per_mwh_eur": 215.27,
       "price_per_kwh_eur": 0.21527000000000002,
-      "price_per_kwh": 5.26851798,
+      "price_per_kwh": 5.273038650000001,
       "currency": "CZK"
     },
     {
@@ -1384,7 +424,7 @@
       "end_local": "2026-12-11T10:15:00+01:00",
       "price_per_mwh_eur": 238.32,
       "price_per_kwh_eur": 0.23832,
-      "price_per_kwh": 5.83264368,
+      "price_per_kwh": 5.8376484,
       "currency": "CZK"
     },
     {
@@ -1394,7 +434,7 @@
       "end_local": "2026-12-11T10:30:00+01:00",
       "price_per_mwh_eur": 213.72,
       "price_per_kwh_eur": 0.21372,
-      "price_per_kwh": 5.23058328,
+      "price_per_kwh": 5.2350714,
       "currency": "CZK"
     },
     {
@@ -1404,7 +444,7 @@
       "end_local": "2026-12-11T10:45:00+01:00",
       "price_per_mwh_eur": 210.37,
       "price_per_kwh_eur": 0.21037,
-      "price_per_kwh": 5.14859538,
+      "price_per_kwh": 5.1530131500000005,
       "currency": "CZK"
     },
     {
@@ -1414,7 +454,7 @@
       "end_local": "2026-12-11T11:00:00+01:00",
       "price_per_mwh_eur": 202.53,
       "price_per_kwh_eur": 0.20253,
-      "price_per_kwh": 4.95671922,
+      "price_per_kwh": 4.96097235,
       "currency": "CZK"
     },
     {
@@ -1424,7 +464,7 @@
       "end_local": "2026-12-11T11:15:00+01:00",
       "price_per_mwh_eur": 206.13,
       "price_per_kwh_eur": 0.20613,
-      "price_per_kwh": 5.04482562,
+      "price_per_kwh": 5.04915435,
       "currency": "CZK"
     },
     {
@@ -1434,7 +474,7 @@
       "end_local": "2026-12-11T11:30:00+01:00",
       "price_per_mwh_eur": 212.4,
       "price_per_kwh_eur": 0.2124,
-      "price_per_kwh": 5.1982776,
+      "price_per_kwh": 5.202738,
       "currency": "CZK"
     },
     {
@@ -1444,7 +484,7 @@
       "end_local": "2026-12-11T11:45:00+01:00",
       "price_per_mwh_eur": 205.79,
       "price_per_kwh_eur": 0.20579,
-      "price_per_kwh": 5.03650446,
+      "price_per_kwh": 5.040826050000001,
       "currency": "CZK"
     },
     {
@@ -1454,7 +494,7 @@
       "end_local": "2026-12-11T12:00:00+01:00",
       "price_per_mwh_eur": 204.72,
       "price_per_kwh_eur": 0.20471999999999999,
-      "price_per_kwh": 5.01031728,
+      "price_per_kwh": 5.0146163999999995,
       "currency": "CZK"
     },
     {
@@ -1464,7 +504,7 @@
       "end_local": "2026-12-11T12:15:00+01:00",
       "price_per_mwh_eur": 205.46,
       "price_per_kwh_eur": 0.20546,
-      "price_per_kwh": 5.0284280400000005,
+      "price_per_kwh": 5.0327427,
       "currency": "CZK"
     },
     {
@@ -1474,7 +514,7 @@
       "end_local": "2026-12-11T12:30:00+01:00",
       "price_per_mwh_eur": 202.39,
       "price_per_kwh_eur": 0.20239,
-      "price_per_kwh": 4.9532928599999995,
+      "price_per_kwh": 4.95754305,
       "currency": "CZK"
     },
     {
@@ -1484,7 +524,7 @@
       "end_local": "2026-12-11T12:45:00+01:00",
       "price_per_mwh_eur": 215.49,
       "price_per_kwh_eur": 0.21549000000000001,
-      "price_per_kwh": 5.273902260000001,
+      "price_per_kwh": 5.278427550000001,
       "currency": "CZK"
     },
     {
@@ -1494,7 +534,7 @@
       "end_local": "2026-12-11T13:00:00+01:00",
       "price_per_mwh_eur": 216.78,
       "price_per_kwh_eur": 0.21678,
-      "price_per_kwh": 5.30547372,
+      "price_per_kwh": 5.3100261,
       "currency": "CZK"
     },
     {
@@ -1504,7 +544,7 @@
       "end_local": "2026-12-11T13:15:00+01:00",
       "price_per_mwh_eur": 211.36,
       "price_per_kwh_eur": 0.21136000000000002,
-      "price_per_kwh": 5.172824640000001,
+      "price_per_kwh": 5.1772632000000005,
       "currency": "CZK"
     },
     {
@@ -1514,7 +554,7 @@
       "end_local": "2026-12-11T13:30:00+01:00",
       "price_per_mwh_eur": 217.48,
       "price_per_kwh_eur": 0.21747999999999998,
-      "price_per_kwh": 5.32260552,
+      "price_per_kwh": 5.3271726,
       "currency": "CZK"
     },
     {
@@ -1524,7 +564,7 @@
       "end_local": "2026-12-11T13:45:00+01:00",
       "price_per_mwh_eur": 215.7,
       "price_per_kwh_eur": 0.21569999999999998,
-      "price_per_kwh": 5.279041799999999,
+      "price_per_kwh": 5.2835715,
       "currency": "CZK"
     },
     {
@@ -1534,7 +574,7 @@
       "end_local": "2026-12-11T14:00:00+01:00",
       "price_per_mwh_eur": 227.9,
       "price_per_kwh_eur": 0.22790000000000002,
-      "price_per_kwh": 5.577624600000001,
+      "price_per_kwh": 5.582410500000001,
       "currency": "CZK"
     },
     {
@@ -1544,7 +584,7 @@
       "end_local": "2026-12-11T14:15:00+01:00",
       "price_per_mwh_eur": 197.11,
       "price_per_kwh_eur": 0.19711,
-      "price_per_kwh": 4.82407014,
+      "price_per_kwh": 4.82820945,
       "currency": "CZK"
     },
     {
@@ -1554,7 +594,7 @@
       "end_local": "2026-12-11T14:30:00+01:00",
       "price_per_mwh_eur": 208.69,
       "price_per_kwh_eur": 0.20869,
-      "price_per_kwh": 5.107479059999999,
+      "price_per_kwh": 5.1118615499999995,
       "currency": "CZK"
     },
     {
@@ -1564,7 +604,7 @@
       "end_local": "2026-12-11T14:45:00+01:00",
       "price_per_mwh_eur": 236.97,
       "price_per_kwh_eur": 0.23697,
-      "price_per_kwh": 5.79960378,
+      "price_per_kwh": 5.80458015,
       "currency": "CZK"
     },
     {
@@ -1574,7 +614,7 @@
       "end_local": "2026-12-11T15:00:00+01:00",
       "price_per_mwh_eur": 246.44,
       "price_per_kwh_eur": 0.24644,
-      "price_per_kwh": 6.031372559999999,
+      "price_per_kwh": 6.0365478,
       "currency": "CZK"
     },
     {
@@ -1584,7 +624,7 @@
       "end_local": "2026-12-11T15:15:00+01:00",
       "price_per_mwh_eur": 218.54,
       "price_per_kwh_eur": 0.21853999999999998,
-      "price_per_kwh": 5.348547959999999,
+      "price_per_kwh": 5.3531373,
       "currency": "CZK"
     },
     {
@@ -1594,7 +634,7 @@
       "end_local": "2026-12-11T15:30:00+01:00",
       "price_per_mwh_eur": 229.46,
       "price_per_kwh_eur": 0.22946,
-      "price_per_kwh": 5.6158040399999996,
+      "price_per_kwh": 5.6206227,
       "currency": "CZK"
     },
     {
@@ -1604,7 +644,7 @@
       "end_local": "2026-12-11T15:45:00+01:00",
       "price_per_mwh_eur": 256.54,
       "price_per_kwh_eur": 0.25654000000000005,
-      "price_per_kwh": 6.278559960000001,
+      "price_per_kwh": 6.283947300000001,
       "currency": "CZK"
     },
     {
@@ -1614,7 +654,7 @@
       "end_local": "2026-12-11T16:00:00+01:00",
       "price_per_mwh_eur": 274.93,
       "price_per_kwh_eur": 0.27493,
-      "price_per_kwh": 6.72863682,
+      "price_per_kwh": 6.73441035,
       "currency": "CZK"
     },
     {
@@ -1624,7 +664,7 @@
       "end_local": "2026-12-11T16:15:00+01:00",
       "price_per_mwh_eur": 258.1,
       "price_per_kwh_eur": 0.2581,
-      "price_per_kwh": 6.3167394,
+      "price_per_kwh": 6.322159500000001,
       "currency": "CZK"
     },
     {
@@ -1634,7 +674,7 @@
       "end_local": "2026-12-11T16:30:00+01:00",
       "price_per_mwh_eur": 261.92,
       "price_per_kwh_eur": 0.26192000000000004,
-      "price_per_kwh": 6.410230080000001,
+      "price_per_kwh": 6.415730400000001,
       "currency": "CZK"
     },
     {
@@ -1644,7 +684,7 @@
       "end_local": "2026-12-11T16:45:00+01:00",
       "price_per_mwh_eur": 267.63,
       "price_per_kwh_eur": 0.26763,
-      "price_per_kwh": 6.54997662,
+      "price_per_kwh": 6.55559685,
       "currency": "CZK"
     },
     {
@@ -1654,7 +694,7 @@
       "end_local": "2026-12-11T17:00:00+01:00",
       "price_per_mwh_eur": 269.03,
       "price_per_kwh_eur": 0.26903,
-      "price_per_kwh": 6.58424022,
+      "price_per_kwh": 6.5898898500000005,
       "currency": "CZK"
     },
     {
@@ -1664,7 +704,7 @@
       "end_local": "2026-12-11T17:15:00+01:00",
       "price_per_mwh_eur": 264.36,
       "price_per_kwh_eur": 0.26436000000000004,
-      "price_per_kwh": 6.469946640000001,
+      "price_per_kwh": 6.475498200000001,
       "currency": "CZK"
     },
     {
@@ -1674,7 +714,7 @@
       "end_local": "2026-12-11T17:30:00+01:00",
       "price_per_mwh_eur": 262.73,
       "price_per_kwh_eur": 0.26273,
-      "price_per_kwh": 6.430054020000001,
+      "price_per_kwh": 6.435571350000001,
       "currency": "CZK"
     },
     {
@@ -1684,7 +724,7 @@
       "end_local": "2026-12-11T17:45:00+01:00",
       "price_per_mwh_eur": 266.32,
       "price_per_kwh_eur": 0.26632,
-      "price_per_kwh": 6.51791568,
+      "price_per_kwh": 6.5235084,
       "currency": "CZK"
     },
     {
@@ -1694,7 +734,7 @@
       "end_local": "2026-12-11T18:00:00+01:00",
       "price_per_mwh_eur": 246.59,
       "price_per_kwh_eur": 0.24659,
-      "price_per_kwh": 6.03504366,
+      "price_per_kwh": 6.040222050000001,
       "currency": "CZK"
     },
     {
@@ -1704,7 +744,7 @@
       "end_local": "2026-12-11T18:15:00+01:00",
       "price_per_mwh_eur": 250.53,
       "price_per_kwh_eur": 0.25053,
-      "price_per_kwh": 6.131471219999999,
+      "price_per_kwh": 6.13673235,
       "currency": "CZK"
     },
     {
@@ -1714,7 +754,7 @@
       "end_local": "2026-12-11T18:30:00+01:00",
       "price_per_mwh_eur": 235.09,
       "price_per_kwh_eur": 0.23509,
-      "price_per_kwh": 5.75359266,
+      "price_per_kwh": 5.75852955,
       "currency": "CZK"
     },
     {
@@ -1724,7 +764,7 @@
       "end_local": "2026-12-11T18:45:00+01:00",
       "price_per_mwh_eur": 220.72,
       "price_per_kwh_eur": 0.22072,
-      "price_per_kwh": 5.40190128,
+      "price_per_kwh": 5.4065364,
       "currency": "CZK"
     },
     {
@@ -1734,7 +774,7 @@
       "end_local": "2026-12-11T19:00:00+01:00",
       "price_per_mwh_eur": 215.54,
       "price_per_kwh_eur": 0.21553999999999998,
-      "price_per_kwh": 5.27512596,
+      "price_per_kwh": 5.2796522999999995,
       "currency": "CZK"
     },
     {
@@ -1744,7 +784,7 @@
       "end_local": "2026-12-11T19:15:00+01:00",
       "price_per_mwh_eur": 238.1,
       "price_per_kwh_eur": 0.2381,
-      "price_per_kwh": 5.8272594,
+      "price_per_kwh": 5.8322595,
       "currency": "CZK"
     },
     {
@@ -1754,7 +794,7 @@
       "end_local": "2026-12-11T19:30:00+01:00",
       "price_per_mwh_eur": 215.63,
       "price_per_kwh_eur": 0.21563,
-      "price_per_kwh": 5.27732862,
+      "price_per_kwh": 5.28185685,
       "currency": "CZK"
     },
     {
@@ -1764,7 +804,7 @@
       "end_local": "2026-12-11T19:45:00+01:00",
       "price_per_mwh_eur": 214.12,
       "price_per_kwh_eur": 0.21412,
-      "price_per_kwh": 5.24037288,
+      "price_per_kwh": 5.244869400000001,
       "currency": "CZK"
     },
     {
@@ -1774,7 +814,7 @@
       "end_local": "2026-12-11T20:00:00+01:00",
       "price_per_mwh_eur": 200.69,
       "price_per_kwh_eur": 0.20069,
-      "price_per_kwh": 4.91168706,
+      "price_per_kwh": 4.91590155,
       "currency": "CZK"
     },
     {
@@ -1784,7 +824,7 @@
       "end_local": "2026-12-11T20:15:00+01:00",
       "price_per_mwh_eur": 225.95,
       "price_per_kwh_eur": 0.22594999999999998,
-      "price_per_kwh": 5.5299002999999995,
+      "price_per_kwh": 5.53464525,
       "currency": "CZK"
     },
     {
@@ -1794,7 +834,7 @@
       "end_local": "2026-12-11T20:30:00+01:00",
       "price_per_mwh_eur": 204.85,
       "price_per_kwh_eur": 0.20485,
-      "price_per_kwh": 5.0134989,
+      "price_per_kwh": 5.01780075,
       "currency": "CZK"
     },
     {
@@ -1804,7 +844,7 @@
       "end_local": "2026-12-11T20:45:00+01:00",
       "price_per_mwh_eur": 193.2,
       "price_per_kwh_eur": 0.19319999999999998,
-      "price_per_kwh": 4.7283767999999995,
+      "price_per_kwh": 4.732434,
       "currency": "CZK"
     },
     {
@@ -1814,7 +854,7 @@
       "end_local": "2026-12-11T21:00:00+01:00",
       "price_per_mwh_eur": 196.56,
       "price_per_kwh_eur": 0.19656,
-      "price_per_kwh": 4.81060944,
+      "price_per_kwh": 4.814737200000001,
       "currency": "CZK"
     },
     {
@@ -1824,7 +864,7 @@
       "end_local": "2026-12-11T21:15:00+01:00",
       "price_per_mwh_eur": 187.88,
       "price_per_kwh_eur": 0.18788,
-      "price_per_kwh": 4.59817512,
+      "price_per_kwh": 4.6021206,
       "currency": "CZK"
     },
     {
@@ -1834,7 +874,7 @@
       "end_local": "2026-12-11T21:30:00+01:00",
       "price_per_mwh_eur": 192.02,
       "price_per_kwh_eur": 0.19202000000000002,
-      "price_per_kwh": 4.699497480000001,
+      "price_per_kwh": 4.7035299,
       "currency": "CZK"
     },
     {
@@ -1844,7 +884,7 @@
       "end_local": "2026-12-11T21:45:00+01:00",
       "price_per_mwh_eur": 196.73,
       "price_per_kwh_eur": 0.19673,
-      "price_per_kwh": 4.81477002,
+      "price_per_kwh": 4.81890135,
       "currency": "CZK"
     },
     {
@@ -1854,7 +894,7 @@
       "end_local": "2026-12-11T22:00:00+01:00",
       "price_per_mwh_eur": 191.45,
       "price_per_kwh_eur": 0.19144999999999998,
-      "price_per_kwh": 4.6855473,
+      "price_per_kwh": 4.68956775,
       "currency": "CZK"
     },
     {
@@ -1864,7 +904,7 @@
       "end_local": "2026-12-11T22:15:00+01:00",
       "price_per_mwh_eur": 219.17,
       "price_per_kwh_eur": 0.21916999999999998,
-      "price_per_kwh": 5.36396658,
+      "price_per_kwh": 5.36856915,
       "currency": "CZK"
     },
     {
@@ -1874,7 +914,7 @@
       "end_local": "2026-12-11T22:30:00+01:00",
       "price_per_mwh_eur": 222.07,
       "price_per_kwh_eur": 0.22207,
-      "price_per_kwh": 5.43494118,
+      "price_per_kwh": 5.43960465,
       "currency": "CZK"
     },
     {
@@ -1884,7 +924,7 @@
       "end_local": "2026-12-11T22:45:00+01:00",
       "price_per_mwh_eur": 218.09,
       "price_per_kwh_eur": 0.21809,
-      "price_per_kwh": 5.33753466,
+      "price_per_kwh": 5.342114550000001,
       "currency": "CZK"
     },
     {
@@ -1894,7 +934,7 @@
       "end_local": "2026-12-11T23:00:00+01:00",
       "price_per_mwh_eur": 214.46,
       "price_per_kwh_eur": 0.21446,
-      "price_per_kwh": 5.24869404,
+      "price_per_kwh": 5.2531977,
       "currency": "CZK"
     },
     {
@@ -1904,7 +944,7 @@
       "end_local": "2026-12-11T23:15:00+01:00",
       "price_per_mwh_eur": 201.28,
       "price_per_kwh_eur": 0.20128000000000001,
-      "price_per_kwh": 4.92612672,
+      "price_per_kwh": 4.9303536,
       "currency": "CZK"
     },
     {
@@ -1914,7 +954,7 @@
       "end_local": "2026-12-11T23:30:00+01:00",
       "price_per_mwh_eur": 196.84,
       "price_per_kwh_eur": 0.19684000000000001,
-      "price_per_kwh": 4.817462160000001,
+      "price_per_kwh": 4.821595800000001,
       "currency": "CZK"
     },
     {
@@ -1924,7 +964,7 @@
       "end_local": "2026-12-11T23:45:00+01:00",
       "price_per_mwh_eur": 201.96,
       "price_per_kwh_eur": 0.20196,
-      "price_per_kwh": 4.94276904,
+      "price_per_kwh": 4.9470102,
       "currency": "CZK"
     },
     {
@@ -1934,7 +974,967 @@
       "end_local": "2026-12-12T00:00:00+01:00",
       "price_per_mwh_eur": 188.98,
       "price_per_kwh_eur": 0.18897999999999998,
-      "price_per_kwh": 4.62509652,
+      "price_per_kwh": 4.6290651,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-11T23:00:00Z",
+      "end_utc": "2026-12-11T23:15:00Z",
+      "start_local": "2026-12-12T00:00:00+01:00",
+      "end_local": "2026-12-12T00:15:00+01:00",
+      "price_per_mwh_eur": 214.89,
+      "price_per_kwh_eur": 0.21489,
+      "price_per_kwh": 5.26373055,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-11T23:15:00Z",
+      "end_utc": "2026-12-11T23:30:00Z",
+      "start_local": "2026-12-12T00:15:00+01:00",
+      "end_local": "2026-12-12T00:30:00+01:00",
+      "price_per_mwh_eur": 198.51,
+      "price_per_kwh_eur": 0.19851,
+      "price_per_kwh": 4.86250245,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-11T23:30:00Z",
+      "end_utc": "2026-12-11T23:45:00Z",
+      "start_local": "2026-12-12T00:30:00+01:00",
+      "end_local": "2026-12-12T00:45:00+01:00",
+      "price_per_mwh_eur": 193.19,
+      "price_per_kwh_eur": 0.19319,
+      "price_per_kwh": 4.732189050000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-11T23:45:00Z",
+      "end_utc": "2026-12-12T00:00:00Z",
+      "start_local": "2026-12-12T00:45:00+01:00",
+      "end_local": "2026-12-12T01:00:00+01:00",
+      "price_per_mwh_eur": 186.47,
+      "price_per_kwh_eur": 0.18647,
+      "price_per_kwh": 4.56758265,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T00:00:00Z",
+      "end_utc": "2026-12-12T00:15:00Z",
+      "start_local": "2026-12-12T01:00:00+01:00",
+      "end_local": "2026-12-12T01:15:00+01:00",
+      "price_per_mwh_eur": 195.57,
+      "price_per_kwh_eur": 0.19557,
+      "price_per_kwh": 4.79048715,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T00:15:00Z",
+      "end_utc": "2026-12-12T00:30:00Z",
+      "start_local": "2026-12-12T01:15:00+01:00",
+      "end_local": "2026-12-12T01:30:00+01:00",
+      "price_per_mwh_eur": 189.83,
+      "price_per_kwh_eur": 0.18983,
+      "price_per_kwh": 4.64988585,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T00:30:00Z",
+      "end_utc": "2026-12-12T00:45:00Z",
+      "start_local": "2026-12-12T01:30:00+01:00",
+      "end_local": "2026-12-12T01:45:00+01:00",
+      "price_per_mwh_eur": 190.02,
+      "price_per_kwh_eur": 0.19002000000000002,
+      "price_per_kwh": 4.6545399000000005,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T00:45:00Z",
+      "end_utc": "2026-12-12T01:00:00Z",
+      "start_local": "2026-12-12T01:45:00+01:00",
+      "end_local": "2026-12-12T02:00:00+01:00",
+      "price_per_mwh_eur": 187.12,
+      "price_per_kwh_eur": 0.18712,
+      "price_per_kwh": 4.583504400000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T01:00:00Z",
+      "end_utc": "2026-12-12T01:15:00Z",
+      "start_local": "2026-12-12T02:00:00+01:00",
+      "end_local": "2026-12-12T02:15:00+01:00",
+      "price_per_mwh_eur": 190.75,
+      "price_per_kwh_eur": 0.19075,
+      "price_per_kwh": 4.67242125,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T01:15:00Z",
+      "end_utc": "2026-12-12T01:30:00Z",
+      "start_local": "2026-12-12T02:15:00+01:00",
+      "end_local": "2026-12-12T02:30:00+01:00",
+      "price_per_mwh_eur": 185.48,
+      "price_per_kwh_eur": 0.18547999999999998,
+      "price_per_kwh": 4.543332599999999,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T01:30:00Z",
+      "end_utc": "2026-12-12T01:45:00Z",
+      "start_local": "2026-12-12T02:30:00+01:00",
+      "end_local": "2026-12-12T02:45:00+01:00",
+      "price_per_mwh_eur": 180.64,
+      "price_per_kwh_eur": 0.18064,
+      "price_per_kwh": 4.4247768,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T01:45:00Z",
+      "end_utc": "2026-12-12T02:00:00Z",
+      "start_local": "2026-12-12T02:45:00+01:00",
+      "end_local": "2026-12-12T03:00:00+01:00",
+      "price_per_mwh_eur": 179.27,
+      "price_per_kwh_eur": 0.17927,
+      "price_per_kwh": 4.391218650000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T02:00:00Z",
+      "end_utc": "2026-12-12T02:15:00Z",
+      "start_local": "2026-12-12T03:00:00+01:00",
+      "end_local": "2026-12-12T03:15:00+01:00",
+      "price_per_mwh_eur": 176.12,
+      "price_per_kwh_eur": 0.17612,
+      "price_per_kwh": 4.3140594000000005,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T02:15:00Z",
+      "end_utc": "2026-12-12T02:30:00Z",
+      "start_local": "2026-12-12T03:15:00+01:00",
+      "end_local": "2026-12-12T03:30:00+01:00",
+      "price_per_mwh_eur": 173.02,
+      "price_per_kwh_eur": 0.17302,
+      "price_per_kwh": 4.238124900000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T02:30:00Z",
+      "end_utc": "2026-12-12T02:45:00Z",
+      "start_local": "2026-12-12T03:30:00+01:00",
+      "end_local": "2026-12-12T03:45:00+01:00",
+      "price_per_mwh_eur": 172.37,
+      "price_per_kwh_eur": 0.17237,
+      "price_per_kwh": 4.22220315,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T02:45:00Z",
+      "end_utc": "2026-12-12T03:00:00Z",
+      "start_local": "2026-12-12T03:45:00+01:00",
+      "end_local": "2026-12-12T04:00:00+01:00",
+      "price_per_mwh_eur": 169.06,
+      "price_per_kwh_eur": 0.16906000000000002,
+      "price_per_kwh": 4.141124700000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T03:00:00Z",
+      "end_utc": "2026-12-12T03:15:00Z",
+      "start_local": "2026-12-12T04:00:00+01:00",
+      "end_local": "2026-12-12T04:15:00+01:00",
+      "price_per_mwh_eur": 166.47,
+      "price_per_kwh_eur": 0.16647,
+      "price_per_kwh": 4.077682650000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T03:15:00Z",
+      "end_utc": "2026-12-12T03:30:00Z",
+      "start_local": "2026-12-12T04:15:00+01:00",
+      "end_local": "2026-12-12T04:30:00+01:00",
+      "price_per_mwh_eur": 162.01,
+      "price_per_kwh_eur": 0.16201,
+      "price_per_kwh": 3.96843495,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T03:30:00Z",
+      "end_utc": "2026-12-12T03:45:00Z",
+      "start_local": "2026-12-12T04:30:00+01:00",
+      "end_local": "2026-12-12T04:45:00+01:00",
+      "price_per_mwh_eur": 164.28,
+      "price_per_kwh_eur": 0.16428,
+      "price_per_kwh": 4.024038600000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T03:45:00Z",
+      "end_utc": "2026-12-12T04:00:00Z",
+      "start_local": "2026-12-12T04:45:00+01:00",
+      "end_local": "2026-12-12T05:00:00+01:00",
+      "price_per_mwh_eur": 161.23,
+      "price_per_kwh_eur": 0.16122999999999998,
+      "price_per_kwh": 3.9493288499999997,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T04:00:00Z",
+      "end_utc": "2026-12-12T04:15:00Z",
+      "start_local": "2026-12-12T05:00:00+01:00",
+      "end_local": "2026-12-12T05:15:00+01:00",
+      "price_per_mwh_eur": 161.29,
+      "price_per_kwh_eur": 0.16129,
+      "price_per_kwh": 3.95079855,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T04:15:00Z",
+      "end_utc": "2026-12-12T04:30:00Z",
+      "start_local": "2026-12-12T05:15:00+01:00",
+      "end_local": "2026-12-12T05:30:00+01:00",
+      "price_per_mwh_eur": 161.46,
+      "price_per_kwh_eur": 0.16146000000000002,
+      "price_per_kwh": 3.9549627000000007,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T04:30:00Z",
+      "end_utc": "2026-12-12T04:45:00Z",
+      "start_local": "2026-12-12T05:30:00+01:00",
+      "end_local": "2026-12-12T05:45:00+01:00",
+      "price_per_mwh_eur": 161.38,
+      "price_per_kwh_eur": 0.16138,
+      "price_per_kwh": 3.9530031,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T04:45:00Z",
+      "end_utc": "2026-12-12T05:00:00Z",
+      "start_local": "2026-12-12T05:45:00+01:00",
+      "end_local": "2026-12-12T06:00:00+01:00",
+      "price_per_mwh_eur": 160.07,
+      "price_per_kwh_eur": 0.16007,
+      "price_per_kwh": 3.92091465,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T05:00:00Z",
+      "end_utc": "2026-12-12T05:15:00Z",
+      "start_local": "2026-12-12T06:00:00+01:00",
+      "end_local": "2026-12-12T06:15:00+01:00",
+      "price_per_mwh_eur": 160.13,
+      "price_per_kwh_eur": 0.16013,
+      "price_per_kwh": 3.92238435,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T05:15:00Z",
+      "end_utc": "2026-12-12T05:30:00Z",
+      "start_local": "2026-12-12T06:15:00+01:00",
+      "end_local": "2026-12-12T06:30:00+01:00",
+      "price_per_mwh_eur": 159.45,
+      "price_per_kwh_eur": 0.15944999999999998,
+      "price_per_kwh": 3.9057277499999996,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T05:30:00Z",
+      "end_utc": "2026-12-12T05:45:00Z",
+      "start_local": "2026-12-12T06:30:00+01:00",
+      "end_local": "2026-12-12T06:45:00+01:00",
+      "price_per_mwh_eur": 163.45,
+      "price_per_kwh_eur": 0.16344999999999998,
+      "price_per_kwh": 4.003707749999999,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T05:45:00Z",
+      "end_utc": "2026-12-12T06:00:00Z",
+      "start_local": "2026-12-12T06:45:00+01:00",
+      "end_local": "2026-12-12T07:00:00+01:00",
+      "price_per_mwh_eur": 176.58,
+      "price_per_kwh_eur": 0.17658000000000001,
+      "price_per_kwh": 4.325327100000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T06:00:00Z",
+      "end_utc": "2026-12-12T06:15:00Z",
+      "start_local": "2026-12-12T07:00:00+01:00",
+      "end_local": "2026-12-12T07:15:00+01:00",
+      "price_per_mwh_eur": 174.29,
+      "price_per_kwh_eur": 0.17429,
+      "price_per_kwh": 4.26923355,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T06:15:00Z",
+      "end_utc": "2026-12-12T06:30:00Z",
+      "start_local": "2026-12-12T07:15:00+01:00",
+      "end_local": "2026-12-12T07:30:00+01:00",
+      "price_per_mwh_eur": 175.92,
+      "price_per_kwh_eur": 0.17592,
+      "price_per_kwh": 4.3091604,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T06:30:00Z",
+      "end_utc": "2026-12-12T06:45:00Z",
+      "start_local": "2026-12-12T07:30:00+01:00",
+      "end_local": "2026-12-12T07:45:00+01:00",
+      "price_per_mwh_eur": 195.52,
+      "price_per_kwh_eur": 0.19552,
+      "price_per_kwh": 4.7892624,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T06:45:00Z",
+      "end_utc": "2026-12-12T07:00:00Z",
+      "start_local": "2026-12-12T07:45:00+01:00",
+      "end_local": "2026-12-12T08:00:00+01:00",
+      "price_per_mwh_eur": 213.7,
+      "price_per_kwh_eur": 0.2137,
+      "price_per_kwh": 5.2345815,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T07:00:00Z",
+      "end_utc": "2026-12-12T07:15:00Z",
+      "start_local": "2026-12-12T08:00:00+01:00",
+      "end_local": "2026-12-12T08:15:00+01:00",
+      "price_per_mwh_eur": 205.47,
+      "price_per_kwh_eur": 0.20546999999999999,
+      "price_per_kwh": 5.03298765,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T07:15:00Z",
+      "end_utc": "2026-12-12T07:30:00Z",
+      "start_local": "2026-12-12T08:15:00+01:00",
+      "end_local": "2026-12-12T08:30:00+01:00",
+      "price_per_mwh_eur": 210.03,
+      "price_per_kwh_eur": 0.21003,
+      "price_per_kwh": 5.14468485,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T07:30:00Z",
+      "end_utc": "2026-12-12T07:45:00Z",
+      "start_local": "2026-12-12T08:30:00+01:00",
+      "end_local": "2026-12-12T08:45:00+01:00",
+      "price_per_mwh_eur": 213.36,
+      "price_per_kwh_eur": 0.21336000000000002,
+      "price_per_kwh": 5.2262532,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T07:45:00Z",
+      "end_utc": "2026-12-12T08:00:00Z",
+      "start_local": "2026-12-12T08:45:00+01:00",
+      "end_local": "2026-12-12T09:00:00+01:00",
+      "price_per_mwh_eur": 215.45,
+      "price_per_kwh_eur": 0.21544999999999997,
+      "price_per_kwh": 5.277447749999999,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T08:00:00Z",
+      "end_utc": "2026-12-12T08:15:00Z",
+      "start_local": "2026-12-12T09:00:00+01:00",
+      "end_local": "2026-12-12T09:15:00+01:00",
+      "price_per_mwh_eur": 220.0,
+      "price_per_kwh_eur": 0.22,
+      "price_per_kwh": 5.3889000000000005,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T08:15:00Z",
+      "end_utc": "2026-12-12T08:30:00Z",
+      "start_local": "2026-12-12T09:15:00+01:00",
+      "end_local": "2026-12-12T09:30:00+01:00",
+      "price_per_mwh_eur": 214.91,
+      "price_per_kwh_eur": 0.21491,
+      "price_per_kwh": 5.26422045,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T08:30:00Z",
+      "end_utc": "2026-12-12T08:45:00Z",
+      "start_local": "2026-12-12T09:30:00+01:00",
+      "end_local": "2026-12-12T09:45:00+01:00",
+      "price_per_mwh_eur": 211.26,
+      "price_per_kwh_eur": 0.21126,
+      "price_per_kwh": 5.1748137000000005,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T08:45:00Z",
+      "end_utc": "2026-12-12T09:00:00Z",
+      "start_local": "2026-12-12T09:45:00+01:00",
+      "end_local": "2026-12-12T10:00:00+01:00",
+      "price_per_mwh_eur": 199.48,
+      "price_per_kwh_eur": 0.19948,
+      "price_per_kwh": 4.8862626,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T09:00:00Z",
+      "end_utc": "2026-12-12T09:15:00Z",
+      "start_local": "2026-12-12T10:00:00+01:00",
+      "end_local": "2026-12-12T10:15:00+01:00",
+      "price_per_mwh_eur": 210.48,
+      "price_per_kwh_eur": 0.21048,
+      "price_per_kwh": 5.1557076,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T09:15:00Z",
+      "end_utc": "2026-12-12T09:30:00Z",
+      "start_local": "2026-12-12T10:15:00+01:00",
+      "end_local": "2026-12-12T10:30:00+01:00",
+      "price_per_mwh_eur": 199.51,
+      "price_per_kwh_eur": 0.19951,
+      "price_per_kwh": 4.88699745,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T09:30:00Z",
+      "end_utc": "2026-12-12T09:45:00Z",
+      "start_local": "2026-12-12T10:30:00+01:00",
+      "end_local": "2026-12-12T10:45:00+01:00",
+      "price_per_mwh_eur": 196.72,
+      "price_per_kwh_eur": 0.19672,
+      "price_per_kwh": 4.8186564,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T09:45:00Z",
+      "end_utc": "2026-12-12T10:00:00Z",
+      "start_local": "2026-12-12T10:45:00+01:00",
+      "end_local": "2026-12-12T11:00:00+01:00",
+      "price_per_mwh_eur": 183.77,
+      "price_per_kwh_eur": 0.18377000000000002,
+      "price_per_kwh": 4.5014461500000005,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T10:00:00Z",
+      "end_utc": "2026-12-12T10:15:00Z",
+      "start_local": "2026-12-12T11:00:00+01:00",
+      "end_local": "2026-12-12T11:15:00+01:00",
+      "price_per_mwh_eur": 190.25,
+      "price_per_kwh_eur": 0.19025,
+      "price_per_kwh": 4.66017375,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T10:15:00Z",
+      "end_utc": "2026-12-12T10:30:00Z",
+      "start_local": "2026-12-12T11:15:00+01:00",
+      "end_local": "2026-12-12T11:30:00+01:00",
+      "price_per_mwh_eur": 186.94,
+      "price_per_kwh_eur": 0.18694,
+      "price_per_kwh": 4.5790953,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T10:30:00Z",
+      "end_utc": "2026-12-12T10:45:00Z",
+      "start_local": "2026-12-12T11:30:00+01:00",
+      "end_local": "2026-12-12T11:45:00+01:00",
+      "price_per_mwh_eur": 185.48,
+      "price_per_kwh_eur": 0.18547999999999998,
+      "price_per_kwh": 4.543332599999999,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T10:45:00Z",
+      "end_utc": "2026-12-12T11:00:00Z",
+      "start_local": "2026-12-12T11:45:00+01:00",
+      "end_local": "2026-12-12T12:00:00+01:00",
+      "price_per_mwh_eur": 177.36,
+      "price_per_kwh_eur": 0.17736000000000002,
+      "price_per_kwh": 4.344433200000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T11:00:00Z",
+      "end_utc": "2026-12-12T11:15:00Z",
+      "start_local": "2026-12-12T12:00:00+01:00",
+      "end_local": "2026-12-12T12:15:00+01:00",
+      "price_per_mwh_eur": 185.69,
+      "price_per_kwh_eur": 0.18569,
+      "price_per_kwh": 4.54847655,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T11:15:00Z",
+      "end_utc": "2026-12-12T11:30:00Z",
+      "start_local": "2026-12-12T12:15:00+01:00",
+      "end_local": "2026-12-12T12:30:00+01:00",
+      "price_per_mwh_eur": 182.98,
+      "price_per_kwh_eur": 0.18297999999999998,
+      "price_per_kwh": 4.4820950999999996,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T11:30:00Z",
+      "end_utc": "2026-12-12T11:45:00Z",
+      "start_local": "2026-12-12T12:30:00+01:00",
+      "end_local": "2026-12-12T12:45:00+01:00",
+      "price_per_mwh_eur": 182.28,
+      "price_per_kwh_eur": 0.18228,
+      "price_per_kwh": 4.4649486000000005,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T11:45:00Z",
+      "end_utc": "2026-12-12T12:00:00Z",
+      "start_local": "2026-12-12T12:45:00+01:00",
+      "end_local": "2026-12-12T13:00:00+01:00",
+      "price_per_mwh_eur": 177.25,
+      "price_per_kwh_eur": 0.17725,
+      "price_per_kwh": 4.34173875,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T12:00:00Z",
+      "end_utc": "2026-12-12T12:15:00Z",
+      "start_local": "2026-12-12T13:00:00+01:00",
+      "end_local": "2026-12-12T13:15:00+01:00",
+      "price_per_mwh_eur": 176.95,
+      "price_per_kwh_eur": 0.17695,
+      "price_per_kwh": 4.33439025,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T12:15:00Z",
+      "end_utc": "2026-12-12T12:30:00Z",
+      "start_local": "2026-12-12T13:15:00+01:00",
+      "end_local": "2026-12-12T13:30:00+01:00",
+      "price_per_mwh_eur": 177.1,
+      "price_per_kwh_eur": 0.1771,
+      "price_per_kwh": 4.338064500000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T12:30:00Z",
+      "end_utc": "2026-12-12T12:45:00Z",
+      "start_local": "2026-12-12T13:30:00+01:00",
+      "end_local": "2026-12-12T13:45:00+01:00",
+      "price_per_mwh_eur": 179.0,
+      "price_per_kwh_eur": 0.179,
+      "price_per_kwh": 4.384605,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T12:45:00Z",
+      "end_utc": "2026-12-12T13:00:00Z",
+      "start_local": "2026-12-12T13:45:00+01:00",
+      "end_local": "2026-12-12T14:00:00+01:00",
+      "price_per_mwh_eur": 176.92,
+      "price_per_kwh_eur": 0.17692,
+      "price_per_kwh": 4.3336554,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T13:00:00Z",
+      "end_utc": "2026-12-12T13:15:00Z",
+      "start_local": "2026-12-12T14:00:00+01:00",
+      "end_local": "2026-12-12T14:15:00+01:00",
+      "price_per_mwh_eur": 183.67,
+      "price_per_kwh_eur": 0.18367,
+      "price_per_kwh": 4.4989966500000005,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T13:15:00Z",
+      "end_utc": "2026-12-12T13:30:00Z",
+      "start_local": "2026-12-12T14:15:00+01:00",
+      "end_local": "2026-12-12T14:30:00+01:00",
+      "price_per_mwh_eur": 184.41,
+      "price_per_kwh_eur": 0.18441,
+      "price_per_kwh": 4.51712295,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T13:30:00Z",
+      "end_utc": "2026-12-12T13:45:00Z",
+      "start_local": "2026-12-12T14:30:00+01:00",
+      "end_local": "2026-12-12T14:45:00+01:00",
+      "price_per_mwh_eur": 202.07,
+      "price_per_kwh_eur": 0.20207,
+      "price_per_kwh": 4.94970465,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T13:45:00Z",
+      "end_utc": "2026-12-12T14:00:00Z",
+      "start_local": "2026-12-12T14:45:00+01:00",
+      "end_local": "2026-12-12T15:00:00+01:00",
+      "price_per_mwh_eur": 218.14,
+      "price_per_kwh_eur": 0.21813999999999997,
+      "price_per_kwh": 5.343339299999999,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T14:00:00Z",
+      "end_utc": "2026-12-12T14:15:00Z",
+      "start_local": "2026-12-12T15:00:00+01:00",
+      "end_local": "2026-12-12T15:15:00+01:00",
+      "price_per_mwh_eur": 196.44,
+      "price_per_kwh_eur": 0.19644,
+      "price_per_kwh": 4.8117978,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T14:15:00Z",
+      "end_utc": "2026-12-12T14:30:00Z",
+      "start_local": "2026-12-12T15:15:00+01:00",
+      "end_local": "2026-12-12T15:30:00+01:00",
+      "price_per_mwh_eur": 210.69,
+      "price_per_kwh_eur": 0.21069,
+      "price_per_kwh": 5.16085155,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T14:30:00Z",
+      "end_utc": "2026-12-12T14:45:00Z",
+      "start_local": "2026-12-12T15:30:00+01:00",
+      "end_local": "2026-12-12T15:45:00+01:00",
+      "price_per_mwh_eur": 233.94,
+      "price_per_kwh_eur": 0.23394,
+      "price_per_kwh": 5.7303603,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T14:45:00Z",
+      "end_utc": "2026-12-12T15:00:00Z",
+      "start_local": "2026-12-12T15:45:00+01:00",
+      "end_local": "2026-12-12T16:00:00+01:00",
+      "price_per_mwh_eur": 228.32,
+      "price_per_kwh_eur": 0.22832,
+      "price_per_kwh": 5.5926984,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T15:00:00Z",
+      "end_utc": "2026-12-12T15:15:00Z",
+      "start_local": "2026-12-12T16:00:00+01:00",
+      "end_local": "2026-12-12T16:15:00+01:00",
+      "price_per_mwh_eur": 207.19,
+      "price_per_kwh_eur": 0.20718999999999999,
+      "price_per_kwh": 5.07511905,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T15:15:00Z",
+      "end_utc": "2026-12-12T15:30:00Z",
+      "start_local": "2026-12-12T16:15:00+01:00",
+      "end_local": "2026-12-12T16:30:00+01:00",
+      "price_per_mwh_eur": 221.46,
+      "price_per_kwh_eur": 0.22146000000000002,
+      "price_per_kwh": 5.424662700000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T15:30:00Z",
+      "end_utc": "2026-12-12T15:45:00Z",
+      "start_local": "2026-12-12T16:30:00+01:00",
+      "end_local": "2026-12-12T16:45:00+01:00",
+      "price_per_mwh_eur": 223.63,
+      "price_per_kwh_eur": 0.22363,
+      "price_per_kwh": 5.47781685,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T15:45:00Z",
+      "end_utc": "2026-12-12T16:00:00Z",
+      "start_local": "2026-12-12T16:45:00+01:00",
+      "end_local": "2026-12-12T17:00:00+01:00",
+      "price_per_mwh_eur": 239.26,
+      "price_per_kwh_eur": 0.23926,
+      "price_per_kwh": 5.8606737,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T16:00:00Z",
+      "end_utc": "2026-12-12T16:15:00Z",
+      "start_local": "2026-12-12T17:00:00+01:00",
+      "end_local": "2026-12-12T17:15:00+01:00",
+      "price_per_mwh_eur": 221.56,
+      "price_per_kwh_eur": 0.22156,
+      "price_per_kwh": 5.427112200000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T16:15:00Z",
+      "end_utc": "2026-12-12T16:30:00Z",
+      "start_local": "2026-12-12T17:15:00+01:00",
+      "end_local": "2026-12-12T17:30:00+01:00",
+      "price_per_mwh_eur": 221.86,
+      "price_per_kwh_eur": 0.22186,
+      "price_per_kwh": 5.434460700000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T16:30:00Z",
+      "end_utc": "2026-12-12T16:45:00Z",
+      "start_local": "2026-12-12T17:30:00+01:00",
+      "end_local": "2026-12-12T17:45:00+01:00",
+      "price_per_mwh_eur": 228.11,
+      "price_per_kwh_eur": 0.22811,
+      "price_per_kwh": 5.587554450000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T16:45:00Z",
+      "end_utc": "2026-12-12T17:00:00Z",
+      "start_local": "2026-12-12T17:45:00+01:00",
+      "end_local": "2026-12-12T18:00:00+01:00",
+      "price_per_mwh_eur": 234.72,
+      "price_per_kwh_eur": 0.23472,
+      "price_per_kwh": 5.7494664,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T17:00:00Z",
+      "end_utc": "2026-12-12T17:15:00Z",
+      "start_local": "2026-12-12T18:00:00+01:00",
+      "end_local": "2026-12-12T18:15:00+01:00",
+      "price_per_mwh_eur": 225.47,
+      "price_per_kwh_eur": 0.22547,
+      "price_per_kwh": 5.52288765,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T17:15:00Z",
+      "end_utc": "2026-12-12T17:30:00Z",
+      "start_local": "2026-12-12T18:15:00+01:00",
+      "end_local": "2026-12-12T18:30:00+01:00",
+      "price_per_mwh_eur": 225.82,
+      "price_per_kwh_eur": 0.22582,
+      "price_per_kwh": 5.5314609,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T17:30:00Z",
+      "end_utc": "2026-12-12T17:45:00Z",
+      "start_local": "2026-12-12T18:30:00+01:00",
+      "end_local": "2026-12-12T18:45:00+01:00",
+      "price_per_mwh_eur": 222.33,
+      "price_per_kwh_eur": 0.22233,
+      "price_per_kwh": 5.44597335,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T17:45:00Z",
+      "end_utc": "2026-12-12T18:00:00Z",
+      "start_local": "2026-12-12T18:45:00+01:00",
+      "end_local": "2026-12-12T19:00:00+01:00",
+      "price_per_mwh_eur": 220.79,
+      "price_per_kwh_eur": 0.22079,
+      "price_per_kwh": 5.40825105,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T18:00:00Z",
+      "end_utc": "2026-12-12T18:15:00Z",
+      "start_local": "2026-12-12T19:00:00+01:00",
+      "end_local": "2026-12-12T19:15:00+01:00",
+      "price_per_mwh_eur": 223.07,
+      "price_per_kwh_eur": 0.22307,
+      "price_per_kwh": 5.46409965,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T18:15:00Z",
+      "end_utc": "2026-12-12T18:30:00Z",
+      "start_local": "2026-12-12T19:15:00+01:00",
+      "end_local": "2026-12-12T19:30:00+01:00",
+      "price_per_mwh_eur": 216.8,
+      "price_per_kwh_eur": 0.21680000000000002,
+      "price_per_kwh": 5.310516000000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T18:30:00Z",
+      "end_utc": "2026-12-12T18:45:00Z",
+      "start_local": "2026-12-12T19:30:00+01:00",
+      "end_local": "2026-12-12T19:45:00+01:00",
+      "price_per_mwh_eur": 230.73,
+      "price_per_kwh_eur": 0.23073,
+      "price_per_kwh": 5.65173135,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T18:45:00Z",
+      "end_utc": "2026-12-12T19:00:00Z",
+      "start_local": "2026-12-12T19:45:00+01:00",
+      "end_local": "2026-12-12T20:00:00+01:00",
+      "price_per_mwh_eur": 218.07,
+      "price_per_kwh_eur": 0.21806999999999999,
+      "price_per_kwh": 5.34162465,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T19:00:00Z",
+      "end_utc": "2026-12-12T19:15:00Z",
+      "start_local": "2026-12-12T20:00:00+01:00",
+      "end_local": "2026-12-12T20:15:00+01:00",
+      "price_per_mwh_eur": 239.66,
+      "price_per_kwh_eur": 0.23965999999999998,
+      "price_per_kwh": 5.8704716999999995,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T19:15:00Z",
+      "end_utc": "2026-12-12T19:30:00Z",
+      "start_local": "2026-12-12T20:15:00+01:00",
+      "end_local": "2026-12-12T20:30:00+01:00",
+      "price_per_mwh_eur": 227.89,
+      "price_per_kwh_eur": 0.22788999999999998,
+      "price_per_kwh": 5.58216555,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T19:30:00Z",
+      "end_utc": "2026-12-12T19:45:00Z",
+      "start_local": "2026-12-12T20:30:00+01:00",
+      "end_local": "2026-12-12T20:45:00+01:00",
+      "price_per_mwh_eur": 215.82,
+      "price_per_kwh_eur": 0.21581999999999998,
+      "price_per_kwh": 5.2865109,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T19:45:00Z",
+      "end_utc": "2026-12-12T20:00:00Z",
+      "start_local": "2026-12-12T20:45:00+01:00",
+      "end_local": "2026-12-12T21:00:00+01:00",
+      "price_per_mwh_eur": 211.18,
+      "price_per_kwh_eur": 0.21118,
+      "price_per_kwh": 5.1728541,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T20:00:00Z",
+      "end_utc": "2026-12-12T20:15:00Z",
+      "start_local": "2026-12-12T21:00:00+01:00",
+      "end_local": "2026-12-12T21:15:00+01:00",
+      "price_per_mwh_eur": 229.91,
+      "price_per_kwh_eur": 0.22991,
+      "price_per_kwh": 5.631645450000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T20:15:00Z",
+      "end_utc": "2026-12-12T20:30:00Z",
+      "start_local": "2026-12-12T21:15:00+01:00",
+      "end_local": "2026-12-12T21:30:00+01:00",
+      "price_per_mwh_eur": 212.97,
+      "price_per_kwh_eur": 0.21297,
+      "price_per_kwh": 5.21670015,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T20:30:00Z",
+      "end_utc": "2026-12-12T20:45:00Z",
+      "start_local": "2026-12-12T21:30:00+01:00",
+      "end_local": "2026-12-12T21:45:00+01:00",
+      "price_per_mwh_eur": 209.2,
+      "price_per_kwh_eur": 0.2092,
+      "price_per_kwh": 5.124354,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T20:45:00Z",
+      "end_utc": "2026-12-12T21:00:00Z",
+      "start_local": "2026-12-12T21:45:00+01:00",
+      "end_local": "2026-12-12T22:00:00+01:00",
+      "price_per_mwh_eur": 193.13,
+      "price_per_kwh_eur": 0.19313,
+      "price_per_kwh": 4.73071935,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T21:00:00Z",
+      "end_utc": "2026-12-12T21:15:00Z",
+      "start_local": "2026-12-12T22:00:00+01:00",
+      "end_local": "2026-12-12T22:15:00+01:00",
+      "price_per_mwh_eur": 208.65,
+      "price_per_kwh_eur": 0.20865,
+      "price_per_kwh": 5.11088175,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T21:15:00Z",
+      "end_utc": "2026-12-12T21:30:00Z",
+      "start_local": "2026-12-12T22:15:00+01:00",
+      "end_local": "2026-12-12T22:30:00+01:00",
+      "price_per_mwh_eur": 201.14,
+      "price_per_kwh_eur": 0.20113999999999999,
+      "price_per_kwh": 4.9269243,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T21:30:00Z",
+      "end_utc": "2026-12-12T21:45:00Z",
+      "start_local": "2026-12-12T22:30:00+01:00",
+      "end_local": "2026-12-12T22:45:00+01:00",
+      "price_per_mwh_eur": 197.52,
+      "price_per_kwh_eur": 0.19752,
+      "price_per_kwh": 4.8382524,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T21:45:00Z",
+      "end_utc": "2026-12-12T22:00:00Z",
+      "start_local": "2026-12-12T22:45:00+01:00",
+      "end_local": "2026-12-12T23:00:00+01:00",
+      "price_per_mwh_eur": 185.9,
+      "price_per_kwh_eur": 0.1859,
+      "price_per_kwh": 4.5536205,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T22:00:00Z",
+      "end_utc": "2026-12-12T22:15:00Z",
+      "start_local": "2026-12-12T23:00:00+01:00",
+      "end_local": "2026-12-12T23:15:00+01:00",
+      "price_per_mwh_eur": 197.5,
+      "price_per_kwh_eur": 0.1975,
+      "price_per_kwh": 4.8377625,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T22:15:00Z",
+      "end_utc": "2026-12-12T22:30:00Z",
+      "start_local": "2026-12-12T23:15:00+01:00",
+      "end_local": "2026-12-12T23:30:00+01:00",
+      "price_per_mwh_eur": 190.49,
+      "price_per_kwh_eur": 0.19049000000000002,
+      "price_per_kwh": 4.666052550000001,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T22:30:00Z",
+      "end_utc": "2026-12-12T22:45:00Z",
+      "start_local": "2026-12-12T23:30:00+01:00",
+      "end_local": "2026-12-12T23:45:00+01:00",
+      "price_per_mwh_eur": 186.72,
+      "price_per_kwh_eur": 0.18672,
+      "price_per_kwh": 4.5737064,
+      "currency": "CZK"
+    },
+    {
+      "start_utc": "2026-12-12T22:45:00Z",
+      "end_utc": "2026-12-12T23:00:00Z",
+      "start_local": "2026-12-12T23:45:00+01:00",
+      "end_local": "2026-12-13T00:00:00+01:00",
+      "price_per_mwh_eur": 166.65,
+      "price_per_kwh_eur": 0.16665,
+      "price_per_kwh": 4.08209175,
       "currency": "CZK"
     }
   ],
@@ -1944,973 +1944,13 @@
       "eic_code": "10YCZ-CEPS-----N",
       "prices": [
         {
-          "start_utc": "2026-12-09T23:00:00Z",
-          "end_utc": "2026-12-09T23:15:00Z",
-          "start_local": "2026-12-10T00:00:00+01:00",
-          "end_local": "2026-12-10T00:15:00+01:00",
-          "price_per_mwh_eur": 188.0,
-          "price_per_kwh_eur": 0.188,
-          "price_per_kwh": 4.601112,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-09T23:15:00Z",
-          "end_utc": "2026-12-09T23:30:00Z",
-          "start_local": "2026-12-10T00:15:00+01:00",
-          "end_local": "2026-12-10T00:30:00+01:00",
-          "price_per_mwh_eur": 188.14,
-          "price_per_kwh_eur": 0.18813999999999997,
-          "price_per_kwh": 4.604538359999999,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-09T23:30:00Z",
-          "end_utc": "2026-12-09T23:45:00Z",
-          "start_local": "2026-12-10T00:30:00+01:00",
-          "end_local": "2026-12-10T00:45:00+01:00",
-          "price_per_mwh_eur": 183.03,
-          "price_per_kwh_eur": 0.18303,
-          "price_per_kwh": 4.47947622,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-09T23:45:00Z",
-          "end_utc": "2026-12-10T00:00:00Z",
-          "start_local": "2026-12-10T00:45:00+01:00",
-          "end_local": "2026-12-10T01:00:00+01:00",
-          "price_per_mwh_eur": 173.94,
-          "price_per_kwh_eur": 0.17394,
-          "price_per_kwh": 4.25700756,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T00:00:00Z",
-          "end_utc": "2026-12-10T00:15:00Z",
-          "start_local": "2026-12-10T01:00:00+01:00",
-          "end_local": "2026-12-10T01:15:00+01:00",
-          "price_per_mwh_eur": 212.84,
-          "price_per_kwh_eur": 0.21284,
-          "price_per_kwh": 5.20904616,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T00:15:00Z",
-          "end_utc": "2026-12-10T00:30:00Z",
-          "start_local": "2026-12-10T01:15:00+01:00",
-          "end_local": "2026-12-10T01:30:00+01:00",
-          "price_per_mwh_eur": 182.38,
-          "price_per_kwh_eur": 0.18238,
-          "price_per_kwh": 4.46356812,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T00:30:00Z",
-          "end_utc": "2026-12-10T00:45:00Z",
-          "start_local": "2026-12-10T01:30:00+01:00",
-          "end_local": "2026-12-10T01:45:00+01:00",
-          "price_per_mwh_eur": 171.06,
-          "price_per_kwh_eur": 0.17106,
-          "price_per_kwh": 4.18652244,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T00:45:00Z",
-          "end_utc": "2026-12-10T01:00:00Z",
-          "start_local": "2026-12-10T01:45:00+01:00",
-          "end_local": "2026-12-10T02:00:00+01:00",
-          "price_per_mwh_eur": 159.4,
-          "price_per_kwh_eur": 0.15940000000000001,
-          "price_per_kwh": 3.9011556000000005,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T01:00:00Z",
-          "end_utc": "2026-12-10T01:15:00Z",
-          "start_local": "2026-12-10T02:00:00+01:00",
-          "end_local": "2026-12-10T02:15:00+01:00",
-          "price_per_mwh_eur": 188.91,
-          "price_per_kwh_eur": 0.18891,
-          "price_per_kwh": 4.62338334,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T01:15:00Z",
-          "end_utc": "2026-12-10T01:30:00Z",
-          "start_local": "2026-12-10T02:15:00+01:00",
-          "end_local": "2026-12-10T02:30:00+01:00",
-          "price_per_mwh_eur": 181.12,
-          "price_per_kwh_eur": 0.18112,
-          "price_per_kwh": 4.43273088,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T01:30:00Z",
-          "end_utc": "2026-12-10T01:45:00Z",
-          "start_local": "2026-12-10T02:30:00+01:00",
-          "end_local": "2026-12-10T02:45:00+01:00",
-          "price_per_mwh_eur": 175.2,
-          "price_per_kwh_eur": 0.1752,
-          "price_per_kwh": 4.2878448,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T01:45:00Z",
-          "end_utc": "2026-12-10T02:00:00Z",
-          "start_local": "2026-12-10T02:45:00+01:00",
-          "end_local": "2026-12-10T03:00:00+01:00",
-          "price_per_mwh_eur": 172.95,
-          "price_per_kwh_eur": 0.17295,
-          "price_per_kwh": 4.2327783,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T02:00:00Z",
-          "end_utc": "2026-12-10T02:15:00Z",
-          "start_local": "2026-12-10T03:00:00+01:00",
-          "end_local": "2026-12-10T03:15:00+01:00",
-          "price_per_mwh_eur": 198.62,
-          "price_per_kwh_eur": 0.19862,
-          "price_per_kwh": 4.86102588,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T02:15:00Z",
-          "end_utc": "2026-12-10T02:30:00Z",
-          "start_local": "2026-12-10T03:15:00+01:00",
-          "end_local": "2026-12-10T03:30:00+01:00",
-          "price_per_mwh_eur": 182.43,
-          "price_per_kwh_eur": 0.18243,
-          "price_per_kwh": 4.46479182,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T02:30:00Z",
-          "end_utc": "2026-12-10T02:45:00Z",
-          "start_local": "2026-12-10T03:30:00+01:00",
-          "end_local": "2026-12-10T03:45:00+01:00",
-          "price_per_mwh_eur": 157.17,
-          "price_per_kwh_eur": 0.15716999999999998,
-          "price_per_kwh": 3.8465785799999996,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T02:45:00Z",
-          "end_utc": "2026-12-10T03:00:00Z",
-          "start_local": "2026-12-10T03:45:00+01:00",
-          "end_local": "2026-12-10T04:00:00+01:00",
-          "price_per_mwh_eur": 147.74,
-          "price_per_kwh_eur": 0.14774,
-          "price_per_kwh": 3.6157887600000005,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T03:00:00Z",
-          "end_utc": "2026-12-10T03:15:00Z",
-          "start_local": "2026-12-10T04:00:00+01:00",
-          "end_local": "2026-12-10T04:15:00+01:00",
-          "price_per_mwh_eur": 149.4,
-          "price_per_kwh_eur": 0.1494,
-          "price_per_kwh": 3.6564156000000003,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T03:15:00Z",
-          "end_utc": "2026-12-10T03:30:00Z",
-          "start_local": "2026-12-10T04:15:00+01:00",
-          "end_local": "2026-12-10T04:30:00+01:00",
-          "price_per_mwh_eur": 138.54,
-          "price_per_kwh_eur": 0.13854,
-          "price_per_kwh": 3.3906279599999998,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T03:30:00Z",
-          "end_utc": "2026-12-10T03:45:00Z",
-          "start_local": "2026-12-10T04:30:00+01:00",
-          "end_local": "2026-12-10T04:45:00+01:00",
-          "price_per_mwh_eur": 159.23,
-          "price_per_kwh_eur": 0.15922999999999998,
-          "price_per_kwh": 3.8969950199999994,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T03:45:00Z",
-          "end_utc": "2026-12-10T04:00:00Z",
-          "start_local": "2026-12-10T04:45:00+01:00",
-          "end_local": "2026-12-10T05:00:00+01:00",
-          "price_per_mwh_eur": 164.95,
-          "price_per_kwh_eur": 0.16494999999999999,
-          "price_per_kwh": 4.0369863,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T04:00:00Z",
-          "end_utc": "2026-12-10T04:15:00Z",
-          "start_local": "2026-12-10T05:00:00+01:00",
-          "end_local": "2026-12-10T05:15:00+01:00",
-          "price_per_mwh_eur": 170.24,
-          "price_per_kwh_eur": 0.17024,
-          "price_per_kwh": 4.1664537600000005,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T04:15:00Z",
-          "end_utc": "2026-12-10T04:30:00Z",
-          "start_local": "2026-12-10T05:15:00+01:00",
-          "end_local": "2026-12-10T05:30:00+01:00",
-          "price_per_mwh_eur": 185.51,
-          "price_per_kwh_eur": 0.18550999999999998,
-          "price_per_kwh": 4.54017174,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T04:30:00Z",
-          "end_utc": "2026-12-10T04:45:00Z",
-          "start_local": "2026-12-10T05:30:00+01:00",
-          "end_local": "2026-12-10T05:45:00+01:00",
-          "price_per_mwh_eur": 187.05,
-          "price_per_kwh_eur": 0.18705000000000002,
-          "price_per_kwh": 4.577861700000001,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T04:45:00Z",
-          "end_utc": "2026-12-10T05:00:00Z",
-          "start_local": "2026-12-10T05:45:00+01:00",
-          "end_local": "2026-12-10T06:00:00+01:00",
-          "price_per_mwh_eur": 196.86,
-          "price_per_kwh_eur": 0.19686,
-          "price_per_kwh": 4.81795164,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T05:00:00Z",
-          "end_utc": "2026-12-10T05:15:00Z",
-          "start_local": "2026-12-10T06:00:00+01:00",
-          "end_local": "2026-12-10T06:15:00+01:00",
-          "price_per_mwh_eur": 185.76,
-          "price_per_kwh_eur": 0.18575999999999998,
-          "price_per_kwh": 4.546290239999999,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T05:15:00Z",
-          "end_utc": "2026-12-10T05:30:00Z",
-          "start_local": "2026-12-10T06:15:00+01:00",
-          "end_local": "2026-12-10T06:30:00+01:00",
-          "price_per_mwh_eur": 196.06,
-          "price_per_kwh_eur": 0.19606,
-          "price_per_kwh": 4.7983724400000005,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T05:30:00Z",
-          "end_utc": "2026-12-10T05:45:00Z",
-          "start_local": "2026-12-10T06:30:00+01:00",
-          "end_local": "2026-12-10T06:45:00+01:00",
-          "price_per_mwh_eur": 213.58,
-          "price_per_kwh_eur": 0.21358000000000002,
-          "price_per_kwh": 5.2271569200000005,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T05:45:00Z",
-          "end_utc": "2026-12-10T06:00:00Z",
-          "start_local": "2026-12-10T06:45:00+01:00",
-          "end_local": "2026-12-10T07:00:00+01:00",
-          "price_per_mwh_eur": 210.6,
-          "price_per_kwh_eur": 0.21059999999999998,
-          "price_per_kwh": 5.1542243999999995,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T06:00:00Z",
-          "end_utc": "2026-12-10T06:15:00Z",
-          "start_local": "2026-12-10T07:00:00+01:00",
-          "end_local": "2026-12-10T07:15:00+01:00",
-          "price_per_mwh_eur": 262.33,
-          "price_per_kwh_eur": 0.26233,
-          "price_per_kwh": 6.4202644200000005,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T06:15:00Z",
-          "end_utc": "2026-12-10T06:30:00Z",
-          "start_local": "2026-12-10T07:15:00+01:00",
-          "end_local": "2026-12-10T07:30:00+01:00",
-          "price_per_mwh_eur": 271.98,
-          "price_per_kwh_eur": 0.27198,
-          "price_per_kwh": 6.65643852,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T06:30:00Z",
-          "end_utc": "2026-12-10T06:45:00Z",
-          "start_local": "2026-12-10T07:30:00+01:00",
-          "end_local": "2026-12-10T07:45:00+01:00",
-          "price_per_mwh_eur": 276.37,
-          "price_per_kwh_eur": 0.27637,
-          "price_per_kwh": 6.7638793800000006,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T06:45:00Z",
-          "end_utc": "2026-12-10T07:00:00Z",
-          "start_local": "2026-12-10T07:45:00+01:00",
-          "end_local": "2026-12-10T08:00:00+01:00",
-          "price_per_mwh_eur": 274.38,
-          "price_per_kwh_eur": 0.27438,
-          "price_per_kwh": 6.715176120000001,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T07:00:00Z",
-          "end_utc": "2026-12-10T07:15:00Z",
-          "start_local": "2026-12-10T08:00:00+01:00",
-          "end_local": "2026-12-10T08:15:00+01:00",
-          "price_per_mwh_eur": 297.54,
-          "price_per_kwh_eur": 0.29754,
-          "price_per_kwh": 7.28199396,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T07:15:00Z",
-          "end_utc": "2026-12-10T07:30:00Z",
-          "start_local": "2026-12-10T08:15:00+01:00",
-          "end_local": "2026-12-10T08:30:00+01:00",
-          "price_per_mwh_eur": 307.95,
-          "price_per_kwh_eur": 0.30795,
-          "price_per_kwh": 7.5367683,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T07:30:00Z",
-          "end_utc": "2026-12-10T07:45:00Z",
-          "start_local": "2026-12-10T08:30:00+01:00",
-          "end_local": "2026-12-10T08:45:00+01:00",
-          "price_per_mwh_eur": 314.64,
-          "price_per_kwh_eur": 0.31464,
-          "price_per_kwh": 7.700499359999999,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T07:45:00Z",
-          "end_utc": "2026-12-10T08:00:00Z",
-          "start_local": "2026-12-10T08:45:00+01:00",
-          "end_local": "2026-12-10T09:00:00+01:00",
-          "price_per_mwh_eur": 319.43,
-          "price_per_kwh_eur": 0.31943,
-          "price_per_kwh": 7.81772982,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T08:00:00Z",
-          "end_utc": "2026-12-10T08:15:00Z",
-          "start_local": "2026-12-10T09:00:00+01:00",
-          "end_local": "2026-12-10T09:15:00+01:00",
-          "price_per_mwh_eur": 319.05,
-          "price_per_kwh_eur": 0.31905,
-          "price_per_kwh": 7.8084297000000005,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T08:15:00Z",
-          "end_utc": "2026-12-10T08:30:00Z",
-          "start_local": "2026-12-10T09:15:00+01:00",
-          "end_local": "2026-12-10T09:30:00+01:00",
-          "price_per_mwh_eur": 322.6,
-          "price_per_kwh_eur": 0.3226,
-          "price_per_kwh": 7.8953124,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T08:30:00Z",
-          "end_utc": "2026-12-10T08:45:00Z",
-          "start_local": "2026-12-10T09:30:00+01:00",
-          "end_local": "2026-12-10T09:45:00+01:00",
-          "price_per_mwh_eur": 315.21,
-          "price_per_kwh_eur": 0.31521,
-          "price_per_kwh": 7.7144495399999995,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T08:45:00Z",
-          "end_utc": "2026-12-10T09:00:00Z",
-          "start_local": "2026-12-10T09:45:00+01:00",
-          "end_local": "2026-12-10T10:00:00+01:00",
-          "price_per_mwh_eur": 309.38,
-          "price_per_kwh_eur": 0.30938,
-          "price_per_kwh": 7.5717661199999995,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T09:00:00Z",
-          "end_utc": "2026-12-10T09:15:00Z",
-          "start_local": "2026-12-10T10:00:00+01:00",
-          "end_local": "2026-12-10T10:15:00+01:00",
-          "price_per_mwh_eur": 312.85,
-          "price_per_kwh_eur": 0.31285,
-          "price_per_kwh": 7.6566909,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T09:15:00Z",
-          "end_utc": "2026-12-10T09:30:00Z",
-          "start_local": "2026-12-10T10:15:00+01:00",
-          "end_local": "2026-12-10T10:30:00+01:00",
-          "price_per_mwh_eur": 303.17,
-          "price_per_kwh_eur": 0.30317,
-          "price_per_kwh": 7.41978258,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T09:30:00Z",
-          "end_utc": "2026-12-10T09:45:00Z",
-          "start_local": "2026-12-10T10:30:00+01:00",
-          "end_local": "2026-12-10T10:45:00+01:00",
-          "price_per_mwh_eur": 306.61,
-          "price_per_kwh_eur": 0.30661,
-          "price_per_kwh": 7.50397314,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T09:45:00Z",
-          "end_utc": "2026-12-10T10:00:00Z",
-          "start_local": "2026-12-10T10:45:00+01:00",
-          "end_local": "2026-12-10T11:00:00+01:00",
-          "price_per_mwh_eur": 296.18,
-          "price_per_kwh_eur": 0.29618,
-          "price_per_kwh": 7.24870932,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T10:00:00Z",
-          "end_utc": "2026-12-10T10:15:00Z",
-          "start_local": "2026-12-10T11:00:00+01:00",
-          "end_local": "2026-12-10T11:15:00+01:00",
-          "price_per_mwh_eur": 294.61,
-          "price_per_kwh_eur": 0.29461000000000004,
-          "price_per_kwh": 7.210285140000001,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T10:15:00Z",
-          "end_utc": "2026-12-10T10:30:00Z",
-          "start_local": "2026-12-10T11:15:00+01:00",
-          "end_local": "2026-12-10T11:30:00+01:00",
-          "price_per_mwh_eur": 296.37,
-          "price_per_kwh_eur": 0.29637,
-          "price_per_kwh": 7.253359380000001,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T10:30:00Z",
-          "end_utc": "2026-12-10T10:45:00Z",
-          "start_local": "2026-12-10T11:30:00+01:00",
-          "end_local": "2026-12-10T11:45:00+01:00",
-          "price_per_mwh_eur": 295.94,
-          "price_per_kwh_eur": 0.29594,
-          "price_per_kwh": 7.24283556,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T10:45:00Z",
-          "end_utc": "2026-12-10T11:00:00Z",
-          "start_local": "2026-12-10T11:45:00+01:00",
-          "end_local": "2026-12-10T12:00:00+01:00",
-          "price_per_mwh_eur": 298.68,
-          "price_per_kwh_eur": 0.29868,
-          "price_per_kwh": 7.30989432,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T11:00:00Z",
-          "end_utc": "2026-12-10T11:15:00Z",
-          "start_local": "2026-12-10T12:00:00+01:00",
-          "end_local": "2026-12-10T12:15:00+01:00",
-          "price_per_mwh_eur": 295.34,
-          "price_per_kwh_eur": 0.29534,
-          "price_per_kwh": 7.2281511599999995,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T11:15:00Z",
-          "end_utc": "2026-12-10T11:30:00Z",
-          "start_local": "2026-12-10T12:15:00+01:00",
-          "end_local": "2026-12-10T12:30:00+01:00",
-          "price_per_mwh_eur": 289.5,
-          "price_per_kwh_eur": 0.2895,
-          "price_per_kwh": 7.085222999999999,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T11:30:00Z",
-          "end_utc": "2026-12-10T11:45:00Z",
-          "start_local": "2026-12-10T12:30:00+01:00",
-          "end_local": "2026-12-10T12:45:00+01:00",
-          "price_per_mwh_eur": 304.01,
-          "price_per_kwh_eur": 0.30401,
-          "price_per_kwh": 7.44034074,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T11:45:00Z",
-          "end_utc": "2026-12-10T12:00:00Z",
-          "start_local": "2026-12-10T12:45:00+01:00",
-          "end_local": "2026-12-10T13:00:00+01:00",
-          "price_per_mwh_eur": 311.21,
-          "price_per_kwh_eur": 0.31121,
-          "price_per_kwh": 7.61655354,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T12:00:00Z",
-          "end_utc": "2026-12-10T12:15:00Z",
-          "start_local": "2026-12-10T13:00:00+01:00",
-          "end_local": "2026-12-10T13:15:00+01:00",
-          "price_per_mwh_eur": 330.0,
-          "price_per_kwh_eur": 0.33,
-          "price_per_kwh": 8.07642,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T12:15:00Z",
-          "end_utc": "2026-12-10T12:30:00Z",
-          "start_local": "2026-12-10T13:15:00+01:00",
-          "end_local": "2026-12-10T13:30:00+01:00",
-          "price_per_mwh_eur": 319.32,
-          "price_per_kwh_eur": 0.31932,
-          "price_per_kwh": 7.81503768,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T12:30:00Z",
-          "end_utc": "2026-12-10T12:45:00Z",
-          "start_local": "2026-12-10T13:30:00+01:00",
-          "end_local": "2026-12-10T13:45:00+01:00",
-          "price_per_mwh_eur": 340.0,
-          "price_per_kwh_eur": 0.34,
-          "price_per_kwh": 8.32116,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T12:45:00Z",
-          "end_utc": "2026-12-10T13:00:00Z",
-          "start_local": "2026-12-10T13:45:00+01:00",
-          "end_local": "2026-12-10T14:00:00+01:00",
-          "price_per_mwh_eur": 299.78,
-          "price_per_kwh_eur": 0.29978,
-          "price_per_kwh": 7.33681572,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T13:00:00Z",
-          "end_utc": "2026-12-10T13:15:00Z",
-          "start_local": "2026-12-10T14:00:00+01:00",
-          "end_local": "2026-12-10T14:15:00+01:00",
-          "price_per_mwh_eur": 310.23,
-          "price_per_kwh_eur": 0.31023,
-          "price_per_kwh": 7.59256902,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T13:15:00Z",
-          "end_utc": "2026-12-10T13:30:00Z",
-          "start_local": "2026-12-10T14:15:00+01:00",
-          "end_local": "2026-12-10T14:30:00+01:00",
-          "price_per_mwh_eur": 324.09,
-          "price_per_kwh_eur": 0.32409,
-          "price_per_kwh": 7.93177866,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T13:30:00Z",
-          "end_utc": "2026-12-10T13:45:00Z",
-          "start_local": "2026-12-10T14:30:00+01:00",
-          "end_local": "2026-12-10T14:45:00+01:00",
-          "price_per_mwh_eur": 330.04,
-          "price_per_kwh_eur": 0.33004,
-          "price_per_kwh": 8.07739896,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T13:45:00Z",
-          "end_utc": "2026-12-10T14:00:00Z",
-          "start_local": "2026-12-10T14:45:00+01:00",
-          "end_local": "2026-12-10T15:00:00+01:00",
-          "price_per_mwh_eur": 352.21,
-          "price_per_kwh_eur": 0.35220999999999997,
-          "price_per_kwh": 8.619987539999999,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T14:00:00Z",
-          "end_utc": "2026-12-10T14:15:00Z",
-          "start_local": "2026-12-10T15:00:00+01:00",
-          "end_local": "2026-12-10T15:15:00+01:00",
-          "price_per_mwh_eur": 287.84,
-          "price_per_kwh_eur": 0.28784,
-          "price_per_kwh": 7.044596159999999,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T14:15:00Z",
-          "end_utc": "2026-12-10T14:30:00Z",
-          "start_local": "2026-12-10T15:15:00+01:00",
-          "end_local": "2026-12-10T15:30:00+01:00",
-          "price_per_mwh_eur": 271.14,
-          "price_per_kwh_eur": 0.27114,
-          "price_per_kwh": 6.63588036,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T14:30:00Z",
-          "end_utc": "2026-12-10T14:45:00Z",
-          "start_local": "2026-12-10T15:30:00+01:00",
-          "end_local": "2026-12-10T15:45:00+01:00",
-          "price_per_mwh_eur": 276.46,
-          "price_per_kwh_eur": 0.27646,
-          "price_per_kwh": 6.76608204,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T14:45:00Z",
-          "end_utc": "2026-12-10T15:00:00Z",
-          "start_local": "2026-12-10T15:45:00+01:00",
-          "end_local": "2026-12-10T16:00:00+01:00",
-          "price_per_mwh_eur": 296.72,
-          "price_per_kwh_eur": 0.29672000000000004,
-          "price_per_kwh": 7.261925280000001,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T15:00:00Z",
-          "end_utc": "2026-12-10T15:15:00Z",
-          "start_local": "2026-12-10T16:00:00+01:00",
-          "end_local": "2026-12-10T16:15:00+01:00",
-          "price_per_mwh_eur": 274.22,
-          "price_per_kwh_eur": 0.27422,
-          "price_per_kwh": 6.71126028,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T15:15:00Z",
-          "end_utc": "2026-12-10T15:30:00Z",
-          "start_local": "2026-12-10T16:15:00+01:00",
-          "end_local": "2026-12-10T16:30:00+01:00",
-          "price_per_mwh_eur": 317.35,
-          "price_per_kwh_eur": 0.31735,
-          "price_per_kwh": 7.7668239,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T15:30:00Z",
-          "end_utc": "2026-12-10T15:45:00Z",
-          "start_local": "2026-12-10T16:30:00+01:00",
-          "end_local": "2026-12-10T16:45:00+01:00",
-          "price_per_mwh_eur": 353.1,
-          "price_per_kwh_eur": 0.3531,
-          "price_per_kwh": 8.641769400000001,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T15:45:00Z",
-          "end_utc": "2026-12-10T16:00:00Z",
-          "start_local": "2026-12-10T16:45:00+01:00",
-          "end_local": "2026-12-10T17:00:00+01:00",
-          "price_per_mwh_eur": 335.32,
-          "price_per_kwh_eur": 0.33532,
-          "price_per_kwh": 8.20662168,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T16:00:00Z",
-          "end_utc": "2026-12-10T16:15:00Z",
-          "start_local": "2026-12-10T17:00:00+01:00",
-          "end_local": "2026-12-10T17:15:00+01:00",
-          "price_per_mwh_eur": 309.34,
-          "price_per_kwh_eur": 0.30933999999999995,
-          "price_per_kwh": 7.570787159999999,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T16:15:00Z",
-          "end_utc": "2026-12-10T16:30:00Z",
-          "start_local": "2026-12-10T17:15:00+01:00",
-          "end_local": "2026-12-10T17:30:00+01:00",
-          "price_per_mwh_eur": 321.76,
-          "price_per_kwh_eur": 0.32176,
-          "price_per_kwh": 7.87475424,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T16:30:00Z",
-          "end_utc": "2026-12-10T16:45:00Z",
-          "start_local": "2026-12-10T17:30:00+01:00",
-          "end_local": "2026-12-10T17:45:00+01:00",
-          "price_per_mwh_eur": 319.88,
-          "price_per_kwh_eur": 0.31988,
-          "price_per_kwh": 7.82874312,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T16:45:00Z",
-          "end_utc": "2026-12-10T17:00:00Z",
-          "start_local": "2026-12-10T17:45:00+01:00",
-          "end_local": "2026-12-10T18:00:00+01:00",
-          "price_per_mwh_eur": 329.02,
-          "price_per_kwh_eur": 0.32902,
-          "price_per_kwh": 8.05243548,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T17:00:00Z",
-          "end_utc": "2026-12-10T17:15:00Z",
-          "start_local": "2026-12-10T18:00:00+01:00",
-          "end_local": "2026-12-10T18:15:00+01:00",
-          "price_per_mwh_eur": 268.05,
-          "price_per_kwh_eur": 0.26805,
-          "price_per_kwh": 6.5602557,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T17:15:00Z",
-          "end_utc": "2026-12-10T17:30:00Z",
-          "start_local": "2026-12-10T18:15:00+01:00",
-          "end_local": "2026-12-10T18:30:00+01:00",
-          "price_per_mwh_eur": 265.74,
-          "price_per_kwh_eur": 0.26574000000000003,
-          "price_per_kwh": 6.503720760000001,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T17:30:00Z",
-          "end_utc": "2026-12-10T17:45:00Z",
-          "start_local": "2026-12-10T18:30:00+01:00",
-          "end_local": "2026-12-10T18:45:00+01:00",
-          "price_per_mwh_eur": 265.93,
-          "price_per_kwh_eur": 0.26593,
-          "price_per_kwh": 6.50837082,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T17:45:00Z",
-          "end_utc": "2026-12-10T18:00:00Z",
-          "start_local": "2026-12-10T18:45:00+01:00",
-          "end_local": "2026-12-10T19:00:00+01:00",
-          "price_per_mwh_eur": 246.74,
-          "price_per_kwh_eur": 0.24674000000000001,
-          "price_per_kwh": 6.03871476,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T18:00:00Z",
-          "end_utc": "2026-12-10T18:15:00Z",
-          "start_local": "2026-12-10T19:00:00+01:00",
-          "end_local": "2026-12-10T19:15:00+01:00",
-          "price_per_mwh_eur": 361.33,
-          "price_per_kwh_eur": 0.36133,
-          "price_per_kwh": 8.843190419999999,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T18:15:00Z",
-          "end_utc": "2026-12-10T18:30:00Z",
-          "start_local": "2026-12-10T19:15:00+01:00",
-          "end_local": "2026-12-10T19:30:00+01:00",
-          "price_per_mwh_eur": 310.79,
-          "price_per_kwh_eur": 0.31079,
-          "price_per_kwh": 7.606274460000001,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T18:30:00Z",
-          "end_utc": "2026-12-10T18:45:00Z",
-          "start_local": "2026-12-10T19:30:00+01:00",
-          "end_local": "2026-12-10T19:45:00+01:00",
-          "price_per_mwh_eur": 278.9,
-          "price_per_kwh_eur": 0.2789,
-          "price_per_kwh": 6.8257986,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T18:45:00Z",
-          "end_utc": "2026-12-10T19:00:00Z",
-          "start_local": "2026-12-10T19:45:00+01:00",
-          "end_local": "2026-12-10T20:00:00+01:00",
-          "price_per_mwh_eur": 260.0,
-          "price_per_kwh_eur": 0.26,
-          "price_per_kwh": 6.36324,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T19:00:00Z",
-          "end_utc": "2026-12-10T19:15:00Z",
-          "start_local": "2026-12-10T20:00:00+01:00",
-          "end_local": "2026-12-10T20:15:00+01:00",
-          "price_per_mwh_eur": 228.26,
-          "price_per_kwh_eur": 0.22826,
-          "price_per_kwh": 5.58643524,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T19:15:00Z",
-          "end_utc": "2026-12-10T19:30:00Z",
-          "start_local": "2026-12-10T20:15:00+01:00",
-          "end_local": "2026-12-10T20:30:00+01:00",
-          "price_per_mwh_eur": 244.13,
-          "price_per_kwh_eur": 0.24412999999999999,
-          "price_per_kwh": 5.97483762,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T19:30:00Z",
-          "end_utc": "2026-12-10T19:45:00Z",
-          "start_local": "2026-12-10T20:30:00+01:00",
-          "end_local": "2026-12-10T20:45:00+01:00",
-          "price_per_mwh_eur": 224.95,
-          "price_per_kwh_eur": 0.22494999999999998,
-          "price_per_kwh": 5.5054263,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T19:45:00Z",
-          "end_utc": "2026-12-10T20:00:00Z",
-          "start_local": "2026-12-10T20:45:00+01:00",
-          "end_local": "2026-12-10T21:00:00+01:00",
-          "price_per_mwh_eur": 216.51,
-          "price_per_kwh_eur": 0.21650999999999998,
-          "price_per_kwh": 5.298865739999999,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T20:00:00Z",
-          "end_utc": "2026-12-10T20:15:00Z",
-          "start_local": "2026-12-10T21:00:00+01:00",
-          "end_local": "2026-12-10T21:15:00+01:00",
-          "price_per_mwh_eur": 233.75,
-          "price_per_kwh_eur": 0.23375,
-          "price_per_kwh": 5.720797500000001,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T20:15:00Z",
-          "end_utc": "2026-12-10T20:30:00Z",
-          "start_local": "2026-12-10T21:15:00+01:00",
-          "end_local": "2026-12-10T21:30:00+01:00",
-          "price_per_mwh_eur": 225.2,
-          "price_per_kwh_eur": 0.22519999999999998,
-          "price_per_kwh": 5.511544799999999,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T20:30:00Z",
-          "end_utc": "2026-12-10T20:45:00Z",
-          "start_local": "2026-12-10T21:30:00+01:00",
-          "end_local": "2026-12-10T21:45:00+01:00",
-          "price_per_mwh_eur": 224.98,
-          "price_per_kwh_eur": 0.22497999999999999,
-          "price_per_kwh": 5.50616052,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T20:45:00Z",
-          "end_utc": "2026-12-10T21:00:00Z",
-          "start_local": "2026-12-10T21:45:00+01:00",
-          "end_local": "2026-12-10T22:00:00+01:00",
-          "price_per_mwh_eur": 189.88,
-          "price_per_kwh_eur": 0.18988,
-          "price_per_kwh": 4.64712312,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T21:00:00Z",
-          "end_utc": "2026-12-10T21:15:00Z",
-          "start_local": "2026-12-10T22:00:00+01:00",
-          "end_local": "2026-12-10T22:15:00+01:00",
-          "price_per_mwh_eur": 234.75,
-          "price_per_kwh_eur": 0.23475,
-          "price_per_kwh": 5.745271499999999,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T21:15:00Z",
-          "end_utc": "2026-12-10T21:30:00Z",
-          "start_local": "2026-12-10T22:15:00+01:00",
-          "end_local": "2026-12-10T22:30:00+01:00",
-          "price_per_mwh_eur": 222.47,
-          "price_per_kwh_eur": 0.22247,
-          "price_per_kwh": 5.44473078,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T21:30:00Z",
-          "end_utc": "2026-12-10T21:45:00Z",
-          "start_local": "2026-12-10T22:30:00+01:00",
-          "end_local": "2026-12-10T22:45:00+01:00",
-          "price_per_mwh_eur": 215.25,
-          "price_per_kwh_eur": 0.21525,
-          "price_per_kwh": 5.2680285,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T21:45:00Z",
-          "end_utc": "2026-12-10T22:00:00Z",
-          "start_local": "2026-12-10T22:45:00+01:00",
-          "end_local": "2026-12-10T23:00:00+01:00",
-          "price_per_mwh_eur": 176.58,
-          "price_per_kwh_eur": 0.17658000000000001,
-          "price_per_kwh": 4.321618920000001,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T22:00:00Z",
-          "end_utc": "2026-12-10T22:15:00Z",
-          "start_local": "2026-12-10T23:00:00+01:00",
-          "end_local": "2026-12-10T23:15:00+01:00",
-          "price_per_mwh_eur": 229.44,
-          "price_per_kwh_eur": 0.22944,
-          "price_per_kwh": 5.61531456,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T22:15:00Z",
-          "end_utc": "2026-12-10T22:30:00Z",
-          "start_local": "2026-12-10T23:15:00+01:00",
-          "end_local": "2026-12-10T23:30:00+01:00",
-          "price_per_mwh_eur": 213.46,
-          "price_per_kwh_eur": 0.21346,
-          "price_per_kwh": 5.2242200400000005,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T22:30:00Z",
-          "end_utc": "2026-12-10T22:45:00Z",
-          "start_local": "2026-12-10T23:30:00+01:00",
-          "end_local": "2026-12-10T23:45:00+01:00",
-          "price_per_mwh_eur": 170.35,
-          "price_per_kwh_eur": 0.17035,
-          "price_per_kwh": 4.1691459,
-          "currency": "CZK"
-        },
-        {
-          "start_utc": "2026-12-10T22:45:00Z",
-          "end_utc": "2026-12-10T23:00:00Z",
-          "start_local": "2026-12-10T23:45:00+01:00",
-          "end_local": "2026-12-11T00:00:00+01:00",
-          "price_per_mwh_eur": 161.67,
-          "price_per_kwh_eur": 0.16166999999999998,
-          "price_per_kwh": 3.9567115799999995,
-          "currency": "CZK"
-        },
-        {
           "start_utc": "2026-12-10T23:00:00Z",
           "end_utc": "2026-12-10T23:15:00Z",
           "start_local": "2026-12-11T00:00:00+01:00",
           "end_local": "2026-12-11T00:15:00+01:00",
           "price_per_mwh_eur": 173.0,
           "price_per_kwh_eur": 0.173,
-          "price_per_kwh": 4.234001999999999,
+          "price_per_kwh": 4.237635,
           "currency": "CZK"
         },
         {
@@ -2920,7 +1960,7 @@
           "end_local": "2026-12-11T00:30:00+01:00",
           "price_per_mwh_eur": 196.25,
           "price_per_kwh_eur": 0.19625,
-          "price_per_kwh": 4.8030225,
+          "price_per_kwh": 4.807143750000001,
           "currency": "CZK"
         },
         {
@@ -2930,7 +1970,7 @@
           "end_local": "2026-12-11T00:45:00+01:00",
           "price_per_mwh_eur": 173.65,
           "price_per_kwh_eur": 0.17365,
-          "price_per_kwh": 4.2499101,
+          "price_per_kwh": 4.25355675,
           "currency": "CZK"
         },
         {
@@ -2940,7 +1980,7 @@
           "end_local": "2026-12-11T01:00:00+01:00",
           "price_per_mwh_eur": 184.33,
           "price_per_kwh_eur": 0.18433000000000002,
-          "price_per_kwh": 4.51129242,
+          "price_per_kwh": 4.515163350000001,
           "currency": "CZK"
         },
         {
@@ -2950,7 +1990,7 @@
           "end_local": "2026-12-11T01:15:00+01:00",
           "price_per_mwh_eur": 207.6,
           "price_per_kwh_eur": 0.2076,
-          "price_per_kwh": 5.0808024000000005,
+          "price_per_kwh": 5.085162,
           "currency": "CZK"
         },
         {
@@ -2960,7 +2000,7 @@
           "end_local": "2026-12-11T01:30:00+01:00",
           "price_per_mwh_eur": 171.52,
           "price_per_kwh_eur": 0.17152,
-          "price_per_kwh": 4.1977804800000005,
+          "price_per_kwh": 4.2013824,
           "currency": "CZK"
         },
         {
@@ -2970,7 +2010,7 @@
           "end_local": "2026-12-11T01:45:00+01:00",
           "price_per_mwh_eur": 151.99,
           "price_per_kwh_eur": 0.15199000000000001,
-          "price_per_kwh": 3.7198032600000004,
+          "price_per_kwh": 3.7229950500000006,
           "currency": "CZK"
         },
         {
@@ -2980,7 +2020,7 @@
           "end_local": "2026-12-11T02:00:00+01:00",
           "price_per_mwh_eur": 151.85,
           "price_per_kwh_eur": 0.15184999999999998,
-          "price_per_kwh": 3.7163768999999998,
+          "price_per_kwh": 3.7195657499999997,
           "currency": "CZK"
         },
         {
@@ -2990,7 +2030,7 @@
           "end_local": "2026-12-11T02:15:00+01:00",
           "price_per_mwh_eur": 169.16,
           "price_per_kwh_eur": 0.16916,
-          "price_per_kwh": 4.14002184,
+          "price_per_kwh": 4.143574200000001,
           "currency": "CZK"
         },
         {
@@ -3000,7 +2040,7 @@
           "end_local": "2026-12-11T02:30:00+01:00",
           "price_per_mwh_eur": 167.0,
           "price_per_kwh_eur": 0.167,
-          "price_per_kwh": 4.0871580000000005,
+          "price_per_kwh": 4.090665,
           "currency": "CZK"
         },
         {
@@ -3010,7 +2050,7 @@
           "end_local": "2026-12-11T02:45:00+01:00",
           "price_per_mwh_eur": 165.06,
           "price_per_kwh_eur": 0.16506,
-          "price_per_kwh": 4.03967844,
+          "price_per_kwh": 4.0431447,
           "currency": "CZK"
         },
         {
@@ -3020,7 +2060,7 @@
           "end_local": "2026-12-11T03:00:00+01:00",
           "price_per_mwh_eur": 162.49,
           "price_per_kwh_eur": 0.16249,
-          "price_per_kwh": 3.97678026,
+          "price_per_kwh": 3.98019255,
           "currency": "CZK"
         },
         {
@@ -3030,7 +2070,7 @@
           "end_local": "2026-12-11T03:15:00+01:00",
           "price_per_mwh_eur": 164.85,
           "price_per_kwh_eur": 0.16485,
-          "price_per_kwh": 4.0345389,
+          "price_per_kwh": 4.03800075,
           "currency": "CZK"
         },
         {
@@ -3040,7 +2080,7 @@
           "end_local": "2026-12-11T03:30:00+01:00",
           "price_per_mwh_eur": 161.12,
           "price_per_kwh_eur": 0.16112,
-          "price_per_kwh": 3.9432508800000003,
+          "price_per_kwh": 3.9466344000000007,
           "currency": "CZK"
         },
         {
@@ -3050,7 +2090,7 @@
           "end_local": "2026-12-11T03:45:00+01:00",
           "price_per_mwh_eur": 156.3,
           "price_per_kwh_eur": 0.15630000000000002,
-          "price_per_kwh": 3.8252862000000007,
+          "price_per_kwh": 3.8285685000000007,
           "currency": "CZK"
         },
         {
@@ -3060,7 +2100,7 @@
           "end_local": "2026-12-11T04:00:00+01:00",
           "price_per_mwh_eur": 159.73,
           "price_per_kwh_eur": 0.15972999999999998,
-          "price_per_kwh": 3.9092320199999997,
+          "price_per_kwh": 3.9125863499999998,
           "currency": "CZK"
         },
         {
@@ -3070,7 +2110,7 @@
           "end_local": "2026-12-11T04:15:00+01:00",
           "price_per_mwh_eur": 150.07,
           "price_per_kwh_eur": 0.15006999999999998,
-          "price_per_kwh": 3.6728131799999995,
+          "price_per_kwh": 3.6759646499999996,
           "currency": "CZK"
         },
         {
@@ -3080,7 +2120,7 @@
           "end_local": "2026-12-11T04:30:00+01:00",
           "price_per_mwh_eur": 160.79,
           "price_per_kwh_eur": 0.16079,
-          "price_per_kwh": 3.93517446,
+          "price_per_kwh": 3.93855105,
           "currency": "CZK"
         },
         {
@@ -3090,7 +2130,7 @@
           "end_local": "2026-12-11T04:45:00+01:00",
           "price_per_mwh_eur": 162.61,
           "price_per_kwh_eur": 0.16261,
-          "price_per_kwh": 3.97971714,
+          "price_per_kwh": 3.98313195,
           "currency": "CZK"
         },
         {
@@ -3100,7 +2140,7 @@
           "end_local": "2026-12-11T05:00:00+01:00",
           "price_per_mwh_eur": 168.53,
           "price_per_kwh_eur": 0.16853,
-          "price_per_kwh": 4.12460322,
+          "price_per_kwh": 4.12814235,
           "currency": "CZK"
         },
         {
@@ -3110,7 +2150,7 @@
           "end_local": "2026-12-11T05:15:00+01:00",
           "price_per_mwh_eur": 163.52,
           "price_per_kwh_eur": 0.16352,
-          "price_per_kwh": 4.00198848,
+          "price_per_kwh": 4.0054224000000005,
           "currency": "CZK"
         },
         {
@@ -3120,7 +2160,7 @@
           "end_local": "2026-12-11T05:30:00+01:00",
           "price_per_mwh_eur": 168.0,
           "price_per_kwh_eur": 0.168,
-          "price_per_kwh": 4.111632,
+          "price_per_kwh": 4.11516,
           "currency": "CZK"
         },
         {
@@ -3130,7 +2170,7 @@
           "end_local": "2026-12-11T05:45:00+01:00",
           "price_per_mwh_eur": 185.91,
           "price_per_kwh_eur": 0.18591,
-          "price_per_kwh": 4.549961339999999,
+          "price_per_kwh": 4.55386545,
           "currency": "CZK"
         },
         {
@@ -3140,7 +2180,7 @@
           "end_local": "2026-12-11T06:00:00+01:00",
           "price_per_mwh_eur": 222.31,
           "price_per_kwh_eur": 0.22231,
-          "price_per_kwh": 5.44081494,
+          "price_per_kwh": 5.44548345,
           "currency": "CZK"
         },
         {
@@ -3150,7 +2190,7 @@
           "end_local": "2026-12-11T06:15:00+01:00",
           "price_per_mwh_eur": 212.7,
           "price_per_kwh_eur": 0.2127,
-          "price_per_kwh": 5.2056198,
+          "price_per_kwh": 5.2100865,
           "currency": "CZK"
         },
         {
@@ -3160,7 +2200,7 @@
           "end_local": "2026-12-11T06:30:00+01:00",
           "price_per_mwh_eur": 334.17,
           "price_per_kwh_eur": 0.33417,
-          "price_per_kwh": 8.17847658,
+          "price_per_kwh": 8.18549415,
           "currency": "CZK"
         },
         {
@@ -3170,7 +2210,7 @@
           "end_local": "2026-12-11T06:45:00+01:00",
           "price_per_mwh_eur": 323.87,
           "price_per_kwh_eur": 0.32387,
-          "price_per_kwh": 7.92639438,
+          "price_per_kwh": 7.93319565,
           "currency": "CZK"
         },
         {
@@ -3180,7 +2220,7 @@
           "end_local": "2026-12-11T07:00:00+01:00",
           "price_per_mwh_eur": 308.53,
           "price_per_kwh_eur": 0.30852999999999997,
-          "price_per_kwh": 7.550963219999999,
+          "price_per_kwh": 7.55744235,
           "currency": "CZK"
         },
         {
@@ -3190,7 +2230,7 @@
           "end_local": "2026-12-11T07:15:00+01:00",
           "price_per_mwh_eur": 308.79,
           "price_per_kwh_eur": 0.30879,
-          "price_per_kwh": 7.5573264600000005,
+          "price_per_kwh": 7.563811050000001,
           "currency": "CZK"
         },
         {
@@ -3200,7 +2240,7 @@
           "end_local": "2026-12-11T07:30:00+01:00",
           "price_per_mwh_eur": 265.02,
           "price_per_kwh_eur": 0.26502,
-          "price_per_kwh": 6.486099479999999,
+          "price_per_kwh": 6.4916649,
           "currency": "CZK"
         },
         {
@@ -3210,7 +2250,7 @@
           "end_local": "2026-12-11T07:45:00+01:00",
           "price_per_mwh_eur": 264.84,
           "price_per_kwh_eur": 0.26483999999999996,
-          "price_per_kwh": 6.481694159999999,
+          "price_per_kwh": 6.4872558,
           "currency": "CZK"
         },
         {
@@ -3220,7 +2260,7 @@
           "end_local": "2026-12-11T08:00:00+01:00",
           "price_per_mwh_eur": 260.32,
           "price_per_kwh_eur": 0.26032,
-          "price_per_kwh": 6.37107168,
+          "price_per_kwh": 6.3765384,
           "currency": "CZK"
         },
         {
@@ -3230,7 +2270,7 @@
           "end_local": "2026-12-11T08:15:00+01:00",
           "price_per_mwh_eur": 261.16,
           "price_per_kwh_eur": 0.26116,
-          "price_per_kwh": 6.39162984,
+          "price_per_kwh": 6.397114200000001,
           "currency": "CZK"
         },
         {
@@ -3240,7 +2280,7 @@
           "end_local": "2026-12-11T08:30:00+01:00",
           "price_per_mwh_eur": 255.89,
           "price_per_kwh_eur": 0.25589,
-          "price_per_kwh": 6.26265186,
+          "price_per_kwh": 6.268025550000001,
           "currency": "CZK"
         },
         {
@@ -3250,7 +2290,7 @@
           "end_local": "2026-12-11T08:45:00+01:00",
           "price_per_mwh_eur": 250.0,
           "price_per_kwh_eur": 0.25,
-          "price_per_kwh": 6.1185,
+          "price_per_kwh": 6.12375,
           "currency": "CZK"
         },
         {
@@ -3260,7 +2300,7 @@
           "end_local": "2026-12-11T09:00:00+01:00",
           "price_per_mwh_eur": 218.22,
           "price_per_kwh_eur": 0.21822,
-          "price_per_kwh": 5.34071628,
+          "price_per_kwh": 5.3452989,
           "currency": "CZK"
         },
         {
@@ -3270,7 +2310,7 @@
           "end_local": "2026-12-11T09:15:00+01:00",
           "price_per_mwh_eur": 249.57,
           "price_per_kwh_eur": 0.24957,
-          "price_per_kwh": 6.10797618,
+          "price_per_kwh": 6.11321715,
           "currency": "CZK"
         },
         {
@@ -3280,7 +2320,7 @@
           "end_local": "2026-12-11T09:30:00+01:00",
           "price_per_mwh_eur": 232.22,
           "price_per_kwh_eur": 0.23222,
-          "price_per_kwh": 5.68335228,
+          "price_per_kwh": 5.6882289,
           "currency": "CZK"
         },
         {
@@ -3290,7 +2330,7 @@
           "end_local": "2026-12-11T09:45:00+01:00",
           "price_per_mwh_eur": 230.69,
           "price_per_kwh_eur": 0.23069,
-          "price_per_kwh": 5.64590706,
+          "price_per_kwh": 5.650751550000001,
           "currency": "CZK"
         },
         {
@@ -3300,7 +2340,7 @@
           "end_local": "2026-12-11T10:00:00+01:00",
           "price_per_mwh_eur": 215.27,
           "price_per_kwh_eur": 0.21527000000000002,
-          "price_per_kwh": 5.26851798,
+          "price_per_kwh": 5.273038650000001,
           "currency": "CZK"
         },
         {
@@ -3310,7 +2350,7 @@
           "end_local": "2026-12-11T10:15:00+01:00",
           "price_per_mwh_eur": 238.32,
           "price_per_kwh_eur": 0.23832,
-          "price_per_kwh": 5.83264368,
+          "price_per_kwh": 5.8376484,
           "currency": "CZK"
         },
         {
@@ -3320,7 +2360,7 @@
           "end_local": "2026-12-11T10:30:00+01:00",
           "price_per_mwh_eur": 213.72,
           "price_per_kwh_eur": 0.21372,
-          "price_per_kwh": 5.23058328,
+          "price_per_kwh": 5.2350714,
           "currency": "CZK"
         },
         {
@@ -3330,7 +2370,7 @@
           "end_local": "2026-12-11T10:45:00+01:00",
           "price_per_mwh_eur": 210.37,
           "price_per_kwh_eur": 0.21037,
-          "price_per_kwh": 5.14859538,
+          "price_per_kwh": 5.1530131500000005,
           "currency": "CZK"
         },
         {
@@ -3340,7 +2380,7 @@
           "end_local": "2026-12-11T11:00:00+01:00",
           "price_per_mwh_eur": 202.53,
           "price_per_kwh_eur": 0.20253,
-          "price_per_kwh": 4.95671922,
+          "price_per_kwh": 4.96097235,
           "currency": "CZK"
         },
         {
@@ -3350,7 +2390,7 @@
           "end_local": "2026-12-11T11:15:00+01:00",
           "price_per_mwh_eur": 206.13,
           "price_per_kwh_eur": 0.20613,
-          "price_per_kwh": 5.04482562,
+          "price_per_kwh": 5.04915435,
           "currency": "CZK"
         },
         {
@@ -3360,7 +2400,7 @@
           "end_local": "2026-12-11T11:30:00+01:00",
           "price_per_mwh_eur": 212.4,
           "price_per_kwh_eur": 0.2124,
-          "price_per_kwh": 5.1982776,
+          "price_per_kwh": 5.202738,
           "currency": "CZK"
         },
         {
@@ -3370,7 +2410,7 @@
           "end_local": "2026-12-11T11:45:00+01:00",
           "price_per_mwh_eur": 205.79,
           "price_per_kwh_eur": 0.20579,
-          "price_per_kwh": 5.03650446,
+          "price_per_kwh": 5.040826050000001,
           "currency": "CZK"
         },
         {
@@ -3380,7 +2420,7 @@
           "end_local": "2026-12-11T12:00:00+01:00",
           "price_per_mwh_eur": 204.72,
           "price_per_kwh_eur": 0.20471999999999999,
-          "price_per_kwh": 5.01031728,
+          "price_per_kwh": 5.0146163999999995,
           "currency": "CZK"
         },
         {
@@ -3390,7 +2430,7 @@
           "end_local": "2026-12-11T12:15:00+01:00",
           "price_per_mwh_eur": 205.46,
           "price_per_kwh_eur": 0.20546,
-          "price_per_kwh": 5.0284280400000005,
+          "price_per_kwh": 5.0327427,
           "currency": "CZK"
         },
         {
@@ -3400,7 +2440,7 @@
           "end_local": "2026-12-11T12:30:00+01:00",
           "price_per_mwh_eur": 202.39,
           "price_per_kwh_eur": 0.20239,
-          "price_per_kwh": 4.9532928599999995,
+          "price_per_kwh": 4.95754305,
           "currency": "CZK"
         },
         {
@@ -3410,7 +2450,7 @@
           "end_local": "2026-12-11T12:45:00+01:00",
           "price_per_mwh_eur": 215.49,
           "price_per_kwh_eur": 0.21549000000000001,
-          "price_per_kwh": 5.273902260000001,
+          "price_per_kwh": 5.278427550000001,
           "currency": "CZK"
         },
         {
@@ -3420,7 +2460,7 @@
           "end_local": "2026-12-11T13:00:00+01:00",
           "price_per_mwh_eur": 216.78,
           "price_per_kwh_eur": 0.21678,
-          "price_per_kwh": 5.30547372,
+          "price_per_kwh": 5.3100261,
           "currency": "CZK"
         },
         {
@@ -3430,7 +2470,7 @@
           "end_local": "2026-12-11T13:15:00+01:00",
           "price_per_mwh_eur": 211.36,
           "price_per_kwh_eur": 0.21136000000000002,
-          "price_per_kwh": 5.172824640000001,
+          "price_per_kwh": 5.1772632000000005,
           "currency": "CZK"
         },
         {
@@ -3440,7 +2480,7 @@
           "end_local": "2026-12-11T13:30:00+01:00",
           "price_per_mwh_eur": 217.48,
           "price_per_kwh_eur": 0.21747999999999998,
-          "price_per_kwh": 5.32260552,
+          "price_per_kwh": 5.3271726,
           "currency": "CZK"
         },
         {
@@ -3450,7 +2490,7 @@
           "end_local": "2026-12-11T13:45:00+01:00",
           "price_per_mwh_eur": 215.7,
           "price_per_kwh_eur": 0.21569999999999998,
-          "price_per_kwh": 5.279041799999999,
+          "price_per_kwh": 5.2835715,
           "currency": "CZK"
         },
         {
@@ -3460,7 +2500,7 @@
           "end_local": "2026-12-11T14:00:00+01:00",
           "price_per_mwh_eur": 227.9,
           "price_per_kwh_eur": 0.22790000000000002,
-          "price_per_kwh": 5.577624600000001,
+          "price_per_kwh": 5.582410500000001,
           "currency": "CZK"
         },
         {
@@ -3470,7 +2510,7 @@
           "end_local": "2026-12-11T14:15:00+01:00",
           "price_per_mwh_eur": 197.11,
           "price_per_kwh_eur": 0.19711,
-          "price_per_kwh": 4.82407014,
+          "price_per_kwh": 4.82820945,
           "currency": "CZK"
         },
         {
@@ -3480,7 +2520,7 @@
           "end_local": "2026-12-11T14:30:00+01:00",
           "price_per_mwh_eur": 208.69,
           "price_per_kwh_eur": 0.20869,
-          "price_per_kwh": 5.107479059999999,
+          "price_per_kwh": 5.1118615499999995,
           "currency": "CZK"
         },
         {
@@ -3490,7 +2530,7 @@
           "end_local": "2026-12-11T14:45:00+01:00",
           "price_per_mwh_eur": 236.97,
           "price_per_kwh_eur": 0.23697,
-          "price_per_kwh": 5.79960378,
+          "price_per_kwh": 5.80458015,
           "currency": "CZK"
         },
         {
@@ -3500,7 +2540,7 @@
           "end_local": "2026-12-11T15:00:00+01:00",
           "price_per_mwh_eur": 246.44,
           "price_per_kwh_eur": 0.24644,
-          "price_per_kwh": 6.031372559999999,
+          "price_per_kwh": 6.0365478,
           "currency": "CZK"
         },
         {
@@ -3510,7 +2550,7 @@
           "end_local": "2026-12-11T15:15:00+01:00",
           "price_per_mwh_eur": 218.54,
           "price_per_kwh_eur": 0.21853999999999998,
-          "price_per_kwh": 5.348547959999999,
+          "price_per_kwh": 5.3531373,
           "currency": "CZK"
         },
         {
@@ -3520,7 +2560,7 @@
           "end_local": "2026-12-11T15:30:00+01:00",
           "price_per_mwh_eur": 229.46,
           "price_per_kwh_eur": 0.22946,
-          "price_per_kwh": 5.6158040399999996,
+          "price_per_kwh": 5.6206227,
           "currency": "CZK"
         },
         {
@@ -3530,7 +2570,7 @@
           "end_local": "2026-12-11T15:45:00+01:00",
           "price_per_mwh_eur": 256.54,
           "price_per_kwh_eur": 0.25654000000000005,
-          "price_per_kwh": 6.278559960000001,
+          "price_per_kwh": 6.283947300000001,
           "currency": "CZK"
         },
         {
@@ -3540,7 +2580,7 @@
           "end_local": "2026-12-11T16:00:00+01:00",
           "price_per_mwh_eur": 274.93,
           "price_per_kwh_eur": 0.27493,
-          "price_per_kwh": 6.72863682,
+          "price_per_kwh": 6.73441035,
           "currency": "CZK"
         },
         {
@@ -3550,7 +2590,7 @@
           "end_local": "2026-12-11T16:15:00+01:00",
           "price_per_mwh_eur": 258.1,
           "price_per_kwh_eur": 0.2581,
-          "price_per_kwh": 6.3167394,
+          "price_per_kwh": 6.322159500000001,
           "currency": "CZK"
         },
         {
@@ -3560,7 +2600,7 @@
           "end_local": "2026-12-11T16:30:00+01:00",
           "price_per_mwh_eur": 261.92,
           "price_per_kwh_eur": 0.26192000000000004,
-          "price_per_kwh": 6.410230080000001,
+          "price_per_kwh": 6.415730400000001,
           "currency": "CZK"
         },
         {
@@ -3570,7 +2610,7 @@
           "end_local": "2026-12-11T16:45:00+01:00",
           "price_per_mwh_eur": 267.63,
           "price_per_kwh_eur": 0.26763,
-          "price_per_kwh": 6.54997662,
+          "price_per_kwh": 6.55559685,
           "currency": "CZK"
         },
         {
@@ -3580,7 +2620,7 @@
           "end_local": "2026-12-11T17:00:00+01:00",
           "price_per_mwh_eur": 269.03,
           "price_per_kwh_eur": 0.26903,
-          "price_per_kwh": 6.58424022,
+          "price_per_kwh": 6.5898898500000005,
           "currency": "CZK"
         },
         {
@@ -3590,7 +2630,7 @@
           "end_local": "2026-12-11T17:15:00+01:00",
           "price_per_mwh_eur": 264.36,
           "price_per_kwh_eur": 0.26436000000000004,
-          "price_per_kwh": 6.469946640000001,
+          "price_per_kwh": 6.475498200000001,
           "currency": "CZK"
         },
         {
@@ -3600,7 +2640,7 @@
           "end_local": "2026-12-11T17:30:00+01:00",
           "price_per_mwh_eur": 262.73,
           "price_per_kwh_eur": 0.26273,
-          "price_per_kwh": 6.430054020000001,
+          "price_per_kwh": 6.435571350000001,
           "currency": "CZK"
         },
         {
@@ -3610,7 +2650,7 @@
           "end_local": "2026-12-11T17:45:00+01:00",
           "price_per_mwh_eur": 266.32,
           "price_per_kwh_eur": 0.26632,
-          "price_per_kwh": 6.51791568,
+          "price_per_kwh": 6.5235084,
           "currency": "CZK"
         },
         {
@@ -3620,7 +2660,7 @@
           "end_local": "2026-12-11T18:00:00+01:00",
           "price_per_mwh_eur": 246.59,
           "price_per_kwh_eur": 0.24659,
-          "price_per_kwh": 6.03504366,
+          "price_per_kwh": 6.040222050000001,
           "currency": "CZK"
         },
         {
@@ -3630,7 +2670,7 @@
           "end_local": "2026-12-11T18:15:00+01:00",
           "price_per_mwh_eur": 250.53,
           "price_per_kwh_eur": 0.25053,
-          "price_per_kwh": 6.131471219999999,
+          "price_per_kwh": 6.13673235,
           "currency": "CZK"
         },
         {
@@ -3640,7 +2680,7 @@
           "end_local": "2026-12-11T18:30:00+01:00",
           "price_per_mwh_eur": 235.09,
           "price_per_kwh_eur": 0.23509,
-          "price_per_kwh": 5.75359266,
+          "price_per_kwh": 5.75852955,
           "currency": "CZK"
         },
         {
@@ -3650,7 +2690,7 @@
           "end_local": "2026-12-11T18:45:00+01:00",
           "price_per_mwh_eur": 220.72,
           "price_per_kwh_eur": 0.22072,
-          "price_per_kwh": 5.40190128,
+          "price_per_kwh": 5.4065364,
           "currency": "CZK"
         },
         {
@@ -3660,7 +2700,7 @@
           "end_local": "2026-12-11T19:00:00+01:00",
           "price_per_mwh_eur": 215.54,
           "price_per_kwh_eur": 0.21553999999999998,
-          "price_per_kwh": 5.27512596,
+          "price_per_kwh": 5.2796522999999995,
           "currency": "CZK"
         },
         {
@@ -3670,7 +2710,7 @@
           "end_local": "2026-12-11T19:15:00+01:00",
           "price_per_mwh_eur": 238.1,
           "price_per_kwh_eur": 0.2381,
-          "price_per_kwh": 5.8272594,
+          "price_per_kwh": 5.8322595,
           "currency": "CZK"
         },
         {
@@ -3680,7 +2720,7 @@
           "end_local": "2026-12-11T19:30:00+01:00",
           "price_per_mwh_eur": 215.63,
           "price_per_kwh_eur": 0.21563,
-          "price_per_kwh": 5.27732862,
+          "price_per_kwh": 5.28185685,
           "currency": "CZK"
         },
         {
@@ -3690,7 +2730,7 @@
           "end_local": "2026-12-11T19:45:00+01:00",
           "price_per_mwh_eur": 214.12,
           "price_per_kwh_eur": 0.21412,
-          "price_per_kwh": 5.24037288,
+          "price_per_kwh": 5.244869400000001,
           "currency": "CZK"
         },
         {
@@ -3700,7 +2740,7 @@
           "end_local": "2026-12-11T20:00:00+01:00",
           "price_per_mwh_eur": 200.69,
           "price_per_kwh_eur": 0.20069,
-          "price_per_kwh": 4.91168706,
+          "price_per_kwh": 4.91590155,
           "currency": "CZK"
         },
         {
@@ -3710,7 +2750,7 @@
           "end_local": "2026-12-11T20:15:00+01:00",
           "price_per_mwh_eur": 225.95,
           "price_per_kwh_eur": 0.22594999999999998,
-          "price_per_kwh": 5.5299002999999995,
+          "price_per_kwh": 5.53464525,
           "currency": "CZK"
         },
         {
@@ -3720,7 +2760,7 @@
           "end_local": "2026-12-11T20:30:00+01:00",
           "price_per_mwh_eur": 204.85,
           "price_per_kwh_eur": 0.20485,
-          "price_per_kwh": 5.0134989,
+          "price_per_kwh": 5.01780075,
           "currency": "CZK"
         },
         {
@@ -3730,7 +2770,7 @@
           "end_local": "2026-12-11T20:45:00+01:00",
           "price_per_mwh_eur": 193.2,
           "price_per_kwh_eur": 0.19319999999999998,
-          "price_per_kwh": 4.7283767999999995,
+          "price_per_kwh": 4.732434,
           "currency": "CZK"
         },
         {
@@ -3740,7 +2780,7 @@
           "end_local": "2026-12-11T21:00:00+01:00",
           "price_per_mwh_eur": 196.56,
           "price_per_kwh_eur": 0.19656,
-          "price_per_kwh": 4.81060944,
+          "price_per_kwh": 4.814737200000001,
           "currency": "CZK"
         },
         {
@@ -3750,7 +2790,7 @@
           "end_local": "2026-12-11T21:15:00+01:00",
           "price_per_mwh_eur": 187.88,
           "price_per_kwh_eur": 0.18788,
-          "price_per_kwh": 4.59817512,
+          "price_per_kwh": 4.6021206,
           "currency": "CZK"
         },
         {
@@ -3760,7 +2800,7 @@
           "end_local": "2026-12-11T21:30:00+01:00",
           "price_per_mwh_eur": 192.02,
           "price_per_kwh_eur": 0.19202000000000002,
-          "price_per_kwh": 4.699497480000001,
+          "price_per_kwh": 4.7035299,
           "currency": "CZK"
         },
         {
@@ -3770,7 +2810,7 @@
           "end_local": "2026-12-11T21:45:00+01:00",
           "price_per_mwh_eur": 196.73,
           "price_per_kwh_eur": 0.19673,
-          "price_per_kwh": 4.81477002,
+          "price_per_kwh": 4.81890135,
           "currency": "CZK"
         },
         {
@@ -3780,7 +2820,7 @@
           "end_local": "2026-12-11T22:00:00+01:00",
           "price_per_mwh_eur": 191.45,
           "price_per_kwh_eur": 0.19144999999999998,
-          "price_per_kwh": 4.6855473,
+          "price_per_kwh": 4.68956775,
           "currency": "CZK"
         },
         {
@@ -3790,7 +2830,7 @@
           "end_local": "2026-12-11T22:15:00+01:00",
           "price_per_mwh_eur": 219.17,
           "price_per_kwh_eur": 0.21916999999999998,
-          "price_per_kwh": 5.36396658,
+          "price_per_kwh": 5.36856915,
           "currency": "CZK"
         },
         {
@@ -3800,7 +2840,7 @@
           "end_local": "2026-12-11T22:30:00+01:00",
           "price_per_mwh_eur": 222.07,
           "price_per_kwh_eur": 0.22207,
-          "price_per_kwh": 5.43494118,
+          "price_per_kwh": 5.43960465,
           "currency": "CZK"
         },
         {
@@ -3810,7 +2850,7 @@
           "end_local": "2026-12-11T22:45:00+01:00",
           "price_per_mwh_eur": 218.09,
           "price_per_kwh_eur": 0.21809,
-          "price_per_kwh": 5.33753466,
+          "price_per_kwh": 5.342114550000001,
           "currency": "CZK"
         },
         {
@@ -3820,7 +2860,7 @@
           "end_local": "2026-12-11T23:00:00+01:00",
           "price_per_mwh_eur": 214.46,
           "price_per_kwh_eur": 0.21446,
-          "price_per_kwh": 5.24869404,
+          "price_per_kwh": 5.2531977,
           "currency": "CZK"
         },
         {
@@ -3830,7 +2870,7 @@
           "end_local": "2026-12-11T23:15:00+01:00",
           "price_per_mwh_eur": 201.28,
           "price_per_kwh_eur": 0.20128000000000001,
-          "price_per_kwh": 4.92612672,
+          "price_per_kwh": 4.9303536,
           "currency": "CZK"
         },
         {
@@ -3840,7 +2880,7 @@
           "end_local": "2026-12-11T23:30:00+01:00",
           "price_per_mwh_eur": 196.84,
           "price_per_kwh_eur": 0.19684000000000001,
-          "price_per_kwh": 4.817462160000001,
+          "price_per_kwh": 4.821595800000001,
           "currency": "CZK"
         },
         {
@@ -3850,7 +2890,7 @@
           "end_local": "2026-12-11T23:45:00+01:00",
           "price_per_mwh_eur": 201.96,
           "price_per_kwh_eur": 0.20196,
-          "price_per_kwh": 4.94276904,
+          "price_per_kwh": 4.9470102,
           "currency": "CZK"
         },
         {
@@ -3860,7 +2900,967 @@
           "end_local": "2026-12-12T00:00:00+01:00",
           "price_per_mwh_eur": 188.98,
           "price_per_kwh_eur": 0.18897999999999998,
-          "price_per_kwh": 4.62509652,
+          "price_per_kwh": 4.6290651,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-11T23:00:00Z",
+          "end_utc": "2026-12-11T23:15:00Z",
+          "start_local": "2026-12-12T00:00:00+01:00",
+          "end_local": "2026-12-12T00:15:00+01:00",
+          "price_per_mwh_eur": 214.89,
+          "price_per_kwh_eur": 0.21489,
+          "price_per_kwh": 5.26373055,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-11T23:15:00Z",
+          "end_utc": "2026-12-11T23:30:00Z",
+          "start_local": "2026-12-12T00:15:00+01:00",
+          "end_local": "2026-12-12T00:30:00+01:00",
+          "price_per_mwh_eur": 198.51,
+          "price_per_kwh_eur": 0.19851,
+          "price_per_kwh": 4.86250245,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-11T23:30:00Z",
+          "end_utc": "2026-12-11T23:45:00Z",
+          "start_local": "2026-12-12T00:30:00+01:00",
+          "end_local": "2026-12-12T00:45:00+01:00",
+          "price_per_mwh_eur": 193.19,
+          "price_per_kwh_eur": 0.19319,
+          "price_per_kwh": 4.732189050000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-11T23:45:00Z",
+          "end_utc": "2026-12-12T00:00:00Z",
+          "start_local": "2026-12-12T00:45:00+01:00",
+          "end_local": "2026-12-12T01:00:00+01:00",
+          "price_per_mwh_eur": 186.47,
+          "price_per_kwh_eur": 0.18647,
+          "price_per_kwh": 4.56758265,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T00:00:00Z",
+          "end_utc": "2026-12-12T00:15:00Z",
+          "start_local": "2026-12-12T01:00:00+01:00",
+          "end_local": "2026-12-12T01:15:00+01:00",
+          "price_per_mwh_eur": 195.57,
+          "price_per_kwh_eur": 0.19557,
+          "price_per_kwh": 4.79048715,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T00:15:00Z",
+          "end_utc": "2026-12-12T00:30:00Z",
+          "start_local": "2026-12-12T01:15:00+01:00",
+          "end_local": "2026-12-12T01:30:00+01:00",
+          "price_per_mwh_eur": 189.83,
+          "price_per_kwh_eur": 0.18983,
+          "price_per_kwh": 4.64988585,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T00:30:00Z",
+          "end_utc": "2026-12-12T00:45:00Z",
+          "start_local": "2026-12-12T01:30:00+01:00",
+          "end_local": "2026-12-12T01:45:00+01:00",
+          "price_per_mwh_eur": 190.02,
+          "price_per_kwh_eur": 0.19002000000000002,
+          "price_per_kwh": 4.6545399000000005,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T00:45:00Z",
+          "end_utc": "2026-12-12T01:00:00Z",
+          "start_local": "2026-12-12T01:45:00+01:00",
+          "end_local": "2026-12-12T02:00:00+01:00",
+          "price_per_mwh_eur": 187.12,
+          "price_per_kwh_eur": 0.18712,
+          "price_per_kwh": 4.583504400000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T01:00:00Z",
+          "end_utc": "2026-12-12T01:15:00Z",
+          "start_local": "2026-12-12T02:00:00+01:00",
+          "end_local": "2026-12-12T02:15:00+01:00",
+          "price_per_mwh_eur": 190.75,
+          "price_per_kwh_eur": 0.19075,
+          "price_per_kwh": 4.67242125,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T01:15:00Z",
+          "end_utc": "2026-12-12T01:30:00Z",
+          "start_local": "2026-12-12T02:15:00+01:00",
+          "end_local": "2026-12-12T02:30:00+01:00",
+          "price_per_mwh_eur": 185.48,
+          "price_per_kwh_eur": 0.18547999999999998,
+          "price_per_kwh": 4.543332599999999,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T01:30:00Z",
+          "end_utc": "2026-12-12T01:45:00Z",
+          "start_local": "2026-12-12T02:30:00+01:00",
+          "end_local": "2026-12-12T02:45:00+01:00",
+          "price_per_mwh_eur": 180.64,
+          "price_per_kwh_eur": 0.18064,
+          "price_per_kwh": 4.4247768,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T01:45:00Z",
+          "end_utc": "2026-12-12T02:00:00Z",
+          "start_local": "2026-12-12T02:45:00+01:00",
+          "end_local": "2026-12-12T03:00:00+01:00",
+          "price_per_mwh_eur": 179.27,
+          "price_per_kwh_eur": 0.17927,
+          "price_per_kwh": 4.391218650000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T02:00:00Z",
+          "end_utc": "2026-12-12T02:15:00Z",
+          "start_local": "2026-12-12T03:00:00+01:00",
+          "end_local": "2026-12-12T03:15:00+01:00",
+          "price_per_mwh_eur": 176.12,
+          "price_per_kwh_eur": 0.17612,
+          "price_per_kwh": 4.3140594000000005,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T02:15:00Z",
+          "end_utc": "2026-12-12T02:30:00Z",
+          "start_local": "2026-12-12T03:15:00+01:00",
+          "end_local": "2026-12-12T03:30:00+01:00",
+          "price_per_mwh_eur": 173.02,
+          "price_per_kwh_eur": 0.17302,
+          "price_per_kwh": 4.238124900000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T02:30:00Z",
+          "end_utc": "2026-12-12T02:45:00Z",
+          "start_local": "2026-12-12T03:30:00+01:00",
+          "end_local": "2026-12-12T03:45:00+01:00",
+          "price_per_mwh_eur": 172.37,
+          "price_per_kwh_eur": 0.17237,
+          "price_per_kwh": 4.22220315,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T02:45:00Z",
+          "end_utc": "2026-12-12T03:00:00Z",
+          "start_local": "2026-12-12T03:45:00+01:00",
+          "end_local": "2026-12-12T04:00:00+01:00",
+          "price_per_mwh_eur": 169.06,
+          "price_per_kwh_eur": 0.16906000000000002,
+          "price_per_kwh": 4.141124700000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T03:00:00Z",
+          "end_utc": "2026-12-12T03:15:00Z",
+          "start_local": "2026-12-12T04:00:00+01:00",
+          "end_local": "2026-12-12T04:15:00+01:00",
+          "price_per_mwh_eur": 166.47,
+          "price_per_kwh_eur": 0.16647,
+          "price_per_kwh": 4.077682650000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T03:15:00Z",
+          "end_utc": "2026-12-12T03:30:00Z",
+          "start_local": "2026-12-12T04:15:00+01:00",
+          "end_local": "2026-12-12T04:30:00+01:00",
+          "price_per_mwh_eur": 162.01,
+          "price_per_kwh_eur": 0.16201,
+          "price_per_kwh": 3.96843495,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T03:30:00Z",
+          "end_utc": "2026-12-12T03:45:00Z",
+          "start_local": "2026-12-12T04:30:00+01:00",
+          "end_local": "2026-12-12T04:45:00+01:00",
+          "price_per_mwh_eur": 164.28,
+          "price_per_kwh_eur": 0.16428,
+          "price_per_kwh": 4.024038600000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T03:45:00Z",
+          "end_utc": "2026-12-12T04:00:00Z",
+          "start_local": "2026-12-12T04:45:00+01:00",
+          "end_local": "2026-12-12T05:00:00+01:00",
+          "price_per_mwh_eur": 161.23,
+          "price_per_kwh_eur": 0.16122999999999998,
+          "price_per_kwh": 3.9493288499999997,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T04:00:00Z",
+          "end_utc": "2026-12-12T04:15:00Z",
+          "start_local": "2026-12-12T05:00:00+01:00",
+          "end_local": "2026-12-12T05:15:00+01:00",
+          "price_per_mwh_eur": 161.29,
+          "price_per_kwh_eur": 0.16129,
+          "price_per_kwh": 3.95079855,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T04:15:00Z",
+          "end_utc": "2026-12-12T04:30:00Z",
+          "start_local": "2026-12-12T05:15:00+01:00",
+          "end_local": "2026-12-12T05:30:00+01:00",
+          "price_per_mwh_eur": 161.46,
+          "price_per_kwh_eur": 0.16146000000000002,
+          "price_per_kwh": 3.9549627000000007,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T04:30:00Z",
+          "end_utc": "2026-12-12T04:45:00Z",
+          "start_local": "2026-12-12T05:30:00+01:00",
+          "end_local": "2026-12-12T05:45:00+01:00",
+          "price_per_mwh_eur": 161.38,
+          "price_per_kwh_eur": 0.16138,
+          "price_per_kwh": 3.9530031,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T04:45:00Z",
+          "end_utc": "2026-12-12T05:00:00Z",
+          "start_local": "2026-12-12T05:45:00+01:00",
+          "end_local": "2026-12-12T06:00:00+01:00",
+          "price_per_mwh_eur": 160.07,
+          "price_per_kwh_eur": 0.16007,
+          "price_per_kwh": 3.92091465,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T05:00:00Z",
+          "end_utc": "2026-12-12T05:15:00Z",
+          "start_local": "2026-12-12T06:00:00+01:00",
+          "end_local": "2026-12-12T06:15:00+01:00",
+          "price_per_mwh_eur": 160.13,
+          "price_per_kwh_eur": 0.16013,
+          "price_per_kwh": 3.92238435,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T05:15:00Z",
+          "end_utc": "2026-12-12T05:30:00Z",
+          "start_local": "2026-12-12T06:15:00+01:00",
+          "end_local": "2026-12-12T06:30:00+01:00",
+          "price_per_mwh_eur": 159.45,
+          "price_per_kwh_eur": 0.15944999999999998,
+          "price_per_kwh": 3.9057277499999996,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T05:30:00Z",
+          "end_utc": "2026-12-12T05:45:00Z",
+          "start_local": "2026-12-12T06:30:00+01:00",
+          "end_local": "2026-12-12T06:45:00+01:00",
+          "price_per_mwh_eur": 163.45,
+          "price_per_kwh_eur": 0.16344999999999998,
+          "price_per_kwh": 4.003707749999999,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T05:45:00Z",
+          "end_utc": "2026-12-12T06:00:00Z",
+          "start_local": "2026-12-12T06:45:00+01:00",
+          "end_local": "2026-12-12T07:00:00+01:00",
+          "price_per_mwh_eur": 176.58,
+          "price_per_kwh_eur": 0.17658000000000001,
+          "price_per_kwh": 4.325327100000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T06:00:00Z",
+          "end_utc": "2026-12-12T06:15:00Z",
+          "start_local": "2026-12-12T07:00:00+01:00",
+          "end_local": "2026-12-12T07:15:00+01:00",
+          "price_per_mwh_eur": 174.29,
+          "price_per_kwh_eur": 0.17429,
+          "price_per_kwh": 4.26923355,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T06:15:00Z",
+          "end_utc": "2026-12-12T06:30:00Z",
+          "start_local": "2026-12-12T07:15:00+01:00",
+          "end_local": "2026-12-12T07:30:00+01:00",
+          "price_per_mwh_eur": 175.92,
+          "price_per_kwh_eur": 0.17592,
+          "price_per_kwh": 4.3091604,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T06:30:00Z",
+          "end_utc": "2026-12-12T06:45:00Z",
+          "start_local": "2026-12-12T07:30:00+01:00",
+          "end_local": "2026-12-12T07:45:00+01:00",
+          "price_per_mwh_eur": 195.52,
+          "price_per_kwh_eur": 0.19552,
+          "price_per_kwh": 4.7892624,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T06:45:00Z",
+          "end_utc": "2026-12-12T07:00:00Z",
+          "start_local": "2026-12-12T07:45:00+01:00",
+          "end_local": "2026-12-12T08:00:00+01:00",
+          "price_per_mwh_eur": 213.7,
+          "price_per_kwh_eur": 0.2137,
+          "price_per_kwh": 5.2345815,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T07:00:00Z",
+          "end_utc": "2026-12-12T07:15:00Z",
+          "start_local": "2026-12-12T08:00:00+01:00",
+          "end_local": "2026-12-12T08:15:00+01:00",
+          "price_per_mwh_eur": 205.47,
+          "price_per_kwh_eur": 0.20546999999999999,
+          "price_per_kwh": 5.03298765,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T07:15:00Z",
+          "end_utc": "2026-12-12T07:30:00Z",
+          "start_local": "2026-12-12T08:15:00+01:00",
+          "end_local": "2026-12-12T08:30:00+01:00",
+          "price_per_mwh_eur": 210.03,
+          "price_per_kwh_eur": 0.21003,
+          "price_per_kwh": 5.14468485,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T07:30:00Z",
+          "end_utc": "2026-12-12T07:45:00Z",
+          "start_local": "2026-12-12T08:30:00+01:00",
+          "end_local": "2026-12-12T08:45:00+01:00",
+          "price_per_mwh_eur": 213.36,
+          "price_per_kwh_eur": 0.21336000000000002,
+          "price_per_kwh": 5.2262532,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T07:45:00Z",
+          "end_utc": "2026-12-12T08:00:00Z",
+          "start_local": "2026-12-12T08:45:00+01:00",
+          "end_local": "2026-12-12T09:00:00+01:00",
+          "price_per_mwh_eur": 215.45,
+          "price_per_kwh_eur": 0.21544999999999997,
+          "price_per_kwh": 5.277447749999999,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T08:00:00Z",
+          "end_utc": "2026-12-12T08:15:00Z",
+          "start_local": "2026-12-12T09:00:00+01:00",
+          "end_local": "2026-12-12T09:15:00+01:00",
+          "price_per_mwh_eur": 220.0,
+          "price_per_kwh_eur": 0.22,
+          "price_per_kwh": 5.3889000000000005,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T08:15:00Z",
+          "end_utc": "2026-12-12T08:30:00Z",
+          "start_local": "2026-12-12T09:15:00+01:00",
+          "end_local": "2026-12-12T09:30:00+01:00",
+          "price_per_mwh_eur": 214.91,
+          "price_per_kwh_eur": 0.21491,
+          "price_per_kwh": 5.26422045,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T08:30:00Z",
+          "end_utc": "2026-12-12T08:45:00Z",
+          "start_local": "2026-12-12T09:30:00+01:00",
+          "end_local": "2026-12-12T09:45:00+01:00",
+          "price_per_mwh_eur": 211.26,
+          "price_per_kwh_eur": 0.21126,
+          "price_per_kwh": 5.1748137000000005,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T08:45:00Z",
+          "end_utc": "2026-12-12T09:00:00Z",
+          "start_local": "2026-12-12T09:45:00+01:00",
+          "end_local": "2026-12-12T10:00:00+01:00",
+          "price_per_mwh_eur": 199.48,
+          "price_per_kwh_eur": 0.19948,
+          "price_per_kwh": 4.8862626,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T09:00:00Z",
+          "end_utc": "2026-12-12T09:15:00Z",
+          "start_local": "2026-12-12T10:00:00+01:00",
+          "end_local": "2026-12-12T10:15:00+01:00",
+          "price_per_mwh_eur": 210.48,
+          "price_per_kwh_eur": 0.21048,
+          "price_per_kwh": 5.1557076,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T09:15:00Z",
+          "end_utc": "2026-12-12T09:30:00Z",
+          "start_local": "2026-12-12T10:15:00+01:00",
+          "end_local": "2026-12-12T10:30:00+01:00",
+          "price_per_mwh_eur": 199.51,
+          "price_per_kwh_eur": 0.19951,
+          "price_per_kwh": 4.88699745,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T09:30:00Z",
+          "end_utc": "2026-12-12T09:45:00Z",
+          "start_local": "2026-12-12T10:30:00+01:00",
+          "end_local": "2026-12-12T10:45:00+01:00",
+          "price_per_mwh_eur": 196.72,
+          "price_per_kwh_eur": 0.19672,
+          "price_per_kwh": 4.8186564,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T09:45:00Z",
+          "end_utc": "2026-12-12T10:00:00Z",
+          "start_local": "2026-12-12T10:45:00+01:00",
+          "end_local": "2026-12-12T11:00:00+01:00",
+          "price_per_mwh_eur": 183.77,
+          "price_per_kwh_eur": 0.18377000000000002,
+          "price_per_kwh": 4.5014461500000005,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T10:00:00Z",
+          "end_utc": "2026-12-12T10:15:00Z",
+          "start_local": "2026-12-12T11:00:00+01:00",
+          "end_local": "2026-12-12T11:15:00+01:00",
+          "price_per_mwh_eur": 190.25,
+          "price_per_kwh_eur": 0.19025,
+          "price_per_kwh": 4.66017375,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T10:15:00Z",
+          "end_utc": "2026-12-12T10:30:00Z",
+          "start_local": "2026-12-12T11:15:00+01:00",
+          "end_local": "2026-12-12T11:30:00+01:00",
+          "price_per_mwh_eur": 186.94,
+          "price_per_kwh_eur": 0.18694,
+          "price_per_kwh": 4.5790953,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T10:30:00Z",
+          "end_utc": "2026-12-12T10:45:00Z",
+          "start_local": "2026-12-12T11:30:00+01:00",
+          "end_local": "2026-12-12T11:45:00+01:00",
+          "price_per_mwh_eur": 185.48,
+          "price_per_kwh_eur": 0.18547999999999998,
+          "price_per_kwh": 4.543332599999999,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T10:45:00Z",
+          "end_utc": "2026-12-12T11:00:00Z",
+          "start_local": "2026-12-12T11:45:00+01:00",
+          "end_local": "2026-12-12T12:00:00+01:00",
+          "price_per_mwh_eur": 177.36,
+          "price_per_kwh_eur": 0.17736000000000002,
+          "price_per_kwh": 4.344433200000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T11:00:00Z",
+          "end_utc": "2026-12-12T11:15:00Z",
+          "start_local": "2026-12-12T12:00:00+01:00",
+          "end_local": "2026-12-12T12:15:00+01:00",
+          "price_per_mwh_eur": 185.69,
+          "price_per_kwh_eur": 0.18569,
+          "price_per_kwh": 4.54847655,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T11:15:00Z",
+          "end_utc": "2026-12-12T11:30:00Z",
+          "start_local": "2026-12-12T12:15:00+01:00",
+          "end_local": "2026-12-12T12:30:00+01:00",
+          "price_per_mwh_eur": 182.98,
+          "price_per_kwh_eur": 0.18297999999999998,
+          "price_per_kwh": 4.4820950999999996,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T11:30:00Z",
+          "end_utc": "2026-12-12T11:45:00Z",
+          "start_local": "2026-12-12T12:30:00+01:00",
+          "end_local": "2026-12-12T12:45:00+01:00",
+          "price_per_mwh_eur": 182.28,
+          "price_per_kwh_eur": 0.18228,
+          "price_per_kwh": 4.4649486000000005,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T11:45:00Z",
+          "end_utc": "2026-12-12T12:00:00Z",
+          "start_local": "2026-12-12T12:45:00+01:00",
+          "end_local": "2026-12-12T13:00:00+01:00",
+          "price_per_mwh_eur": 177.25,
+          "price_per_kwh_eur": 0.17725,
+          "price_per_kwh": 4.34173875,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T12:00:00Z",
+          "end_utc": "2026-12-12T12:15:00Z",
+          "start_local": "2026-12-12T13:00:00+01:00",
+          "end_local": "2026-12-12T13:15:00+01:00",
+          "price_per_mwh_eur": 176.95,
+          "price_per_kwh_eur": 0.17695,
+          "price_per_kwh": 4.33439025,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T12:15:00Z",
+          "end_utc": "2026-12-12T12:30:00Z",
+          "start_local": "2026-12-12T13:15:00+01:00",
+          "end_local": "2026-12-12T13:30:00+01:00",
+          "price_per_mwh_eur": 177.1,
+          "price_per_kwh_eur": 0.1771,
+          "price_per_kwh": 4.338064500000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T12:30:00Z",
+          "end_utc": "2026-12-12T12:45:00Z",
+          "start_local": "2026-12-12T13:30:00+01:00",
+          "end_local": "2026-12-12T13:45:00+01:00",
+          "price_per_mwh_eur": 179.0,
+          "price_per_kwh_eur": 0.179,
+          "price_per_kwh": 4.384605,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T12:45:00Z",
+          "end_utc": "2026-12-12T13:00:00Z",
+          "start_local": "2026-12-12T13:45:00+01:00",
+          "end_local": "2026-12-12T14:00:00+01:00",
+          "price_per_mwh_eur": 176.92,
+          "price_per_kwh_eur": 0.17692,
+          "price_per_kwh": 4.3336554,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T13:00:00Z",
+          "end_utc": "2026-12-12T13:15:00Z",
+          "start_local": "2026-12-12T14:00:00+01:00",
+          "end_local": "2026-12-12T14:15:00+01:00",
+          "price_per_mwh_eur": 183.67,
+          "price_per_kwh_eur": 0.18367,
+          "price_per_kwh": 4.4989966500000005,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T13:15:00Z",
+          "end_utc": "2026-12-12T13:30:00Z",
+          "start_local": "2026-12-12T14:15:00+01:00",
+          "end_local": "2026-12-12T14:30:00+01:00",
+          "price_per_mwh_eur": 184.41,
+          "price_per_kwh_eur": 0.18441,
+          "price_per_kwh": 4.51712295,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T13:30:00Z",
+          "end_utc": "2026-12-12T13:45:00Z",
+          "start_local": "2026-12-12T14:30:00+01:00",
+          "end_local": "2026-12-12T14:45:00+01:00",
+          "price_per_mwh_eur": 202.07,
+          "price_per_kwh_eur": 0.20207,
+          "price_per_kwh": 4.94970465,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T13:45:00Z",
+          "end_utc": "2026-12-12T14:00:00Z",
+          "start_local": "2026-12-12T14:45:00+01:00",
+          "end_local": "2026-12-12T15:00:00+01:00",
+          "price_per_mwh_eur": 218.14,
+          "price_per_kwh_eur": 0.21813999999999997,
+          "price_per_kwh": 5.343339299999999,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T14:00:00Z",
+          "end_utc": "2026-12-12T14:15:00Z",
+          "start_local": "2026-12-12T15:00:00+01:00",
+          "end_local": "2026-12-12T15:15:00+01:00",
+          "price_per_mwh_eur": 196.44,
+          "price_per_kwh_eur": 0.19644,
+          "price_per_kwh": 4.8117978,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T14:15:00Z",
+          "end_utc": "2026-12-12T14:30:00Z",
+          "start_local": "2026-12-12T15:15:00+01:00",
+          "end_local": "2026-12-12T15:30:00+01:00",
+          "price_per_mwh_eur": 210.69,
+          "price_per_kwh_eur": 0.21069,
+          "price_per_kwh": 5.16085155,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T14:30:00Z",
+          "end_utc": "2026-12-12T14:45:00Z",
+          "start_local": "2026-12-12T15:30:00+01:00",
+          "end_local": "2026-12-12T15:45:00+01:00",
+          "price_per_mwh_eur": 233.94,
+          "price_per_kwh_eur": 0.23394,
+          "price_per_kwh": 5.7303603,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T14:45:00Z",
+          "end_utc": "2026-12-12T15:00:00Z",
+          "start_local": "2026-12-12T15:45:00+01:00",
+          "end_local": "2026-12-12T16:00:00+01:00",
+          "price_per_mwh_eur": 228.32,
+          "price_per_kwh_eur": 0.22832,
+          "price_per_kwh": 5.5926984,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T15:00:00Z",
+          "end_utc": "2026-12-12T15:15:00Z",
+          "start_local": "2026-12-12T16:00:00+01:00",
+          "end_local": "2026-12-12T16:15:00+01:00",
+          "price_per_mwh_eur": 207.19,
+          "price_per_kwh_eur": 0.20718999999999999,
+          "price_per_kwh": 5.07511905,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T15:15:00Z",
+          "end_utc": "2026-12-12T15:30:00Z",
+          "start_local": "2026-12-12T16:15:00+01:00",
+          "end_local": "2026-12-12T16:30:00+01:00",
+          "price_per_mwh_eur": 221.46,
+          "price_per_kwh_eur": 0.22146000000000002,
+          "price_per_kwh": 5.424662700000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T15:30:00Z",
+          "end_utc": "2026-12-12T15:45:00Z",
+          "start_local": "2026-12-12T16:30:00+01:00",
+          "end_local": "2026-12-12T16:45:00+01:00",
+          "price_per_mwh_eur": 223.63,
+          "price_per_kwh_eur": 0.22363,
+          "price_per_kwh": 5.47781685,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T15:45:00Z",
+          "end_utc": "2026-12-12T16:00:00Z",
+          "start_local": "2026-12-12T16:45:00+01:00",
+          "end_local": "2026-12-12T17:00:00+01:00",
+          "price_per_mwh_eur": 239.26,
+          "price_per_kwh_eur": 0.23926,
+          "price_per_kwh": 5.8606737,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T16:00:00Z",
+          "end_utc": "2026-12-12T16:15:00Z",
+          "start_local": "2026-12-12T17:00:00+01:00",
+          "end_local": "2026-12-12T17:15:00+01:00",
+          "price_per_mwh_eur": 221.56,
+          "price_per_kwh_eur": 0.22156,
+          "price_per_kwh": 5.427112200000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T16:15:00Z",
+          "end_utc": "2026-12-12T16:30:00Z",
+          "start_local": "2026-12-12T17:15:00+01:00",
+          "end_local": "2026-12-12T17:30:00+01:00",
+          "price_per_mwh_eur": 221.86,
+          "price_per_kwh_eur": 0.22186,
+          "price_per_kwh": 5.434460700000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T16:30:00Z",
+          "end_utc": "2026-12-12T16:45:00Z",
+          "start_local": "2026-12-12T17:30:00+01:00",
+          "end_local": "2026-12-12T17:45:00+01:00",
+          "price_per_mwh_eur": 228.11,
+          "price_per_kwh_eur": 0.22811,
+          "price_per_kwh": 5.587554450000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T16:45:00Z",
+          "end_utc": "2026-12-12T17:00:00Z",
+          "start_local": "2026-12-12T17:45:00+01:00",
+          "end_local": "2026-12-12T18:00:00+01:00",
+          "price_per_mwh_eur": 234.72,
+          "price_per_kwh_eur": 0.23472,
+          "price_per_kwh": 5.7494664,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T17:00:00Z",
+          "end_utc": "2026-12-12T17:15:00Z",
+          "start_local": "2026-12-12T18:00:00+01:00",
+          "end_local": "2026-12-12T18:15:00+01:00",
+          "price_per_mwh_eur": 225.47,
+          "price_per_kwh_eur": 0.22547,
+          "price_per_kwh": 5.52288765,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T17:15:00Z",
+          "end_utc": "2026-12-12T17:30:00Z",
+          "start_local": "2026-12-12T18:15:00+01:00",
+          "end_local": "2026-12-12T18:30:00+01:00",
+          "price_per_mwh_eur": 225.82,
+          "price_per_kwh_eur": 0.22582,
+          "price_per_kwh": 5.5314609,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T17:30:00Z",
+          "end_utc": "2026-12-12T17:45:00Z",
+          "start_local": "2026-12-12T18:30:00+01:00",
+          "end_local": "2026-12-12T18:45:00+01:00",
+          "price_per_mwh_eur": 222.33,
+          "price_per_kwh_eur": 0.22233,
+          "price_per_kwh": 5.44597335,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T17:45:00Z",
+          "end_utc": "2026-12-12T18:00:00Z",
+          "start_local": "2026-12-12T18:45:00+01:00",
+          "end_local": "2026-12-12T19:00:00+01:00",
+          "price_per_mwh_eur": 220.79,
+          "price_per_kwh_eur": 0.22079,
+          "price_per_kwh": 5.40825105,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T18:00:00Z",
+          "end_utc": "2026-12-12T18:15:00Z",
+          "start_local": "2026-12-12T19:00:00+01:00",
+          "end_local": "2026-12-12T19:15:00+01:00",
+          "price_per_mwh_eur": 223.07,
+          "price_per_kwh_eur": 0.22307,
+          "price_per_kwh": 5.46409965,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T18:15:00Z",
+          "end_utc": "2026-12-12T18:30:00Z",
+          "start_local": "2026-12-12T19:15:00+01:00",
+          "end_local": "2026-12-12T19:30:00+01:00",
+          "price_per_mwh_eur": 216.8,
+          "price_per_kwh_eur": 0.21680000000000002,
+          "price_per_kwh": 5.310516000000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T18:30:00Z",
+          "end_utc": "2026-12-12T18:45:00Z",
+          "start_local": "2026-12-12T19:30:00+01:00",
+          "end_local": "2026-12-12T19:45:00+01:00",
+          "price_per_mwh_eur": 230.73,
+          "price_per_kwh_eur": 0.23073,
+          "price_per_kwh": 5.65173135,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T18:45:00Z",
+          "end_utc": "2026-12-12T19:00:00Z",
+          "start_local": "2026-12-12T19:45:00+01:00",
+          "end_local": "2026-12-12T20:00:00+01:00",
+          "price_per_mwh_eur": 218.07,
+          "price_per_kwh_eur": 0.21806999999999999,
+          "price_per_kwh": 5.34162465,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T19:00:00Z",
+          "end_utc": "2026-12-12T19:15:00Z",
+          "start_local": "2026-12-12T20:00:00+01:00",
+          "end_local": "2026-12-12T20:15:00+01:00",
+          "price_per_mwh_eur": 239.66,
+          "price_per_kwh_eur": 0.23965999999999998,
+          "price_per_kwh": 5.8704716999999995,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T19:15:00Z",
+          "end_utc": "2026-12-12T19:30:00Z",
+          "start_local": "2026-12-12T20:15:00+01:00",
+          "end_local": "2026-12-12T20:30:00+01:00",
+          "price_per_mwh_eur": 227.89,
+          "price_per_kwh_eur": 0.22788999999999998,
+          "price_per_kwh": 5.58216555,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T19:30:00Z",
+          "end_utc": "2026-12-12T19:45:00Z",
+          "start_local": "2026-12-12T20:30:00+01:00",
+          "end_local": "2026-12-12T20:45:00+01:00",
+          "price_per_mwh_eur": 215.82,
+          "price_per_kwh_eur": 0.21581999999999998,
+          "price_per_kwh": 5.2865109,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T19:45:00Z",
+          "end_utc": "2026-12-12T20:00:00Z",
+          "start_local": "2026-12-12T20:45:00+01:00",
+          "end_local": "2026-12-12T21:00:00+01:00",
+          "price_per_mwh_eur": 211.18,
+          "price_per_kwh_eur": 0.21118,
+          "price_per_kwh": 5.1728541,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T20:00:00Z",
+          "end_utc": "2026-12-12T20:15:00Z",
+          "start_local": "2026-12-12T21:00:00+01:00",
+          "end_local": "2026-12-12T21:15:00+01:00",
+          "price_per_mwh_eur": 229.91,
+          "price_per_kwh_eur": 0.22991,
+          "price_per_kwh": 5.631645450000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T20:15:00Z",
+          "end_utc": "2026-12-12T20:30:00Z",
+          "start_local": "2026-12-12T21:15:00+01:00",
+          "end_local": "2026-12-12T21:30:00+01:00",
+          "price_per_mwh_eur": 212.97,
+          "price_per_kwh_eur": 0.21297,
+          "price_per_kwh": 5.21670015,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T20:30:00Z",
+          "end_utc": "2026-12-12T20:45:00Z",
+          "start_local": "2026-12-12T21:30:00+01:00",
+          "end_local": "2026-12-12T21:45:00+01:00",
+          "price_per_mwh_eur": 209.2,
+          "price_per_kwh_eur": 0.2092,
+          "price_per_kwh": 5.124354,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T20:45:00Z",
+          "end_utc": "2026-12-12T21:00:00Z",
+          "start_local": "2026-12-12T21:45:00+01:00",
+          "end_local": "2026-12-12T22:00:00+01:00",
+          "price_per_mwh_eur": 193.13,
+          "price_per_kwh_eur": 0.19313,
+          "price_per_kwh": 4.73071935,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T21:00:00Z",
+          "end_utc": "2026-12-12T21:15:00Z",
+          "start_local": "2026-12-12T22:00:00+01:00",
+          "end_local": "2026-12-12T22:15:00+01:00",
+          "price_per_mwh_eur": 208.65,
+          "price_per_kwh_eur": 0.20865,
+          "price_per_kwh": 5.11088175,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T21:15:00Z",
+          "end_utc": "2026-12-12T21:30:00Z",
+          "start_local": "2026-12-12T22:15:00+01:00",
+          "end_local": "2026-12-12T22:30:00+01:00",
+          "price_per_mwh_eur": 201.14,
+          "price_per_kwh_eur": 0.20113999999999999,
+          "price_per_kwh": 4.9269243,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T21:30:00Z",
+          "end_utc": "2026-12-12T21:45:00Z",
+          "start_local": "2026-12-12T22:30:00+01:00",
+          "end_local": "2026-12-12T22:45:00+01:00",
+          "price_per_mwh_eur": 197.52,
+          "price_per_kwh_eur": 0.19752,
+          "price_per_kwh": 4.8382524,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T21:45:00Z",
+          "end_utc": "2026-12-12T22:00:00Z",
+          "start_local": "2026-12-12T22:45:00+01:00",
+          "end_local": "2026-12-12T23:00:00+01:00",
+          "price_per_mwh_eur": 185.9,
+          "price_per_kwh_eur": 0.1859,
+          "price_per_kwh": 4.5536205,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T22:00:00Z",
+          "end_utc": "2026-12-12T22:15:00Z",
+          "start_local": "2026-12-12T23:00:00+01:00",
+          "end_local": "2026-12-12T23:15:00+01:00",
+          "price_per_mwh_eur": 197.5,
+          "price_per_kwh_eur": 0.1975,
+          "price_per_kwh": 4.8377625,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T22:15:00Z",
+          "end_utc": "2026-12-12T22:30:00Z",
+          "start_local": "2026-12-12T23:15:00+01:00",
+          "end_local": "2026-12-12T23:30:00+01:00",
+          "price_per_mwh_eur": 190.49,
+          "price_per_kwh_eur": 0.19049000000000002,
+          "price_per_kwh": 4.666052550000001,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T22:30:00Z",
+          "end_utc": "2026-12-12T22:45:00Z",
+          "start_local": "2026-12-12T23:30:00+01:00",
+          "end_local": "2026-12-12T23:45:00+01:00",
+          "price_per_mwh_eur": 186.72,
+          "price_per_kwh_eur": 0.18672,
+          "price_per_kwh": 4.5737064,
+          "currency": "CZK"
+        },
+        {
+          "start_utc": "2026-12-12T22:45:00Z",
+          "end_utc": "2026-12-12T23:00:00Z",
+          "start_local": "2026-12-12T23:45:00+01:00",
+          "end_local": "2026-12-13T00:00:00+01:00",
+          "price_per_mwh_eur": 166.65,
+          "price_per_kwh_eur": 0.16665,
+          "price_per_kwh": 4.08209175,
           "currency": "CZK"
         }
       ]

@@ -3,14 +3,14 @@
   "country_code": "HU",
   "display_name": "Hungary",
   "timezone": "Europe/Budapest",
-  "target_date_local": "2026-12-11",
-  "window_start_local": "2026-12-10T00:00:00+01:00",
-  "window_end_local": "2026-12-13T00:00:00+01:00",
+  "target_date_local": "2026-12-12",
+  "window_start_local": "2026-12-11T00:00:00+01:00",
+  "window_end_local": "2026-12-14T00:00:00+01:00",
   "currency": "HUF",
   "exchange_rate": {
     "base": "EUR",
     "quote": "HUF",
-    "rate": 367.63,
+    "rate": 368.43,
     "source": "ECB eurofxref-daily"
   },
   "default_area_code": "HU",
@@ -18,973 +18,13 @@
   "eic_code": "10YHU-MAVIR----U",
   "prices": [
     {
-      "start_utc": "2026-12-09T23:00:00Z",
-      "end_utc": "2026-12-09T23:15:00Z",
-      "start_local": "2026-12-10T00:00:00+01:00",
-      "end_local": "2026-12-10T00:15:00+01:00",
-      "price_per_mwh_eur": 343.16,
-      "price_per_kwh_eur": 0.34316,
-      "price_per_kwh": 126.1559108,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-09T23:15:00Z",
-      "end_utc": "2026-12-09T23:30:00Z",
-      "start_local": "2026-12-10T00:15:00+01:00",
-      "end_local": "2026-12-10T00:30:00+01:00",
-      "price_per_mwh_eur": 361.36,
-      "price_per_kwh_eur": 0.36136,
-      "price_per_kwh": 132.84677680000001,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-09T23:30:00Z",
-      "end_utc": "2026-12-09T23:45:00Z",
-      "start_local": "2026-12-10T00:30:00+01:00",
-      "end_local": "2026-12-10T00:45:00+01:00",
-      "price_per_mwh_eur": 362.39,
-      "price_per_kwh_eur": 0.36239,
-      "price_per_kwh": 133.2254357,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-09T23:45:00Z",
-      "end_utc": "2026-12-10T00:00:00Z",
-      "start_local": "2026-12-10T00:45:00+01:00",
-      "end_local": "2026-12-10T01:00:00+01:00",
-      "price_per_mwh_eur": 369.42,
-      "price_per_kwh_eur": 0.36942,
-      "price_per_kwh": 135.8098746,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T00:00:00Z",
-      "end_utc": "2026-12-10T00:15:00Z",
-      "start_local": "2026-12-10T01:00:00+01:00",
-      "end_local": "2026-12-10T01:15:00+01:00",
-      "price_per_mwh_eur": 293.13,
-      "price_per_kwh_eur": 0.29313,
-      "price_per_kwh": 107.7633819,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T00:15:00Z",
-      "end_utc": "2026-12-10T00:30:00Z",
-      "start_local": "2026-12-10T01:15:00+01:00",
-      "end_local": "2026-12-10T01:30:00+01:00",
-      "price_per_mwh_eur": 278.87,
-      "price_per_kwh_eur": 0.27887,
-      "price_per_kwh": 102.52097810000001,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T00:30:00Z",
-      "end_utc": "2026-12-10T00:45:00Z",
-      "start_local": "2026-12-10T01:30:00+01:00",
-      "end_local": "2026-12-10T01:45:00+01:00",
-      "price_per_mwh_eur": 276.44,
-      "price_per_kwh_eur": 0.27644,
-      "price_per_kwh": 101.62763720000001,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T00:45:00Z",
-      "end_utc": "2026-12-10T01:00:00Z",
-      "start_local": "2026-12-10T01:45:00+01:00",
-      "end_local": "2026-12-10T02:00:00+01:00",
-      "price_per_mwh_eur": 279.99,
-      "price_per_kwh_eur": 0.27999,
-      "price_per_kwh": 102.93272370000001,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T01:00:00Z",
-      "end_utc": "2026-12-10T01:15:00Z",
-      "start_local": "2026-12-10T02:00:00+01:00",
-      "end_local": "2026-12-10T02:15:00+01:00",
-      "price_per_mwh_eur": 211.01,
-      "price_per_kwh_eur": 0.21101,
-      "price_per_kwh": 77.5736063,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T01:15:00Z",
-      "end_utc": "2026-12-10T01:30:00Z",
-      "start_local": "2026-12-10T02:15:00+01:00",
-      "end_local": "2026-12-10T02:30:00+01:00",
-      "price_per_mwh_eur": 200.55,
-      "price_per_kwh_eur": 0.20055,
-      "price_per_kwh": 73.7281965,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T01:30:00Z",
-      "end_utc": "2026-12-10T01:45:00Z",
-      "start_local": "2026-12-10T02:30:00+01:00",
-      "end_local": "2026-12-10T02:45:00+01:00",
-      "price_per_mwh_eur": 195.44,
-      "price_per_kwh_eur": 0.19544,
-      "price_per_kwh": 71.8496072,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T01:45:00Z",
-      "end_utc": "2026-12-10T02:00:00Z",
-      "start_local": "2026-12-10T02:45:00+01:00",
-      "end_local": "2026-12-10T03:00:00+01:00",
-      "price_per_mwh_eur": 196.23,
-      "price_per_kwh_eur": 0.19623,
-      "price_per_kwh": 72.14003489999999,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T02:00:00Z",
-      "end_utc": "2026-12-10T02:15:00Z",
-      "start_local": "2026-12-10T03:00:00+01:00",
-      "end_local": "2026-12-10T03:15:00+01:00",
-      "price_per_mwh_eur": 299.22,
-      "price_per_kwh_eur": 0.29922000000000004,
-      "price_per_kwh": 110.00224860000002,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T02:15:00Z",
-      "end_utc": "2026-12-10T02:30:00Z",
-      "start_local": "2026-12-10T03:15:00+01:00",
-      "end_local": "2026-12-10T03:30:00+01:00",
-      "price_per_mwh_eur": 288.19,
-      "price_per_kwh_eur": 0.28819,
-      "price_per_kwh": 105.9472897,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T02:30:00Z",
-      "end_utc": "2026-12-10T02:45:00Z",
-      "start_local": "2026-12-10T03:30:00+01:00",
-      "end_local": "2026-12-10T03:45:00+01:00",
-      "price_per_mwh_eur": 276.67,
-      "price_per_kwh_eur": 0.27667,
-      "price_per_kwh": 101.71219210000001,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T02:45:00Z",
-      "end_utc": "2026-12-10T03:00:00Z",
-      "start_local": "2026-12-10T03:45:00+01:00",
-      "end_local": "2026-12-10T04:00:00+01:00",
-      "price_per_mwh_eur": 267.86,
-      "price_per_kwh_eur": 0.26786,
-      "price_per_kwh": 98.4733718,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T03:00:00Z",
-      "end_utc": "2026-12-10T03:15:00Z",
-      "start_local": "2026-12-10T04:00:00+01:00",
-      "end_local": "2026-12-10T04:15:00+01:00",
-      "price_per_mwh_eur": 365.3,
-      "price_per_kwh_eur": 0.3653,
-      "price_per_kwh": 134.295239,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T03:15:00Z",
-      "end_utc": "2026-12-10T03:30:00Z",
-      "start_local": "2026-12-10T04:15:00+01:00",
-      "end_local": "2026-12-10T04:30:00+01:00",
-      "price_per_mwh_eur": 365.29,
-      "price_per_kwh_eur": 0.36529,
-      "price_per_kwh": 134.2915627,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T03:30:00Z",
-      "end_utc": "2026-12-10T03:45:00Z",
-      "start_local": "2026-12-10T04:30:00+01:00",
-      "end_local": "2026-12-10T04:45:00+01:00",
-      "price_per_mwh_eur": 332.49,
-      "price_per_kwh_eur": 0.33249,
-      "price_per_kwh": 122.2332987,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T03:45:00Z",
-      "end_utc": "2026-12-10T04:00:00Z",
-      "start_local": "2026-12-10T04:45:00+01:00",
-      "end_local": "2026-12-10T05:00:00+01:00",
-      "price_per_mwh_eur": 314.32,
-      "price_per_kwh_eur": 0.31432,
-      "price_per_kwh": 115.55346159999999,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T04:00:00Z",
-      "end_utc": "2026-12-10T04:15:00Z",
-      "start_local": "2026-12-10T05:00:00+01:00",
-      "end_local": "2026-12-10T05:15:00+01:00",
-      "price_per_mwh_eur": 192.53,
-      "price_per_kwh_eur": 0.19253,
-      "price_per_kwh": 70.7798039,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T04:15:00Z",
-      "end_utc": "2026-12-10T04:30:00Z",
-      "start_local": "2026-12-10T05:15:00+01:00",
-      "end_local": "2026-12-10T05:30:00+01:00",
-      "price_per_mwh_eur": 211.4,
-      "price_per_kwh_eur": 0.2114,
-      "price_per_kwh": 77.716982,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T04:30:00Z",
-      "end_utc": "2026-12-10T04:45:00Z",
-      "start_local": "2026-12-10T05:30:00+01:00",
-      "end_local": "2026-12-10T05:45:00+01:00",
-      "price_per_mwh_eur": 215.06,
-      "price_per_kwh_eur": 0.21506,
-      "price_per_kwh": 79.0625078,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T04:45:00Z",
-      "end_utc": "2026-12-10T05:00:00Z",
-      "start_local": "2026-12-10T05:45:00+01:00",
-      "end_local": "2026-12-10T06:00:00+01:00",
-      "price_per_mwh_eur": 228.17,
-      "price_per_kwh_eur": 0.22816999999999998,
-      "price_per_kwh": 83.8821371,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T05:00:00Z",
-      "end_utc": "2026-12-10T05:15:00Z",
-      "start_local": "2026-12-10T06:00:00+01:00",
-      "end_local": "2026-12-10T06:15:00+01:00",
-      "price_per_mwh_eur": 365.0,
-      "price_per_kwh_eur": 0.365,
-      "price_per_kwh": 134.18495,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T05:15:00Z",
-      "end_utc": "2026-12-10T05:30:00Z",
-      "start_local": "2026-12-10T06:15:00+01:00",
-      "end_local": "2026-12-10T06:30:00+01:00",
-      "price_per_mwh_eur": 483.48,
-      "price_per_kwh_eur": 0.48348,
-      "price_per_kwh": 177.7417524,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T05:30:00Z",
-      "end_utc": "2026-12-10T05:45:00Z",
-      "start_local": "2026-12-10T06:30:00+01:00",
-      "end_local": "2026-12-10T06:45:00+01:00",
-      "price_per_mwh_eur": 517.16,
-      "price_per_kwh_eur": 0.51716,
-      "price_per_kwh": 190.12353079999997,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T05:45:00Z",
-      "end_utc": "2026-12-10T06:00:00Z",
-      "start_local": "2026-12-10T06:45:00+01:00",
-      "end_local": "2026-12-10T07:00:00+01:00",
-      "price_per_mwh_eur": 569.79,
-      "price_per_kwh_eur": 0.56979,
-      "price_per_kwh": 209.4718977,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T06:00:00Z",
-      "end_utc": "2026-12-10T06:15:00Z",
-      "start_local": "2026-12-10T07:00:00+01:00",
-      "end_local": "2026-12-10T07:15:00+01:00",
-      "price_per_mwh_eur": 599.06,
-      "price_per_kwh_eur": 0.5990599999999999,
-      "price_per_kwh": 220.23242779999998,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T06:15:00Z",
-      "end_utc": "2026-12-10T06:30:00Z",
-      "start_local": "2026-12-10T07:15:00+01:00",
-      "end_local": "2026-12-10T07:30:00+01:00",
-      "price_per_mwh_eur": 608.28,
-      "price_per_kwh_eur": 0.6082799999999999,
-      "price_per_kwh": 223.62197639999997,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T06:30:00Z",
-      "end_utc": "2026-12-10T06:45:00Z",
-      "start_local": "2026-12-10T07:30:00+01:00",
-      "end_local": "2026-12-10T07:45:00+01:00",
-      "price_per_mwh_eur": 596.31,
-      "price_per_kwh_eur": 0.5963099999999999,
-      "price_per_kwh": 219.22144529999997,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T06:45:00Z",
-      "end_utc": "2026-12-10T07:00:00Z",
-      "start_local": "2026-12-10T07:45:00+01:00",
-      "end_local": "2026-12-10T08:00:00+01:00",
-      "price_per_mwh_eur": 543.7,
-      "price_per_kwh_eur": 0.5437000000000001,
-      "price_per_kwh": 199.88043100000002,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T07:00:00Z",
-      "end_utc": "2026-12-10T07:15:00Z",
-      "start_local": "2026-12-10T08:00:00+01:00",
-      "end_local": "2026-12-10T08:15:00+01:00",
-      "price_per_mwh_eur": 596.39,
-      "price_per_kwh_eur": 0.59639,
-      "price_per_kwh": 219.2508557,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T07:15:00Z",
-      "end_utc": "2026-12-10T07:30:00Z",
-      "start_local": "2026-12-10T08:15:00+01:00",
-      "end_local": "2026-12-10T08:30:00+01:00",
-      "price_per_mwh_eur": 739.07,
-      "price_per_kwh_eur": 0.73907,
-      "price_per_kwh": 271.7043041,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T07:30:00Z",
-      "end_utc": "2026-12-10T07:45:00Z",
-      "start_local": "2026-12-10T08:30:00+01:00",
-      "end_local": "2026-12-10T08:45:00+01:00",
-      "price_per_mwh_eur": 815.31,
-      "price_per_kwh_eur": 0.81531,
-      "price_per_kwh": 299.7324153,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T07:45:00Z",
-      "end_utc": "2026-12-10T08:00:00Z",
-      "start_local": "2026-12-10T08:45:00+01:00",
-      "end_local": "2026-12-10T09:00:00+01:00",
-      "price_per_mwh_eur": 894.1,
-      "price_per_kwh_eur": 0.8941,
-      "price_per_kwh": 328.697983,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T08:00:00Z",
-      "end_utc": "2026-12-10T08:15:00Z",
-      "start_local": "2026-12-10T09:00:00+01:00",
-      "end_local": "2026-12-10T09:15:00+01:00",
-      "price_per_mwh_eur": 842.23,
-      "price_per_kwh_eur": 0.84223,
-      "price_per_kwh": 309.6290149,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T08:15:00Z",
-      "end_utc": "2026-12-10T08:30:00Z",
-      "start_local": "2026-12-10T09:15:00+01:00",
-      "end_local": "2026-12-10T09:30:00+01:00",
-      "price_per_mwh_eur": 883.77,
-      "price_per_kwh_eur": 0.88377,
-      "price_per_kwh": 324.9003651,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T08:30:00Z",
-      "end_utc": "2026-12-10T08:45:00Z",
-      "start_local": "2026-12-10T09:30:00+01:00",
-      "end_local": "2026-12-10T09:45:00+01:00",
-      "price_per_mwh_eur": 830.15,
-      "price_per_kwh_eur": 0.8301499999999999,
-      "price_per_kwh": 305.1880445,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T08:45:00Z",
-      "end_utc": "2026-12-10T09:00:00Z",
-      "start_local": "2026-12-10T09:45:00+01:00",
-      "end_local": "2026-12-10T10:00:00+01:00",
-      "price_per_mwh_eur": 819.34,
-      "price_per_kwh_eur": 0.8193400000000001,
-      "price_per_kwh": 301.2139642,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T09:00:00Z",
-      "end_utc": "2026-12-10T09:15:00Z",
-      "start_local": "2026-12-10T10:00:00+01:00",
-      "end_local": "2026-12-10T10:15:00+01:00",
-      "price_per_mwh_eur": 789.68,
-      "price_per_kwh_eur": 0.7896799999999999,
-      "price_per_kwh": 290.31005839999995,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T09:15:00Z",
-      "end_utc": "2026-12-10T09:30:00Z",
-      "start_local": "2026-12-10T10:15:00+01:00",
-      "end_local": "2026-12-10T10:30:00+01:00",
-      "price_per_mwh_eur": 746.34,
-      "price_per_kwh_eur": 0.74634,
-      "price_per_kwh": 274.3769742,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T09:30:00Z",
-      "end_utc": "2026-12-10T09:45:00Z",
-      "start_local": "2026-12-10T10:30:00+01:00",
-      "end_local": "2026-12-10T10:45:00+01:00",
-      "price_per_mwh_eur": 815.91,
-      "price_per_kwh_eur": 0.8159099999999999,
-      "price_per_kwh": 299.95299329999995,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T09:45:00Z",
-      "end_utc": "2026-12-10T10:00:00Z",
-      "start_local": "2026-12-10T10:45:00+01:00",
-      "end_local": "2026-12-10T11:00:00+01:00",
-      "price_per_mwh_eur": 711.5,
-      "price_per_kwh_eur": 0.7115,
-      "price_per_kwh": 261.568745,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T10:00:00Z",
-      "end_utc": "2026-12-10T10:15:00Z",
-      "start_local": "2026-12-10T11:00:00+01:00",
-      "end_local": "2026-12-10T11:15:00+01:00",
-      "price_per_mwh_eur": 684.12,
-      "price_per_kwh_eur": 0.68412,
-      "price_per_kwh": 251.50303559999998,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T10:15:00Z",
-      "end_utc": "2026-12-10T10:30:00Z",
-      "start_local": "2026-12-10T11:15:00+01:00",
-      "end_local": "2026-12-10T11:30:00+01:00",
-      "price_per_mwh_eur": 682.21,
-      "price_per_kwh_eur": 0.68221,
-      "price_per_kwh": 250.80086229999998,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T10:30:00Z",
-      "end_utc": "2026-12-10T10:45:00Z",
-      "start_local": "2026-12-10T11:30:00+01:00",
-      "end_local": "2026-12-10T11:45:00+01:00",
-      "price_per_mwh_eur": 663.36,
-      "price_per_kwh_eur": 0.6633600000000001,
-      "price_per_kwh": 243.8710368,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T10:45:00Z",
-      "end_utc": "2026-12-10T11:00:00Z",
-      "start_local": "2026-12-10T11:45:00+01:00",
-      "end_local": "2026-12-10T12:00:00+01:00",
-      "price_per_mwh_eur": 640.35,
-      "price_per_kwh_eur": 0.64035,
-      "price_per_kwh": 235.4118705,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T11:00:00Z",
-      "end_utc": "2026-12-10T11:15:00Z",
-      "start_local": "2026-12-10T12:00:00+01:00",
-      "end_local": "2026-12-10T12:15:00+01:00",
-      "price_per_mwh_eur": 760.26,
-      "price_per_kwh_eur": 0.7602599999999999,
-      "price_per_kwh": 279.4943838,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T11:15:00Z",
-      "end_utc": "2026-12-10T11:30:00Z",
-      "start_local": "2026-12-10T12:15:00+01:00",
-      "end_local": "2026-12-10T12:30:00+01:00",
-      "price_per_mwh_eur": 705.13,
-      "price_per_kwh_eur": 0.70513,
-      "price_per_kwh": 259.2269419,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T11:30:00Z",
-      "end_utc": "2026-12-10T11:45:00Z",
-      "start_local": "2026-12-10T12:30:00+01:00",
-      "end_local": "2026-12-10T12:45:00+01:00",
-      "price_per_mwh_eur": 745.19,
-      "price_per_kwh_eur": 0.74519,
-      "price_per_kwh": 273.9541997,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T11:45:00Z",
-      "end_utc": "2026-12-10T12:00:00Z",
-      "start_local": "2026-12-10T12:45:00+01:00",
-      "end_local": "2026-12-10T13:00:00+01:00",
-      "price_per_mwh_eur": 741.49,
-      "price_per_kwh_eur": 0.74149,
-      "price_per_kwh": 272.5939687,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T12:00:00Z",
-      "end_utc": "2026-12-10T12:15:00Z",
-      "start_local": "2026-12-10T13:00:00+01:00",
-      "end_local": "2026-12-10T13:15:00+01:00",
-      "price_per_mwh_eur": 790.53,
-      "price_per_kwh_eur": 0.79053,
-      "price_per_kwh": 290.6225439,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T12:15:00Z",
-      "end_utc": "2026-12-10T12:30:00Z",
-      "start_local": "2026-12-10T13:15:00+01:00",
-      "end_local": "2026-12-10T13:30:00+01:00",
-      "price_per_mwh_eur": 699.07,
-      "price_per_kwh_eur": 0.6990700000000001,
-      "price_per_kwh": 256.9991041,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T12:30:00Z",
-      "end_utc": "2026-12-10T12:45:00Z",
-      "start_local": "2026-12-10T13:30:00+01:00",
-      "end_local": "2026-12-10T13:45:00+01:00",
-      "price_per_mwh_eur": 633.25,
-      "price_per_kwh_eur": 0.63325,
-      "price_per_kwh": 232.8016975,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T12:45:00Z",
-      "end_utc": "2026-12-10T13:00:00Z",
-      "start_local": "2026-12-10T13:45:00+01:00",
-      "end_local": "2026-12-10T14:00:00+01:00",
-      "price_per_mwh_eur": 668.27,
-      "price_per_kwh_eur": 0.66827,
-      "price_per_kwh": 245.6761001,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T13:00:00Z",
-      "end_utc": "2026-12-10T13:15:00Z",
-      "start_local": "2026-12-10T14:00:00+01:00",
-      "end_local": "2026-12-10T14:15:00+01:00",
-      "price_per_mwh_eur": 650.83,
-      "price_per_kwh_eur": 0.65083,
-      "price_per_kwh": 239.2646329,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T13:15:00Z",
-      "end_utc": "2026-12-10T13:30:00Z",
-      "start_local": "2026-12-10T14:15:00+01:00",
-      "end_local": "2026-12-10T14:30:00+01:00",
-      "price_per_mwh_eur": 795.76,
-      "price_per_kwh_eur": 0.79576,
-      "price_per_kwh": 292.5452488,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T13:30:00Z",
-      "end_utc": "2026-12-10T13:45:00Z",
-      "start_local": "2026-12-10T14:30:00+01:00",
-      "end_local": "2026-12-10T14:45:00+01:00",
-      "price_per_mwh_eur": 863.84,
-      "price_per_kwh_eur": 0.86384,
-      "price_per_kwh": 317.5734992,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T13:45:00Z",
-      "end_utc": "2026-12-10T14:00:00Z",
-      "start_local": "2026-12-10T14:45:00+01:00",
-      "end_local": "2026-12-10T15:00:00+01:00",
-      "price_per_mwh_eur": 644.09,
-      "price_per_kwh_eur": 0.64409,
-      "price_per_kwh": 236.78680670000003,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T14:00:00Z",
-      "end_utc": "2026-12-10T14:15:00Z",
-      "start_local": "2026-12-10T15:00:00+01:00",
-      "end_local": "2026-12-10T15:15:00+01:00",
-      "price_per_mwh_eur": 766.11,
-      "price_per_kwh_eur": 0.7661100000000001,
-      "price_per_kwh": 281.6450193,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T14:15:00Z",
-      "end_utc": "2026-12-10T14:30:00Z",
-      "start_local": "2026-12-10T15:15:00+01:00",
-      "end_local": "2026-12-10T15:30:00+01:00",
-      "price_per_mwh_eur": 584.28,
-      "price_per_kwh_eur": 0.58428,
-      "price_per_kwh": 214.7988564,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T14:30:00Z",
-      "end_utc": "2026-12-10T14:45:00Z",
-      "start_local": "2026-12-10T15:30:00+01:00",
-      "end_local": "2026-12-10T15:45:00+01:00",
-      "price_per_mwh_eur": 588.63,
-      "price_per_kwh_eur": 0.58863,
-      "price_per_kwh": 216.3980469,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T14:45:00Z",
-      "end_utc": "2026-12-10T15:00:00Z",
-      "start_local": "2026-12-10T15:45:00+01:00",
-      "end_local": "2026-12-10T16:00:00+01:00",
-      "price_per_mwh_eur": 621.34,
-      "price_per_kwh_eur": 0.62134,
-      "price_per_kwh": 228.4232242,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T15:00:00Z",
-      "end_utc": "2026-12-10T15:15:00Z",
-      "start_local": "2026-12-10T16:00:00+01:00",
-      "end_local": "2026-12-10T16:15:00+01:00",
-      "price_per_mwh_eur": 498.0,
-      "price_per_kwh_eur": 0.498,
-      "price_per_kwh": 183.07974,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T15:15:00Z",
-      "end_utc": "2026-12-10T15:30:00Z",
-      "start_local": "2026-12-10T16:15:00+01:00",
-      "end_local": "2026-12-10T16:30:00+01:00",
-      "price_per_mwh_eur": 489.97,
-      "price_per_kwh_eur": 0.48997,
-      "price_per_kwh": 180.12767110000001,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T15:30:00Z",
-      "end_utc": "2026-12-10T15:45:00Z",
-      "start_local": "2026-12-10T16:30:00+01:00",
-      "end_local": "2026-12-10T16:45:00+01:00",
-      "price_per_mwh_eur": 481.58,
-      "price_per_kwh_eur": 0.48158,
-      "price_per_kwh": 177.0432554,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T15:45:00Z",
-      "end_utc": "2026-12-10T16:00:00Z",
-      "start_local": "2026-12-10T16:45:00+01:00",
-      "end_local": "2026-12-10T17:00:00+01:00",
-      "price_per_mwh_eur": 422.9,
-      "price_per_kwh_eur": 0.4229,
-      "price_per_kwh": 155.470727,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T16:00:00Z",
-      "end_utc": "2026-12-10T16:15:00Z",
-      "start_local": "2026-12-10T17:00:00+01:00",
-      "end_local": "2026-12-10T17:15:00+01:00",
-      "price_per_mwh_eur": 431.69,
-      "price_per_kwh_eur": 0.43169,
-      "price_per_kwh": 158.7021947,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T16:15:00Z",
-      "end_utc": "2026-12-10T16:30:00Z",
-      "start_local": "2026-12-10T17:15:00+01:00",
-      "end_local": "2026-12-10T17:30:00+01:00",
-      "price_per_mwh_eur": 403.92,
-      "price_per_kwh_eur": 0.40392,
-      "price_per_kwh": 148.4931096,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T16:30:00Z",
-      "end_utc": "2026-12-10T16:45:00Z",
-      "start_local": "2026-12-10T17:30:00+01:00",
-      "end_local": "2026-12-10T17:45:00+01:00",
-      "price_per_mwh_eur": 499.3,
-      "price_per_kwh_eur": 0.4993,
-      "price_per_kwh": 183.557659,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T16:45:00Z",
-      "end_utc": "2026-12-10T17:00:00Z",
-      "start_local": "2026-12-10T17:45:00+01:00",
-      "end_local": "2026-12-10T18:00:00+01:00",
-      "price_per_mwh_eur": 557.37,
-      "price_per_kwh_eur": 0.55737,
-      "price_per_kwh": 204.9059331,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T17:00:00Z",
-      "end_utc": "2026-12-10T17:15:00Z",
-      "start_local": "2026-12-10T18:00:00+01:00",
-      "end_local": "2026-12-10T18:15:00+01:00",
-      "price_per_mwh_eur": 599.84,
-      "price_per_kwh_eur": 0.59984,
-      "price_per_kwh": 220.51917920000002,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T17:15:00Z",
-      "end_utc": "2026-12-10T17:30:00Z",
-      "start_local": "2026-12-10T18:15:00+01:00",
-      "end_local": "2026-12-10T18:30:00+01:00",
-      "price_per_mwh_eur": 595.67,
-      "price_per_kwh_eur": 0.5956699999999999,
-      "price_per_kwh": 218.98616209999997,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T17:30:00Z",
-      "end_utc": "2026-12-10T17:45:00Z",
-      "start_local": "2026-12-10T18:30:00+01:00",
-      "end_local": "2026-12-10T18:45:00+01:00",
-      "price_per_mwh_eur": 588.85,
-      "price_per_kwh_eur": 0.58885,
-      "price_per_kwh": 216.4789255,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T17:45:00Z",
-      "end_utc": "2026-12-10T18:00:00Z",
-      "start_local": "2026-12-10T18:45:00+01:00",
-      "end_local": "2026-12-10T19:00:00+01:00",
-      "price_per_mwh_eur": 603.51,
-      "price_per_kwh_eur": 0.60351,
-      "price_per_kwh": 221.86838129999998,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T18:00:00Z",
-      "end_utc": "2026-12-10T18:15:00Z",
-      "start_local": "2026-12-10T19:00:00+01:00",
-      "end_local": "2026-12-10T19:15:00+01:00",
-      "price_per_mwh_eur": 475.19,
-      "price_per_kwh_eur": 0.47519,
-      "price_per_kwh": 174.6940997,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T18:15:00Z",
-      "end_utc": "2026-12-10T18:30:00Z",
-      "start_local": "2026-12-10T19:15:00+01:00",
-      "end_local": "2026-12-10T19:30:00+01:00",
-      "price_per_mwh_eur": 492.0,
-      "price_per_kwh_eur": 0.492,
-      "price_per_kwh": 180.87395999999998,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T18:30:00Z",
-      "end_utc": "2026-12-10T18:45:00Z",
-      "start_local": "2026-12-10T19:30:00+01:00",
-      "end_local": "2026-12-10T19:45:00+01:00",
-      "price_per_mwh_eur": 477.0,
-      "price_per_kwh_eur": 0.477,
-      "price_per_kwh": 175.35951,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T18:45:00Z",
-      "end_utc": "2026-12-10T19:00:00Z",
-      "start_local": "2026-12-10T19:45:00+01:00",
-      "end_local": "2026-12-10T20:00:00+01:00",
-      "price_per_mwh_eur": 586.61,
-      "price_per_kwh_eur": 0.58661,
-      "price_per_kwh": 215.6554343,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T19:00:00Z",
-      "end_utc": "2026-12-10T19:15:00Z",
-      "start_local": "2026-12-10T20:00:00+01:00",
-      "end_local": "2026-12-10T20:15:00+01:00",
-      "price_per_mwh_eur": 630.07,
-      "price_per_kwh_eur": 0.63007,
-      "price_per_kwh": 231.6326341,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T19:15:00Z",
-      "end_utc": "2026-12-10T19:30:00Z",
-      "start_local": "2026-12-10T20:15:00+01:00",
-      "end_local": "2026-12-10T20:30:00+01:00",
-      "price_per_mwh_eur": 594.05,
-      "price_per_kwh_eur": 0.59405,
-      "price_per_kwh": 218.39060149999997,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T19:30:00Z",
-      "end_utc": "2026-12-10T19:45:00Z",
-      "start_local": "2026-12-10T20:30:00+01:00",
-      "end_local": "2026-12-10T20:45:00+01:00",
-      "price_per_mwh_eur": 588.62,
-      "price_per_kwh_eur": 0.58862,
-      "price_per_kwh": 216.3943706,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T19:45:00Z",
-      "end_utc": "2026-12-10T20:00:00Z",
-      "start_local": "2026-12-10T20:45:00+01:00",
-      "end_local": "2026-12-10T21:00:00+01:00",
-      "price_per_mwh_eur": 569.58,
-      "price_per_kwh_eur": 0.5695800000000001,
-      "price_per_kwh": 209.39469540000002,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T20:00:00Z",
-      "end_utc": "2026-12-10T20:15:00Z",
-      "start_local": "2026-12-10T21:00:00+01:00",
-      "end_local": "2026-12-10T21:15:00+01:00",
-      "price_per_mwh_eur": 549.24,
-      "price_per_kwh_eur": 0.5492400000000001,
-      "price_per_kwh": 201.91710120000002,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T20:15:00Z",
-      "end_utc": "2026-12-10T20:30:00Z",
-      "start_local": "2026-12-10T21:15:00+01:00",
-      "end_local": "2026-12-10T21:30:00+01:00",
-      "price_per_mwh_eur": 531.64,
-      "price_per_kwh_eur": 0.53164,
-      "price_per_kwh": 195.4468132,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T20:30:00Z",
-      "end_utc": "2026-12-10T20:45:00Z",
-      "start_local": "2026-12-10T21:30:00+01:00",
-      "end_local": "2026-12-10T21:45:00+01:00",
-      "price_per_mwh_eur": 412.71,
-      "price_per_kwh_eur": 0.41270999999999997,
-      "price_per_kwh": 151.7245773,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T20:45:00Z",
-      "end_utc": "2026-12-10T21:00:00Z",
-      "start_local": "2026-12-10T21:45:00+01:00",
-      "end_local": "2026-12-10T22:00:00+01:00",
-      "price_per_mwh_eur": 361.0,
-      "price_per_kwh_eur": 0.361,
-      "price_per_kwh": 132.71443,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T21:00:00Z",
-      "end_utc": "2026-12-10T21:15:00Z",
-      "start_local": "2026-12-10T22:00:00+01:00",
-      "end_local": "2026-12-10T22:15:00+01:00",
-      "price_per_mwh_eur": 361.56,
-      "price_per_kwh_eur": 0.36156,
-      "price_per_kwh": 132.9203028,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T21:15:00Z",
-      "end_utc": "2026-12-10T21:30:00Z",
-      "start_local": "2026-12-10T22:15:00+01:00",
-      "end_local": "2026-12-10T22:30:00+01:00",
-      "price_per_mwh_eur": 328.23,
-      "price_per_kwh_eur": 0.32823,
-      "price_per_kwh": 120.66719490000001,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T21:30:00Z",
-      "end_utc": "2026-12-10T21:45:00Z",
-      "start_local": "2026-12-10T22:30:00+01:00",
-      "end_local": "2026-12-10T22:45:00+01:00",
-      "price_per_mwh_eur": 304.71,
-      "price_per_kwh_eur": 0.30471,
-      "price_per_kwh": 112.02053729999999,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T21:45:00Z",
-      "end_utc": "2026-12-10T22:00:00Z",
-      "start_local": "2026-12-10T22:45:00+01:00",
-      "end_local": "2026-12-10T23:00:00+01:00",
-      "price_per_mwh_eur": 319.95,
-      "price_per_kwh_eur": 0.31995,
-      "price_per_kwh": 117.62321850000001,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T22:00:00Z",
-      "end_utc": "2026-12-10T22:15:00Z",
-      "start_local": "2026-12-10T23:00:00+01:00",
-      "end_local": "2026-12-10T23:15:00+01:00",
-      "price_per_mwh_eur": 328.32,
-      "price_per_kwh_eur": 0.32832,
-      "price_per_kwh": 120.7002816,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T22:15:00Z",
-      "end_utc": "2026-12-10T22:30:00Z",
-      "start_local": "2026-12-10T23:15:00+01:00",
-      "end_local": "2026-12-10T23:30:00+01:00",
-      "price_per_mwh_eur": 323.14,
-      "price_per_kwh_eur": 0.32314,
-      "price_per_kwh": 118.79595819999999,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T22:30:00Z",
-      "end_utc": "2026-12-10T22:45:00Z",
-      "start_local": "2026-12-10T23:30:00+01:00",
-      "end_local": "2026-12-10T23:45:00+01:00",
-      "price_per_mwh_eur": 294.86,
-      "price_per_kwh_eur": 0.29486,
-      "price_per_kwh": 108.3993818,
-      "currency": "HUF"
-    },
-    {
-      "start_utc": "2026-12-10T22:45:00Z",
-      "end_utc": "2026-12-10T23:00:00Z",
-      "start_local": "2026-12-10T23:45:00+01:00",
-      "end_local": "2026-12-11T00:00:00+01:00",
-      "price_per_mwh_eur": 253.67,
-      "price_per_kwh_eur": 0.25367,
-      "price_per_kwh": 93.2567021,
-      "currency": "HUF"
-    },
-    {
       "start_utc": "2026-12-10T23:00:00Z",
       "end_utc": "2026-12-10T23:15:00Z",
       "start_local": "2026-12-11T00:00:00+01:00",
       "end_local": "2026-12-11T00:15:00+01:00",
       "price_per_mwh_eur": 295.83,
       "price_per_kwh_eur": 0.29583,
-      "price_per_kwh": 108.75598289999999,
+      "price_per_kwh": 108.9926469,
       "currency": "HUF"
     },
     {
@@ -994,7 +34,7 @@
       "end_local": "2026-12-11T00:30:00+01:00",
       "price_per_mwh_eur": 260.65,
       "price_per_kwh_eur": 0.26065,
-      "price_per_kwh": 95.82275949999999,
+      "price_per_kwh": 96.0312795,
       "currency": "HUF"
     },
     {
@@ -1004,7 +44,7 @@
       "end_local": "2026-12-11T00:45:00+01:00",
       "price_per_mwh_eur": 225.49,
       "price_per_kwh_eur": 0.22549,
-      "price_per_kwh": 82.89688869999999,
+      "price_per_kwh": 83.0772807,
       "currency": "HUF"
     },
     {
@@ -1014,7 +54,7 @@
       "end_local": "2026-12-11T01:00:00+01:00",
       "price_per_mwh_eur": 220.27,
       "price_per_kwh_eur": 0.22027000000000002,
-      "price_per_kwh": 80.9778601,
+      "price_per_kwh": 81.15407610000001,
       "currency": "HUF"
     },
     {
@@ -1024,7 +64,7 @@
       "end_local": "2026-12-11T01:15:00+01:00",
       "price_per_mwh_eur": 258.94,
       "price_per_kwh_eur": 0.25894,
-      "price_per_kwh": 95.1941122,
+      "price_per_kwh": 95.4012642,
       "currency": "HUF"
     },
     {
@@ -1034,7 +74,7 @@
       "end_local": "2026-12-11T01:30:00+01:00",
       "price_per_mwh_eur": 249.54,
       "price_per_kwh_eur": 0.24953999999999998,
-      "price_per_kwh": 91.7383902,
+      "price_per_kwh": 91.93802219999999,
       "currency": "HUF"
     },
     {
@@ -1044,7 +84,7 @@
       "end_local": "2026-12-11T01:45:00+01:00",
       "price_per_mwh_eur": 229.7,
       "price_per_kwh_eur": 0.2297,
-      "price_per_kwh": 84.444611,
+      "price_per_kwh": 84.628371,
       "currency": "HUF"
     },
     {
@@ -1054,7 +94,7 @@
       "end_local": "2026-12-11T02:00:00+01:00",
       "price_per_mwh_eur": 209.96,
       "price_per_kwh_eur": 0.20996,
-      "price_per_kwh": 77.1875948,
+      "price_per_kwh": 77.3555628,
       "currency": "HUF"
     },
     {
@@ -1064,7 +104,7 @@
       "end_local": "2026-12-11T02:15:00+01:00",
       "price_per_mwh_eur": 207.41,
       "price_per_kwh_eur": 0.20740999999999998,
-      "price_per_kwh": 76.25013829999999,
+      "price_per_kwh": 76.4160663,
       "currency": "HUF"
     },
     {
@@ -1074,7 +114,7 @@
       "end_local": "2026-12-11T02:30:00+01:00",
       "price_per_mwh_eur": 206.35,
       "price_per_kwh_eur": 0.20635,
-      "price_per_kwh": 75.8604505,
+      "price_per_kwh": 76.0255305,
       "currency": "HUF"
     },
     {
@@ -1084,7 +124,7 @@
       "end_local": "2026-12-11T02:45:00+01:00",
       "price_per_mwh_eur": 194.31,
       "price_per_kwh_eur": 0.19431,
-      "price_per_kwh": 71.43418530000001,
+      "price_per_kwh": 71.5896333,
       "currency": "HUF"
     },
     {
@@ -1094,7 +134,7 @@
       "end_local": "2026-12-11T03:00:00+01:00",
       "price_per_mwh_eur": 194.99,
       "price_per_kwh_eur": 0.19499,
-      "price_per_kwh": 71.6841737,
+      "price_per_kwh": 71.8401657,
       "currency": "HUF"
     },
     {
@@ -1104,7 +144,7 @@
       "end_local": "2026-12-11T03:15:00+01:00",
       "price_per_mwh_eur": 187.26,
       "price_per_kwh_eur": 0.18725999999999998,
-      "price_per_kwh": 68.8423938,
+      "price_per_kwh": 68.99220179999999,
       "currency": "HUF"
     },
     {
@@ -1114,7 +154,7 @@
       "end_local": "2026-12-11T03:30:00+01:00",
       "price_per_mwh_eur": 190.01,
       "price_per_kwh_eur": 0.19000999999999998,
-      "price_per_kwh": 69.8533763,
+      "price_per_kwh": 70.00538429999999,
       "currency": "HUF"
     },
     {
@@ -1124,7 +164,7 @@
       "end_local": "2026-12-11T03:45:00+01:00",
       "price_per_mwh_eur": 190.0,
       "price_per_kwh_eur": 0.19,
-      "price_per_kwh": 69.8497,
+      "price_per_kwh": 70.0017,
       "currency": "HUF"
     },
     {
@@ -1134,7 +174,7 @@
       "end_local": "2026-12-11T04:00:00+01:00",
       "price_per_mwh_eur": 190.09,
       "price_per_kwh_eur": 0.19009,
-      "price_per_kwh": 69.8827867,
+      "price_per_kwh": 70.0348587,
       "currency": "HUF"
     },
     {
@@ -1144,7 +184,7 @@
       "end_local": "2026-12-11T04:15:00+01:00",
       "price_per_mwh_eur": 167.84,
       "price_per_kwh_eur": 0.16784000000000002,
-      "price_per_kwh": 61.70301920000001,
+      "price_per_kwh": 61.83729120000001,
       "currency": "HUF"
     },
     {
@@ -1154,7 +194,7 @@
       "end_local": "2026-12-11T04:30:00+01:00",
       "price_per_mwh_eur": 185.36,
       "price_per_kwh_eur": 0.18536000000000002,
-      "price_per_kwh": 68.14389680000001,
+      "price_per_kwh": 68.29218480000002,
       "currency": "HUF"
     },
     {
@@ -1164,7 +204,7 @@
       "end_local": "2026-12-11T04:45:00+01:00",
       "price_per_mwh_eur": 183.88,
       "price_per_kwh_eur": 0.18388,
-      "price_per_kwh": 67.5998044,
+      "price_per_kwh": 67.7469084,
       "currency": "HUF"
     },
     {
@@ -1174,7 +214,7 @@
       "end_local": "2026-12-11T05:00:00+01:00",
       "price_per_mwh_eur": 200.56,
       "price_per_kwh_eur": 0.20056000000000002,
-      "price_per_kwh": 73.7318728,
+      "price_per_kwh": 73.89232080000001,
       "currency": "HUF"
     },
     {
@@ -1184,7 +224,7 @@
       "end_local": "2026-12-11T05:15:00+01:00",
       "price_per_mwh_eur": 226.04,
       "price_per_kwh_eur": 0.22604,
-      "price_per_kwh": 83.09908519999999,
+      "price_per_kwh": 83.2799172,
       "currency": "HUF"
     },
     {
@@ -1194,7 +234,7 @@
       "end_local": "2026-12-11T05:30:00+01:00",
       "price_per_mwh_eur": 240.01,
       "price_per_kwh_eur": 0.24001,
-      "price_per_kwh": 88.2348763,
+      "price_per_kwh": 88.4268843,
       "currency": "HUF"
     },
     {
@@ -1204,7 +244,7 @@
       "end_local": "2026-12-11T05:45:00+01:00",
       "price_per_mwh_eur": 251.86,
       "price_per_kwh_eur": 0.25186000000000003,
-      "price_per_kwh": 92.59129180000001,
+      "price_per_kwh": 92.7927798,
       "currency": "HUF"
     },
     {
@@ -1214,7 +254,7 @@
       "end_local": "2026-12-11T06:00:00+01:00",
       "price_per_mwh_eur": 305.62,
       "price_per_kwh_eur": 0.30562,
-      "price_per_kwh": 112.3550806,
+      "price_per_kwh": 112.5995766,
       "currency": "HUF"
     },
     {
@@ -1224,7 +264,7 @@
       "end_local": "2026-12-11T06:15:00+01:00",
       "price_per_mwh_eur": 330.64,
       "price_per_kwh_eur": 0.33064,
-      "price_per_kwh": 121.55318319999999,
+      "price_per_kwh": 121.8176952,
       "currency": "HUF"
     },
     {
@@ -1234,7 +274,7 @@
       "end_local": "2026-12-11T06:30:00+01:00",
       "price_per_mwh_eur": 408.7,
       "price_per_kwh_eur": 0.4087,
-      "price_per_kwh": 150.250381,
+      "price_per_kwh": 150.57734100000002,
       "currency": "HUF"
     },
     {
@@ -1244,7 +284,7 @@
       "end_local": "2026-12-11T06:45:00+01:00",
       "price_per_mwh_eur": 477.69,
       "price_per_kwh_eur": 0.47769,
-      "price_per_kwh": 175.6131747,
+      "price_per_kwh": 175.9953267,
       "currency": "HUF"
     },
     {
@@ -1254,7 +294,7 @@
       "end_local": "2026-12-11T07:00:00+01:00",
       "price_per_mwh_eur": 368.39,
       "price_per_kwh_eur": 0.36839,
-      "price_per_kwh": 135.4312157,
+      "price_per_kwh": 135.7259277,
       "currency": "HUF"
     },
     {
@@ -1264,7 +304,7 @@
       "end_local": "2026-12-11T07:15:00+01:00",
       "price_per_mwh_eur": 369.65,
       "price_per_kwh_eur": 0.36965,
-      "price_per_kwh": 135.8944295,
+      "price_per_kwh": 136.1901495,
       "currency": "HUF"
     },
     {
@@ -1274,7 +314,7 @@
       "end_local": "2026-12-11T07:30:00+01:00",
       "price_per_mwh_eur": 300.08,
       "price_per_kwh_eur": 0.30007999999999996,
-      "price_per_kwh": 110.31841039999998,
+      "price_per_kwh": 110.55847439999998,
       "currency": "HUF"
     },
     {
@@ -1284,7 +324,7 @@
       "end_local": "2026-12-11T07:45:00+01:00",
       "price_per_mwh_eur": 298.33,
       "price_per_kwh_eur": 0.29833,
-      "price_per_kwh": 109.6750579,
+      "price_per_kwh": 109.9137219,
       "currency": "HUF"
     },
     {
@@ -1294,7 +334,7 @@
       "end_local": "2026-12-11T08:00:00+01:00",
       "price_per_mwh_eur": 298.94,
       "price_per_kwh_eur": 0.29894,
-      "price_per_kwh": 109.8993122,
+      "price_per_kwh": 110.1384642,
       "currency": "HUF"
     },
     {
@@ -1304,7 +344,7 @@
       "end_local": "2026-12-11T08:15:00+01:00",
       "price_per_mwh_eur": 295.43,
       "price_per_kwh_eur": 0.29543,
-      "price_per_kwh": 108.6089309,
+      "price_per_kwh": 108.8452749,
       "currency": "HUF"
     },
     {
@@ -1314,7 +354,7 @@
       "end_local": "2026-12-11T08:30:00+01:00",
       "price_per_mwh_eur": 285.83,
       "price_per_kwh_eur": 0.28583,
-      "price_per_kwh": 105.0796829,
+      "price_per_kwh": 105.30834689999999,
       "currency": "HUF"
     },
     {
@@ -1324,7 +364,7 @@
       "end_local": "2026-12-11T08:45:00+01:00",
       "price_per_mwh_eur": 274.34,
       "price_per_kwh_eur": 0.27434,
-      "price_per_kwh": 100.85561419999999,
+      "price_per_kwh": 101.07508619999999,
       "currency": "HUF"
     },
     {
@@ -1334,7 +374,7 @@
       "end_local": "2026-12-11T09:00:00+01:00",
       "price_per_mwh_eur": 222.37,
       "price_per_kwh_eur": 0.22237,
-      "price_per_kwh": 81.7498831,
+      "price_per_kwh": 81.92777910000001,
       "currency": "HUF"
     },
     {
@@ -1344,7 +384,7 @@
       "end_local": "2026-12-11T09:15:00+01:00",
       "price_per_mwh_eur": 276.92,
       "price_per_kwh_eur": 0.27692,
-      "price_per_kwh": 101.8040996,
+      "price_per_kwh": 102.0256356,
       "currency": "HUF"
     },
     {
@@ -1354,7 +394,7 @@
       "end_local": "2026-12-11T09:30:00+01:00",
       "price_per_mwh_eur": 251.9,
       "price_per_kwh_eur": 0.2519,
-      "price_per_kwh": 92.605997,
+      "price_per_kwh": 92.807517,
       "currency": "HUF"
     },
     {
@@ -1364,7 +404,7 @@
       "end_local": "2026-12-11T09:45:00+01:00",
       "price_per_mwh_eur": 248.36,
       "price_per_kwh_eur": 0.24836000000000003,
-      "price_per_kwh": 91.30458680000001,
+      "price_per_kwh": 91.50327480000001,
       "currency": "HUF"
     },
     {
@@ -1374,7 +414,7 @@
       "end_local": "2026-12-11T10:00:00+01:00",
       "price_per_mwh_eur": 227.87,
       "price_per_kwh_eur": 0.22787000000000002,
-      "price_per_kwh": 83.7718481,
+      "price_per_kwh": 83.95414410000001,
       "currency": "HUF"
     },
     {
@@ -1384,7 +424,7 @@
       "end_local": "2026-12-11T10:15:00+01:00",
       "price_per_mwh_eur": 260.35,
       "price_per_kwh_eur": 0.26035,
-      "price_per_kwh": 95.71247050000001,
+      "price_per_kwh": 95.92075050000001,
       "currency": "HUF"
     },
     {
@@ -1394,7 +434,7 @@
       "end_local": "2026-12-11T10:30:00+01:00",
       "price_per_mwh_eur": 229.51,
       "price_per_kwh_eur": 0.22951,
-      "price_per_kwh": 84.3747613,
+      "price_per_kwh": 84.5583693,
       "currency": "HUF"
     },
     {
@@ -1404,7 +444,7 @@
       "end_local": "2026-12-11T10:45:00+01:00",
       "price_per_mwh_eur": 230.16,
       "price_per_kwh_eur": 0.23016,
-      "price_per_kwh": 84.6137208,
+      "price_per_kwh": 84.7978488,
       "currency": "HUF"
     },
     {
@@ -1414,7 +454,7 @@
       "end_local": "2026-12-11T11:00:00+01:00",
       "price_per_mwh_eur": 223.44,
       "price_per_kwh_eur": 0.22344,
-      "price_per_kwh": 82.1432472,
+      "price_per_kwh": 82.32199920000001,
       "currency": "HUF"
     },
     {
@@ -1424,7 +464,7 @@
       "end_local": "2026-12-11T11:15:00+01:00",
       "price_per_mwh_eur": 228.88,
       "price_per_kwh_eur": 0.22888,
-      "price_per_kwh": 84.1431544,
+      "price_per_kwh": 84.3262584,
       "currency": "HUF"
     },
     {
@@ -1434,7 +474,7 @@
       "end_local": "2026-12-11T11:30:00+01:00",
       "price_per_mwh_eur": 245.19,
       "price_per_kwh_eur": 0.24519,
-      "price_per_kwh": 90.13919969999999,
+      "price_per_kwh": 90.3353517,
       "currency": "HUF"
     },
     {
@@ -1444,7 +484,7 @@
       "end_local": "2026-12-11T11:45:00+01:00",
       "price_per_mwh_eur": 235.32,
       "price_per_kwh_eur": 0.23532,
-      "price_per_kwh": 86.5106916,
+      "price_per_kwh": 86.6989476,
       "currency": "HUF"
     },
     {
@@ -1454,7 +494,7 @@
       "end_local": "2026-12-11T12:00:00+01:00",
       "price_per_mwh_eur": 235.36,
       "price_per_kwh_eur": 0.23536,
-      "price_per_kwh": 86.52539680000001,
+      "price_per_kwh": 86.71368480000001,
       "currency": "HUF"
     },
     {
@@ -1464,7 +504,7 @@
       "end_local": "2026-12-11T12:15:00+01:00",
       "price_per_mwh_eur": 235.0,
       "price_per_kwh_eur": 0.235,
-      "price_per_kwh": 86.39304999999999,
+      "price_per_kwh": 86.58104999999999,
       "currency": "HUF"
     },
     {
@@ -1474,7 +514,7 @@
       "end_local": "2026-12-11T12:30:00+01:00",
       "price_per_mwh_eur": 229.38,
       "price_per_kwh_eur": 0.22938,
-      "price_per_kwh": 84.3269694,
+      "price_per_kwh": 84.5104734,
       "currency": "HUF"
     },
     {
@@ -1484,7 +524,7 @@
       "end_local": "2026-12-11T12:45:00+01:00",
       "price_per_mwh_eur": 250.93,
       "price_per_kwh_eur": 0.25093,
-      "price_per_kwh": 92.2493959,
+      "price_per_kwh": 92.4501399,
       "currency": "HUF"
     },
     {
@@ -1494,7 +534,7 @@
       "end_local": "2026-12-11T13:00:00+01:00",
       "price_per_mwh_eur": 254.25,
       "price_per_kwh_eur": 0.25425,
-      "price_per_kwh": 93.46992749999998,
+      "price_per_kwh": 93.6733275,
       "currency": "HUF"
     },
     {
@@ -1504,7 +544,7 @@
       "end_local": "2026-12-11T13:15:00+01:00",
       "price_per_mwh_eur": 236.81,
       "price_per_kwh_eur": 0.23681,
-      "price_per_kwh": 87.0584603,
+      "price_per_kwh": 87.2479083,
       "currency": "HUF"
     },
     {
@@ -1514,7 +554,7 @@
       "end_local": "2026-12-11T13:30:00+01:00",
       "price_per_mwh_eur": 255.07,
       "price_per_kwh_eur": 0.25507,
-      "price_per_kwh": 93.7713841,
+      "price_per_kwh": 93.97544010000001,
       "currency": "HUF"
     },
     {
@@ -1524,7 +564,7 @@
       "end_local": "2026-12-11T13:45:00+01:00",
       "price_per_mwh_eur": 255.59,
       "price_per_kwh_eur": 0.25559,
-      "price_per_kwh": 93.96255169999999,
+      "price_per_kwh": 94.1670237,
       "currency": "HUF"
     },
     {
@@ -1534,7 +574,7 @@
       "end_local": "2026-12-11T14:00:00+01:00",
       "price_per_mwh_eur": 272.4,
       "price_per_kwh_eur": 0.2724,
-      "price_per_kwh": 100.142412,
+      "price_per_kwh": 100.360332,
       "currency": "HUF"
     },
     {
@@ -1544,7 +584,7 @@
       "end_local": "2026-12-11T14:15:00+01:00",
       "price_per_mwh_eur": 215.65,
       "price_per_kwh_eur": 0.21565,
-      "price_per_kwh": 79.2794095,
+      "price_per_kwh": 79.4519295,
       "currency": "HUF"
     },
     {
@@ -1554,7 +594,7 @@
       "end_local": "2026-12-11T14:30:00+01:00",
       "price_per_mwh_eur": 234.39,
       "price_per_kwh_eur": 0.23439,
-      "price_per_kwh": 86.16879569999999,
+      "price_per_kwh": 86.3563077,
       "currency": "HUF"
     },
     {
@@ -1564,7 +604,7 @@
       "end_local": "2026-12-11T14:45:00+01:00",
       "price_per_mwh_eur": 276.11,
       "price_per_kwh_eur": 0.27611,
-      "price_per_kwh": 101.5063193,
+      "price_per_kwh": 101.7272073,
       "currency": "HUF"
     },
     {
@@ -1574,7 +614,7 @@
       "end_local": "2026-12-11T15:00:00+01:00",
       "price_per_mwh_eur": 287.11,
       "price_per_kwh_eur": 0.28711000000000003,
-      "price_per_kwh": 105.5502493,
+      "price_per_kwh": 105.77993730000001,
       "currency": "HUF"
     },
     {
@@ -1584,7 +624,7 @@
       "end_local": "2026-12-11T15:15:00+01:00",
       "price_per_mwh_eur": 239.92,
       "price_per_kwh_eur": 0.23992,
-      "price_per_kwh": 88.2017896,
+      "price_per_kwh": 88.3937256,
       "currency": "HUF"
     },
     {
@@ -1594,7 +634,7 @@
       "end_local": "2026-12-11T15:30:00+01:00",
       "price_per_mwh_eur": 254.96,
       "price_per_kwh_eur": 0.25496,
-      "price_per_kwh": 93.7309448,
+      "price_per_kwh": 93.9349128,
       "currency": "HUF"
     },
     {
@@ -1604,7 +644,7 @@
       "end_local": "2026-12-11T15:45:00+01:00",
       "price_per_mwh_eur": 296.64,
       "price_per_kwh_eur": 0.29663999999999996,
-      "price_per_kwh": 109.05376319999998,
+      "price_per_kwh": 109.29107519999998,
       "currency": "HUF"
     },
     {
@@ -1614,7 +654,7 @@
       "end_local": "2026-12-11T16:00:00+01:00",
       "price_per_mwh_eur": 319.72,
       "price_per_kwh_eur": 0.31972,
-      "price_per_kwh": 117.5386636,
+      "price_per_kwh": 117.7944396,
       "currency": "HUF"
     },
     {
@@ -1624,7 +664,7 @@
       "end_local": "2026-12-11T16:15:00+01:00",
       "price_per_mwh_eur": 302.57,
       "price_per_kwh_eur": 0.30257,
-      "price_per_kwh": 111.2338091,
+      "price_per_kwh": 111.47586510000001,
       "currency": "HUF"
     },
     {
@@ -1634,7 +674,7 @@
       "end_local": "2026-12-11T16:30:00+01:00",
       "price_per_mwh_eur": 303.89,
       "price_per_kwh_eur": 0.30389,
-      "price_per_kwh": 111.71908069999999,
+      "price_per_kwh": 111.9621927,
       "currency": "HUF"
     },
     {
@@ -1644,7 +684,7 @@
       "end_local": "2026-12-11T16:45:00+01:00",
       "price_per_mwh_eur": 300.83,
       "price_per_kwh_eur": 0.30083,
-      "price_per_kwh": 110.59413289999999,
+      "price_per_kwh": 110.8347969,
       "currency": "HUF"
     },
     {
@@ -1654,7 +694,7 @@
       "end_local": "2026-12-11T17:00:00+01:00",
       "price_per_mwh_eur": 298.22,
       "price_per_kwh_eur": 0.29822000000000004,
-      "price_per_kwh": 109.63461860000001,
+      "price_per_kwh": 109.87319460000002,
       "currency": "HUF"
     },
     {
@@ -1664,7 +704,7 @@
       "end_local": "2026-12-11T17:15:00+01:00",
       "price_per_mwh_eur": 293.22,
       "price_per_kwh_eur": 0.29322000000000004,
-      "price_per_kwh": 107.79646860000001,
+      "price_per_kwh": 108.03104460000002,
       "currency": "HUF"
     },
     {
@@ -1674,7 +714,7 @@
       "end_local": "2026-12-11T17:30:00+01:00",
       "price_per_mwh_eur": 292.92,
       "price_per_kwh_eur": 0.29292,
-      "price_per_kwh": 107.6861796,
+      "price_per_kwh": 107.9205156,
       "currency": "HUF"
     },
     {
@@ -1684,7 +724,7 @@
       "end_local": "2026-12-11T17:45:00+01:00",
       "price_per_mwh_eur": 296.71,
       "price_per_kwh_eur": 0.29671,
-      "price_per_kwh": 109.07949729999999,
+      "price_per_kwh": 109.31686529999999,
       "currency": "HUF"
     },
     {
@@ -1694,7 +734,7 @@
       "end_local": "2026-12-11T18:00:00+01:00",
       "price_per_mwh_eur": 264.73,
       "price_per_kwh_eur": 0.26473,
-      "price_per_kwh": 97.3226899,
+      "price_per_kwh": 97.53447390000001,
       "currency": "HUF"
     },
     {
@@ -1704,7 +744,7 @@
       "end_local": "2026-12-11T18:15:00+01:00",
       "price_per_mwh_eur": 308.92,
       "price_per_kwh_eur": 0.30892000000000003,
-      "price_per_kwh": 113.5682596,
+      "price_per_kwh": 113.81539560000002,
       "currency": "HUF"
     },
     {
@@ -1714,7 +754,7 @@
       "end_local": "2026-12-11T18:30:00+01:00",
       "price_per_mwh_eur": 315.14,
       "price_per_kwh_eur": 0.31514,
-      "price_per_kwh": 115.85491819999999,
+      "price_per_kwh": 116.1070302,
       "currency": "HUF"
     },
     {
@@ -1724,7 +764,7 @@
       "end_local": "2026-12-11T18:45:00+01:00",
       "price_per_mwh_eur": 349.93,
       "price_per_kwh_eur": 0.34993,
-      "price_per_kwh": 128.6447659,
+      "price_per_kwh": 128.9247099,
       "currency": "HUF"
     },
     {
@@ -1734,7 +774,7 @@
       "end_local": "2026-12-11T19:00:00+01:00",
       "price_per_mwh_eur": 383.61,
       "price_per_kwh_eur": 0.38361,
-      "price_per_kwh": 141.0265443,
+      "price_per_kwh": 141.3334323,
       "currency": "HUF"
     },
     {
@@ -1744,7 +784,7 @@
       "end_local": "2026-12-11T19:15:00+01:00",
       "price_per_mwh_eur": 314.2,
       "price_per_kwh_eur": 0.3142,
-      "price_per_kwh": 115.509346,
+      "price_per_kwh": 115.760706,
       "currency": "HUF"
     },
     {
@@ -1754,7 +794,7 @@
       "end_local": "2026-12-11T19:30:00+01:00",
       "price_per_mwh_eur": 399.61,
       "price_per_kwh_eur": 0.39961,
-      "price_per_kwh": 146.9086243,
+      "price_per_kwh": 147.2283123,
       "currency": "HUF"
     },
     {
@@ -1764,7 +804,7 @@
       "end_local": "2026-12-11T19:45:00+01:00",
       "price_per_mwh_eur": 400.12,
       "price_per_kwh_eur": 0.40012000000000003,
-      "price_per_kwh": 147.09611560000002,
+      "price_per_kwh": 147.41621160000003,
       "currency": "HUF"
     },
     {
@@ -1774,7 +814,7 @@
       "end_local": "2026-12-11T20:00:00+01:00",
       "price_per_mwh_eur": 366.35,
       "price_per_kwh_eur": 0.36635,
-      "price_per_kwh": 134.6812505,
+      "price_per_kwh": 134.9743305,
       "currency": "HUF"
     },
     {
@@ -1784,7 +824,7 @@
       "end_local": "2026-12-11T20:15:00+01:00",
       "price_per_mwh_eur": 318.91,
       "price_per_kwh_eur": 0.31891,
-      "price_per_kwh": 117.24088330000001,
+      "price_per_kwh": 117.4960113,
       "currency": "HUF"
     },
     {
@@ -1794,7 +834,7 @@
       "end_local": "2026-12-11T20:30:00+01:00",
       "price_per_mwh_eur": 325.87,
       "price_per_kwh_eur": 0.32587,
-      "price_per_kwh": 119.7995881,
+      "price_per_kwh": 120.0602841,
       "currency": "HUF"
     },
     {
@@ -1804,7 +844,7 @@
       "end_local": "2026-12-11T20:45:00+01:00",
       "price_per_mwh_eur": 322.82,
       "price_per_kwh_eur": 0.32282,
-      "price_per_kwh": 118.6783166,
+      "price_per_kwh": 118.9365726,
       "currency": "HUF"
     },
     {
@@ -1814,7 +854,7 @@
       "end_local": "2026-12-11T21:00:00+01:00",
       "price_per_mwh_eur": 297.86,
       "price_per_kwh_eur": 0.29786,
-      "price_per_kwh": 109.5022718,
+      "price_per_kwh": 109.74055980000001,
       "currency": "HUF"
     },
     {
@@ -1824,7 +864,7 @@
       "end_local": "2026-12-11T21:15:00+01:00",
       "price_per_mwh_eur": 420.7,
       "price_per_kwh_eur": 0.42069999999999996,
-      "price_per_kwh": 154.66194099999998,
+      "price_per_kwh": 154.99850099999998,
       "currency": "HUF"
     },
     {
@@ -1834,7 +874,7 @@
       "end_local": "2026-12-11T21:30:00+01:00",
       "price_per_mwh_eur": 364.83,
       "price_per_kwh_eur": 0.36483,
-      "price_per_kwh": 134.12245289999998,
+      "price_per_kwh": 134.4143169,
       "currency": "HUF"
     },
     {
@@ -1844,7 +884,7 @@
       "end_local": "2026-12-11T21:45:00+01:00",
       "price_per_mwh_eur": 319.99,
       "price_per_kwh_eur": 0.31999,
-      "price_per_kwh": 117.6379237,
+      "price_per_kwh": 117.89391570000001,
       "currency": "HUF"
     },
     {
@@ -1854,7 +894,7 @@
       "end_local": "2026-12-11T22:00:00+01:00",
       "price_per_mwh_eur": 281.47,
       "price_per_kwh_eur": 0.28147000000000005,
-      "price_per_kwh": 103.47681610000002,
+      "price_per_kwh": 103.70199210000003,
       "currency": "HUF"
     },
     {
@@ -1864,7 +904,7 @@
       "end_local": "2026-12-11T22:15:00+01:00",
       "price_per_mwh_eur": 243.55,
       "price_per_kwh_eur": 0.24355000000000002,
-      "price_per_kwh": 89.5362865,
+      "price_per_kwh": 89.7311265,
       "currency": "HUF"
     },
     {
@@ -1874,7 +914,7 @@
       "end_local": "2026-12-11T22:30:00+01:00",
       "price_per_mwh_eur": 234.4,
       "price_per_kwh_eur": 0.2344,
-      "price_per_kwh": 86.172472,
+      "price_per_kwh": 86.359992,
       "currency": "HUF"
     },
     {
@@ -1884,7 +924,7 @@
       "end_local": "2026-12-11T22:45:00+01:00",
       "price_per_mwh_eur": 223.02,
       "price_per_kwh_eur": 0.22302000000000002,
-      "price_per_kwh": 81.98884260000001,
+      "price_per_kwh": 82.16725860000001,
       "currency": "HUF"
     },
     {
@@ -1894,7 +934,7 @@
       "end_local": "2026-12-11T23:00:00+01:00",
       "price_per_mwh_eur": 217.87,
       "price_per_kwh_eur": 0.21787,
-      "price_per_kwh": 80.0955481,
+      "price_per_kwh": 80.2698441,
       "currency": "HUF"
     },
     {
@@ -1904,7 +944,7 @@
       "end_local": "2026-12-11T23:15:00+01:00",
       "price_per_mwh_eur": 229.67,
       "price_per_kwh_eur": 0.22966999999999999,
-      "price_per_kwh": 84.4335821,
+      "price_per_kwh": 84.61731809999999,
       "currency": "HUF"
     },
     {
@@ -1914,7 +954,7 @@
       "end_local": "2026-12-11T23:30:00+01:00",
       "price_per_mwh_eur": 217.85,
       "price_per_kwh_eur": 0.21785,
-      "price_per_kwh": 80.0881955,
+      "price_per_kwh": 80.2624755,
       "currency": "HUF"
     },
     {
@@ -1924,7 +964,7 @@
       "end_local": "2026-12-11T23:45:00+01:00",
       "price_per_mwh_eur": 208.1,
       "price_per_kwh_eur": 0.2081,
-      "price_per_kwh": 76.503803,
+      "price_per_kwh": 76.670283,
       "currency": "HUF"
     },
     {
@@ -1934,7 +974,967 @@
       "end_local": "2026-12-12T00:00:00+01:00",
       "price_per_mwh_eur": 204.38,
       "price_per_kwh_eur": 0.20438,
-      "price_per_kwh": 75.1362194,
+      "price_per_kwh": 75.2997234,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-11T23:00:00Z",
+      "end_utc": "2026-12-11T23:15:00Z",
+      "start_local": "2026-12-12T00:00:00+01:00",
+      "end_local": "2026-12-12T00:15:00+01:00",
+      "price_per_mwh_eur": 218.4,
+      "price_per_kwh_eur": 0.2184,
+      "price_per_kwh": 80.465112,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-11T23:15:00Z",
+      "end_utc": "2026-12-11T23:30:00Z",
+      "start_local": "2026-12-12T00:15:00+01:00",
+      "end_local": "2026-12-12T00:30:00+01:00",
+      "price_per_mwh_eur": 215.65,
+      "price_per_kwh_eur": 0.21565,
+      "price_per_kwh": 79.4519295,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-11T23:30:00Z",
+      "end_utc": "2026-12-11T23:45:00Z",
+      "start_local": "2026-12-12T00:30:00+01:00",
+      "end_local": "2026-12-12T00:45:00+01:00",
+      "price_per_mwh_eur": 216.65,
+      "price_per_kwh_eur": 0.21665,
+      "price_per_kwh": 79.82035950000001,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-11T23:45:00Z",
+      "end_utc": "2026-12-12T00:00:00Z",
+      "start_local": "2026-12-12T00:45:00+01:00",
+      "end_local": "2026-12-12T01:00:00+01:00",
+      "price_per_mwh_eur": 220.12,
+      "price_per_kwh_eur": 0.22012,
+      "price_per_kwh": 81.0988116,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T00:00:00Z",
+      "end_utc": "2026-12-12T00:15:00Z",
+      "start_local": "2026-12-12T01:00:00+01:00",
+      "end_local": "2026-12-12T01:15:00+01:00",
+      "price_per_mwh_eur": 198.83,
+      "price_per_kwh_eur": 0.19883,
+      "price_per_kwh": 73.2549369,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T00:15:00Z",
+      "end_utc": "2026-12-12T00:30:00Z",
+      "start_local": "2026-12-12T01:15:00+01:00",
+      "end_local": "2026-12-12T01:30:00+01:00",
+      "price_per_mwh_eur": 193.27,
+      "price_per_kwh_eur": 0.19327,
+      "price_per_kwh": 71.2064661,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T00:30:00Z",
+      "end_utc": "2026-12-12T00:45:00Z",
+      "start_local": "2026-12-12T01:30:00+01:00",
+      "end_local": "2026-12-12T01:45:00+01:00",
+      "price_per_mwh_eur": 194.38,
+      "price_per_kwh_eur": 0.19438,
+      "price_per_kwh": 71.6154234,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T00:45:00Z",
+      "end_utc": "2026-12-12T01:00:00Z",
+      "start_local": "2026-12-12T01:45:00+01:00",
+      "end_local": "2026-12-12T02:00:00+01:00",
+      "price_per_mwh_eur": 189.93,
+      "price_per_kwh_eur": 0.18993000000000002,
+      "price_per_kwh": 69.9759099,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T01:00:00Z",
+      "end_utc": "2026-12-12T01:15:00Z",
+      "start_local": "2026-12-12T02:00:00+01:00",
+      "end_local": "2026-12-12T02:15:00+01:00",
+      "price_per_mwh_eur": 197.99,
+      "price_per_kwh_eur": 0.19799,
+      "price_per_kwh": 72.9454557,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T01:15:00Z",
+      "end_utc": "2026-12-12T01:30:00Z",
+      "start_local": "2026-12-12T02:15:00+01:00",
+      "end_local": "2026-12-12T02:30:00+01:00",
+      "price_per_mwh_eur": 201.64,
+      "price_per_kwh_eur": 0.20163999999999999,
+      "price_per_kwh": 74.2902252,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T01:30:00Z",
+      "end_utc": "2026-12-12T01:45:00Z",
+      "start_local": "2026-12-12T02:30:00+01:00",
+      "end_local": "2026-12-12T02:45:00+01:00",
+      "price_per_mwh_eur": 201.99,
+      "price_per_kwh_eur": 0.20199,
+      "price_per_kwh": 74.4191757,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T01:45:00Z",
+      "end_utc": "2026-12-12T02:00:00Z",
+      "start_local": "2026-12-12T02:45:00+01:00",
+      "end_local": "2026-12-12T03:00:00+01:00",
+      "price_per_mwh_eur": 198.38,
+      "price_per_kwh_eur": 0.19838,
+      "price_per_kwh": 73.0891434,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T02:00:00Z",
+      "end_utc": "2026-12-12T02:15:00Z",
+      "start_local": "2026-12-12T03:00:00+01:00",
+      "end_local": "2026-12-12T03:15:00+01:00",
+      "price_per_mwh_eur": 181.5,
+      "price_per_kwh_eur": 0.1815,
+      "price_per_kwh": 66.870045,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T02:15:00Z",
+      "end_utc": "2026-12-12T02:30:00Z",
+      "start_local": "2026-12-12T03:15:00+01:00",
+      "end_local": "2026-12-12T03:30:00+01:00",
+      "price_per_mwh_eur": 177.85,
+      "price_per_kwh_eur": 0.17785,
+      "price_per_kwh": 65.5252755,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T02:30:00Z",
+      "end_utc": "2026-12-12T02:45:00Z",
+      "start_local": "2026-12-12T03:30:00+01:00",
+      "end_local": "2026-12-12T03:45:00+01:00",
+      "price_per_mwh_eur": 176.87,
+      "price_per_kwh_eur": 0.17687,
+      "price_per_kwh": 65.1642141,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T02:45:00Z",
+      "end_utc": "2026-12-12T03:00:00Z",
+      "start_local": "2026-12-12T03:45:00+01:00",
+      "end_local": "2026-12-12T04:00:00+01:00",
+      "price_per_mwh_eur": 173.95,
+      "price_per_kwh_eur": 0.17395,
+      "price_per_kwh": 64.0883985,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T03:00:00Z",
+      "end_utc": "2026-12-12T03:15:00Z",
+      "start_local": "2026-12-12T04:00:00+01:00",
+      "end_local": "2026-12-12T04:15:00+01:00",
+      "price_per_mwh_eur": 169.82,
+      "price_per_kwh_eur": 0.16982,
+      "price_per_kwh": 62.5667826,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T03:15:00Z",
+      "end_utc": "2026-12-12T03:30:00Z",
+      "start_local": "2026-12-12T04:15:00+01:00",
+      "end_local": "2026-12-12T04:30:00+01:00",
+      "price_per_mwh_eur": 166.08,
+      "price_per_kwh_eur": 0.16608,
+      "price_per_kwh": 61.188854400000004,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T03:30:00Z",
+      "end_utc": "2026-12-12T03:45:00Z",
+      "start_local": "2026-12-12T04:30:00+01:00",
+      "end_local": "2026-12-12T04:45:00+01:00",
+      "price_per_mwh_eur": 167.7,
+      "price_per_kwh_eur": 0.1677,
+      "price_per_kwh": 61.785711,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T03:45:00Z",
+      "end_utc": "2026-12-12T04:00:00Z",
+      "start_local": "2026-12-12T04:45:00+01:00",
+      "end_local": "2026-12-12T05:00:00+01:00",
+      "price_per_mwh_eur": 165.91,
+      "price_per_kwh_eur": 0.16591,
+      "price_per_kwh": 61.126221300000005,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T04:00:00Z",
+      "end_utc": "2026-12-12T04:15:00Z",
+      "start_local": "2026-12-12T05:00:00+01:00",
+      "end_local": "2026-12-12T05:15:00+01:00",
+      "price_per_mwh_eur": 172.9,
+      "price_per_kwh_eur": 0.1729,
+      "price_per_kwh": 63.701547,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T04:15:00Z",
+      "end_utc": "2026-12-12T04:30:00Z",
+      "start_local": "2026-12-12T05:15:00+01:00",
+      "end_local": "2026-12-12T05:30:00+01:00",
+      "price_per_mwh_eur": 166.15,
+      "price_per_kwh_eur": 0.16615,
+      "price_per_kwh": 61.2146445,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T04:30:00Z",
+      "end_utc": "2026-12-12T04:45:00Z",
+      "start_local": "2026-12-12T05:30:00+01:00",
+      "end_local": "2026-12-12T05:45:00+01:00",
+      "price_per_mwh_eur": 166.08,
+      "price_per_kwh_eur": 0.16608,
+      "price_per_kwh": 61.188854400000004,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T04:45:00Z",
+      "end_utc": "2026-12-12T05:00:00Z",
+      "start_local": "2026-12-12T05:45:00+01:00",
+      "end_local": "2026-12-12T06:00:00+01:00",
+      "price_per_mwh_eur": 168.0,
+      "price_per_kwh_eur": 0.168,
+      "price_per_kwh": 61.896240000000006,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T05:00:00Z",
+      "end_utc": "2026-12-12T05:15:00Z",
+      "start_local": "2026-12-12T06:00:00+01:00",
+      "end_local": "2026-12-12T06:15:00+01:00",
+      "price_per_mwh_eur": 163.9,
+      "price_per_kwh_eur": 0.16390000000000002,
+      "price_per_kwh": 60.38567700000001,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T05:15:00Z",
+      "end_utc": "2026-12-12T05:30:00Z",
+      "start_local": "2026-12-12T06:15:00+01:00",
+      "end_local": "2026-12-12T06:30:00+01:00",
+      "price_per_mwh_eur": 163.63,
+      "price_per_kwh_eur": 0.16363,
+      "price_per_kwh": 60.2862009,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T05:30:00Z",
+      "end_utc": "2026-12-12T05:45:00Z",
+      "start_local": "2026-12-12T06:30:00+01:00",
+      "end_local": "2026-12-12T06:45:00+01:00",
+      "price_per_mwh_eur": 167.4,
+      "price_per_kwh_eur": 0.1674,
+      "price_per_kwh": 61.675182,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T05:45:00Z",
+      "end_utc": "2026-12-12T06:00:00Z",
+      "start_local": "2026-12-12T06:45:00+01:00",
+      "end_local": "2026-12-12T07:00:00+01:00",
+      "price_per_mwh_eur": 180.99,
+      "price_per_kwh_eur": 0.18099,
+      "price_per_kwh": 66.6821457,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T06:00:00Z",
+      "end_utc": "2026-12-12T06:15:00Z",
+      "start_local": "2026-12-12T07:00:00+01:00",
+      "end_local": "2026-12-12T07:15:00+01:00",
+      "price_per_mwh_eur": 210.98,
+      "price_per_kwh_eur": 0.21098,
+      "price_per_kwh": 77.7313614,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T06:15:00Z",
+      "end_utc": "2026-12-12T06:30:00Z",
+      "start_local": "2026-12-12T07:15:00+01:00",
+      "end_local": "2026-12-12T07:30:00+01:00",
+      "price_per_mwh_eur": 212.87,
+      "price_per_kwh_eur": 0.21287,
+      "price_per_kwh": 78.4276941,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T06:30:00Z",
+      "end_utc": "2026-12-12T06:45:00Z",
+      "start_local": "2026-12-12T07:30:00+01:00",
+      "end_local": "2026-12-12T07:45:00+01:00",
+      "price_per_mwh_eur": 230.0,
+      "price_per_kwh_eur": 0.23,
+      "price_per_kwh": 84.7389,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T06:45:00Z",
+      "end_utc": "2026-12-12T07:00:00Z",
+      "start_local": "2026-12-12T07:45:00+01:00",
+      "end_local": "2026-12-12T08:00:00+01:00",
+      "price_per_mwh_eur": 224.23,
+      "price_per_kwh_eur": 0.22422999999999998,
+      "price_per_kwh": 82.6130589,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T07:00:00Z",
+      "end_utc": "2026-12-12T07:15:00Z",
+      "start_local": "2026-12-12T08:00:00+01:00",
+      "end_local": "2026-12-12T08:15:00+01:00",
+      "price_per_mwh_eur": 244.76,
+      "price_per_kwh_eur": 0.24475999999999998,
+      "price_per_kwh": 90.17692679999999,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T07:15:00Z",
+      "end_utc": "2026-12-12T07:30:00Z",
+      "start_local": "2026-12-12T08:15:00+01:00",
+      "end_local": "2026-12-12T08:30:00+01:00",
+      "price_per_mwh_eur": 235.91,
+      "price_per_kwh_eur": 0.23591,
+      "price_per_kwh": 86.9163213,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T07:30:00Z",
+      "end_utc": "2026-12-12T07:45:00Z",
+      "start_local": "2026-12-12T08:30:00+01:00",
+      "end_local": "2026-12-12T08:45:00+01:00",
+      "price_per_mwh_eur": 216.97,
+      "price_per_kwh_eur": 0.21697,
+      "price_per_kwh": 79.9382571,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T07:45:00Z",
+      "end_utc": "2026-12-12T08:00:00Z",
+      "start_local": "2026-12-12T08:45:00+01:00",
+      "end_local": "2026-12-12T09:00:00+01:00",
+      "price_per_mwh_eur": 215.56,
+      "price_per_kwh_eur": 0.21556,
+      "price_per_kwh": 79.4187708,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T08:00:00Z",
+      "end_utc": "2026-12-12T08:15:00Z",
+      "start_local": "2026-12-12T09:00:00+01:00",
+      "end_local": "2026-12-12T09:15:00+01:00",
+      "price_per_mwh_eur": 220.0,
+      "price_per_kwh_eur": 0.22,
+      "price_per_kwh": 81.05460000000001,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T08:15:00Z",
+      "end_utc": "2026-12-12T08:30:00Z",
+      "start_local": "2026-12-12T09:15:00+01:00",
+      "end_local": "2026-12-12T09:30:00+01:00",
+      "price_per_mwh_eur": 214.91,
+      "price_per_kwh_eur": 0.21491,
+      "price_per_kwh": 79.1792913,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T08:30:00Z",
+      "end_utc": "2026-12-12T08:45:00Z",
+      "start_local": "2026-12-12T09:30:00+01:00",
+      "end_local": "2026-12-12T09:45:00+01:00",
+      "price_per_mwh_eur": 211.26,
+      "price_per_kwh_eur": 0.21126,
+      "price_per_kwh": 77.8345218,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T08:45:00Z",
+      "end_utc": "2026-12-12T09:00:00Z",
+      "start_local": "2026-12-12T09:45:00+01:00",
+      "end_local": "2026-12-12T10:00:00+01:00",
+      "price_per_mwh_eur": 199.48,
+      "price_per_kwh_eur": 0.19948,
+      "price_per_kwh": 73.49441639999999,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T09:00:00Z",
+      "end_utc": "2026-12-12T09:15:00Z",
+      "start_local": "2026-12-12T10:00:00+01:00",
+      "end_local": "2026-12-12T10:15:00+01:00",
+      "price_per_mwh_eur": 210.86,
+      "price_per_kwh_eur": 0.21086000000000002,
+      "price_per_kwh": 77.68714980000001,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T09:15:00Z",
+      "end_utc": "2026-12-12T09:30:00Z",
+      "start_local": "2026-12-12T10:15:00+01:00",
+      "end_local": "2026-12-12T10:30:00+01:00",
+      "price_per_mwh_eur": 200.08,
+      "price_per_kwh_eur": 0.20008,
+      "price_per_kwh": 73.7154744,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T09:30:00Z",
+      "end_utc": "2026-12-12T09:45:00Z",
+      "start_local": "2026-12-12T10:30:00+01:00",
+      "end_local": "2026-12-12T10:45:00+01:00",
+      "price_per_mwh_eur": 197.22,
+      "price_per_kwh_eur": 0.19722,
+      "price_per_kwh": 72.6617646,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T09:45:00Z",
+      "end_utc": "2026-12-12T10:00:00Z",
+      "start_local": "2026-12-12T10:45:00+01:00",
+      "end_local": "2026-12-12T11:00:00+01:00",
+      "price_per_mwh_eur": 184.45,
+      "price_per_kwh_eur": 0.18444999999999998,
+      "price_per_kwh": 67.9569135,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T10:00:00Z",
+      "end_utc": "2026-12-12T10:15:00Z",
+      "start_local": "2026-12-12T11:00:00+01:00",
+      "end_local": "2026-12-12T11:15:00+01:00",
+      "price_per_mwh_eur": 190.5,
+      "price_per_kwh_eur": 0.1905,
+      "price_per_kwh": 70.18591500000001,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T10:15:00Z",
+      "end_utc": "2026-12-12T10:30:00Z",
+      "start_local": "2026-12-12T11:15:00+01:00",
+      "end_local": "2026-12-12T11:30:00+01:00",
+      "price_per_mwh_eur": 187.53,
+      "price_per_kwh_eur": 0.18753,
+      "price_per_kwh": 69.09167790000001,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T10:30:00Z",
+      "end_utc": "2026-12-12T10:45:00Z",
+      "start_local": "2026-12-12T11:30:00+01:00",
+      "end_local": "2026-12-12T11:45:00+01:00",
+      "price_per_mwh_eur": 186.11,
+      "price_per_kwh_eur": 0.18611000000000003,
+      "price_per_kwh": 68.56850730000001,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T10:45:00Z",
+      "end_utc": "2026-12-12T11:00:00Z",
+      "start_local": "2026-12-12T11:45:00+01:00",
+      "end_local": "2026-12-12T12:00:00+01:00",
+      "price_per_mwh_eur": 178.19,
+      "price_per_kwh_eur": 0.17819,
+      "price_per_kwh": 65.65054169999999,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T11:00:00Z",
+      "end_utc": "2026-12-12T11:15:00Z",
+      "start_local": "2026-12-12T12:00:00+01:00",
+      "end_local": "2026-12-12T12:15:00+01:00",
+      "price_per_mwh_eur": 185.92,
+      "price_per_kwh_eur": 0.18591999999999997,
+      "price_per_kwh": 68.49850559999999,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T11:15:00Z",
+      "end_utc": "2026-12-12T11:30:00Z",
+      "start_local": "2026-12-12T12:15:00+01:00",
+      "end_local": "2026-12-12T12:30:00+01:00",
+      "price_per_mwh_eur": 183.32,
+      "price_per_kwh_eur": 0.18331999999999998,
+      "price_per_kwh": 67.5405876,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T11:30:00Z",
+      "end_utc": "2026-12-12T11:45:00Z",
+      "start_local": "2026-12-12T12:30:00+01:00",
+      "end_local": "2026-12-12T12:45:00+01:00",
+      "price_per_mwh_eur": 182.66,
+      "price_per_kwh_eur": 0.18266,
+      "price_per_kwh": 67.2974238,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T11:45:00Z",
+      "end_utc": "2026-12-12T12:00:00Z",
+      "start_local": "2026-12-12T12:45:00+01:00",
+      "end_local": "2026-12-12T13:00:00+01:00",
+      "price_per_mwh_eur": 177.62,
+      "price_per_kwh_eur": 0.17762,
+      "price_per_kwh": 65.4405366,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T12:00:00Z",
+      "end_utc": "2026-12-12T12:15:00Z",
+      "start_local": "2026-12-12T13:00:00+01:00",
+      "end_local": "2026-12-12T13:15:00+01:00",
+      "price_per_mwh_eur": 177.0,
+      "price_per_kwh_eur": 0.177,
+      "price_per_kwh": 65.21211,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T12:15:00Z",
+      "end_utc": "2026-12-12T12:30:00Z",
+      "start_local": "2026-12-12T13:15:00+01:00",
+      "end_local": "2026-12-12T13:30:00+01:00",
+      "price_per_mwh_eur": 177.52,
+      "price_per_kwh_eur": 0.17752,
+      "price_per_kwh": 65.40369360000001,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T12:30:00Z",
+      "end_utc": "2026-12-12T12:45:00Z",
+      "start_local": "2026-12-12T13:30:00+01:00",
+      "end_local": "2026-12-12T13:45:00+01:00",
+      "price_per_mwh_eur": 179.0,
+      "price_per_kwh_eur": 0.179,
+      "price_per_kwh": 65.94897,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T12:45:00Z",
+      "end_utc": "2026-12-12T13:00:00Z",
+      "start_local": "2026-12-12T13:45:00+01:00",
+      "end_local": "2026-12-12T14:00:00+01:00",
+      "price_per_mwh_eur": 177.4,
+      "price_per_kwh_eur": 0.1774,
+      "price_per_kwh": 65.359482,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T13:00:00Z",
+      "end_utc": "2026-12-12T13:15:00Z",
+      "start_local": "2026-12-12T14:00:00+01:00",
+      "end_local": "2026-12-12T14:15:00+01:00",
+      "price_per_mwh_eur": 184.0,
+      "price_per_kwh_eur": 0.184,
+      "price_per_kwh": 67.79112,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T13:15:00Z",
+      "end_utc": "2026-12-12T13:30:00Z",
+      "start_local": "2026-12-12T14:15:00+01:00",
+      "end_local": "2026-12-12T14:30:00+01:00",
+      "price_per_mwh_eur": 203.99,
+      "price_per_kwh_eur": 0.20399,
+      "price_per_kwh": 75.1560357,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T13:30:00Z",
+      "end_utc": "2026-12-12T13:45:00Z",
+      "start_local": "2026-12-12T14:30:00+01:00",
+      "end_local": "2026-12-12T14:45:00+01:00",
+      "price_per_mwh_eur": 223.01,
+      "price_per_kwh_eur": 0.22300999999999999,
+      "price_per_kwh": 82.1635743,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T13:45:00Z",
+      "end_utc": "2026-12-12T14:00:00Z",
+      "start_local": "2026-12-12T14:45:00+01:00",
+      "end_local": "2026-12-12T15:00:00+01:00",
+      "price_per_mwh_eur": 285.02,
+      "price_per_kwh_eur": 0.28502,
+      "price_per_kwh": 105.0099186,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T14:00:00Z",
+      "end_utc": "2026-12-12T14:15:00Z",
+      "start_local": "2026-12-12T15:00:00+01:00",
+      "end_local": "2026-12-12T15:15:00+01:00",
+      "price_per_mwh_eur": 235.68,
+      "price_per_kwh_eur": 0.23568,
+      "price_per_kwh": 86.8315824,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T14:15:00Z",
+      "end_utc": "2026-12-12T14:30:00Z",
+      "start_local": "2026-12-12T15:15:00+01:00",
+      "end_local": "2026-12-12T15:30:00+01:00",
+      "price_per_mwh_eur": 249.98,
+      "price_per_kwh_eur": 0.24997999999999998,
+      "price_per_kwh": 92.1001314,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T14:30:00Z",
+      "end_utc": "2026-12-12T14:45:00Z",
+      "start_local": "2026-12-12T15:30:00+01:00",
+      "end_local": "2026-12-12T15:45:00+01:00",
+      "price_per_mwh_eur": 253.16,
+      "price_per_kwh_eur": 0.25316,
+      "price_per_kwh": 93.2717388,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T14:45:00Z",
+      "end_utc": "2026-12-12T15:00:00Z",
+      "start_local": "2026-12-12T15:45:00+01:00",
+      "end_local": "2026-12-12T16:00:00+01:00",
+      "price_per_mwh_eur": 270.8,
+      "price_per_kwh_eur": 0.2708,
+      "price_per_kwh": 99.770844,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T15:00:00Z",
+      "end_utc": "2026-12-12T15:15:00Z",
+      "start_local": "2026-12-12T16:00:00+01:00",
+      "end_local": "2026-12-12T16:15:00+01:00",
+      "price_per_mwh_eur": 294.55,
+      "price_per_kwh_eur": 0.29455000000000003,
+      "price_per_kwh": 108.52105650000001,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T15:15:00Z",
+      "end_utc": "2026-12-12T15:30:00Z",
+      "start_local": "2026-12-12T16:15:00+01:00",
+      "end_local": "2026-12-12T16:30:00+01:00",
+      "price_per_mwh_eur": 298.2,
+      "price_per_kwh_eur": 0.29819999999999997,
+      "price_per_kwh": 109.86582599999998,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T15:30:00Z",
+      "end_utc": "2026-12-12T15:45:00Z",
+      "start_local": "2026-12-12T16:30:00+01:00",
+      "end_local": "2026-12-12T16:45:00+01:00",
+      "price_per_mwh_eur": 296.02,
+      "price_per_kwh_eur": 0.29602,
+      "price_per_kwh": 109.0626486,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T15:45:00Z",
+      "end_utc": "2026-12-12T16:00:00Z",
+      "start_local": "2026-12-12T16:45:00+01:00",
+      "end_local": "2026-12-12T17:00:00+01:00",
+      "price_per_mwh_eur": 262.67,
+      "price_per_kwh_eur": 0.26267,
+      "price_per_kwh": 96.77550810000001,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T16:00:00Z",
+      "end_utc": "2026-12-12T16:15:00Z",
+      "start_local": "2026-12-12T17:00:00+01:00",
+      "end_local": "2026-12-12T17:15:00+01:00",
+      "price_per_mwh_eur": 292.31,
+      "price_per_kwh_eur": 0.29231,
+      "price_per_kwh": 107.69577330000001,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T16:15:00Z",
+      "end_utc": "2026-12-12T16:30:00Z",
+      "start_local": "2026-12-12T17:15:00+01:00",
+      "end_local": "2026-12-12T17:30:00+01:00",
+      "price_per_mwh_eur": 268.4,
+      "price_per_kwh_eur": 0.26839999999999997,
+      "price_per_kwh": 98.88661199999999,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T16:30:00Z",
+      "end_utc": "2026-12-12T16:45:00Z",
+      "start_local": "2026-12-12T17:30:00+01:00",
+      "end_local": "2026-12-12T17:45:00+01:00",
+      "price_per_mwh_eur": 266.43,
+      "price_per_kwh_eur": 0.26643,
+      "price_per_kwh": 98.1608049,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T16:45:00Z",
+      "end_utc": "2026-12-12T17:00:00Z",
+      "start_local": "2026-12-12T17:45:00+01:00",
+      "end_local": "2026-12-12T18:00:00+01:00",
+      "price_per_mwh_eur": 264.01,
+      "price_per_kwh_eur": 0.26400999999999997,
+      "price_per_kwh": 97.26920429999998,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T17:00:00Z",
+      "end_utc": "2026-12-12T17:15:00Z",
+      "start_local": "2026-12-12T18:00:00+01:00",
+      "end_local": "2026-12-12T18:15:00+01:00",
+      "price_per_mwh_eur": 267.43,
+      "price_per_kwh_eur": 0.26743,
+      "price_per_kwh": 98.5292349,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T17:15:00Z",
+      "end_utc": "2026-12-12T17:30:00Z",
+      "start_local": "2026-12-12T18:15:00+01:00",
+      "end_local": "2026-12-12T18:30:00+01:00",
+      "price_per_mwh_eur": 267.22,
+      "price_per_kwh_eur": 0.26722,
+      "price_per_kwh": 98.45186460000001,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T17:30:00Z",
+      "end_utc": "2026-12-12T17:45:00Z",
+      "start_local": "2026-12-12T18:30:00+01:00",
+      "end_local": "2026-12-12T18:45:00+01:00",
+      "price_per_mwh_eur": 267.98,
+      "price_per_kwh_eur": 0.26798,
+      "price_per_kwh": 98.7318714,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T17:45:00Z",
+      "end_utc": "2026-12-12T18:00:00Z",
+      "start_local": "2026-12-12T18:45:00+01:00",
+      "end_local": "2026-12-12T19:00:00+01:00",
+      "price_per_mwh_eur": 263.08,
+      "price_per_kwh_eur": 0.26308,
+      "price_per_kwh": 96.92656439999999,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T18:00:00Z",
+      "end_utc": "2026-12-12T18:15:00Z",
+      "start_local": "2026-12-12T19:00:00+01:00",
+      "end_local": "2026-12-12T19:15:00+01:00",
+      "price_per_mwh_eur": 266.89,
+      "price_per_kwh_eur": 0.26688999999999996,
+      "price_per_kwh": 98.33028269999998,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T18:15:00Z",
+      "end_utc": "2026-12-12T18:30:00Z",
+      "start_local": "2026-12-12T19:15:00+01:00",
+      "end_local": "2026-12-12T19:30:00+01:00",
+      "price_per_mwh_eur": 268.52,
+      "price_per_kwh_eur": 0.26852,
+      "price_per_kwh": 98.9308236,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T18:30:00Z",
+      "end_utc": "2026-12-12T18:45:00Z",
+      "start_local": "2026-12-12T19:30:00+01:00",
+      "end_local": "2026-12-12T19:45:00+01:00",
+      "price_per_mwh_eur": 253.82,
+      "price_per_kwh_eur": 0.25382,
+      "price_per_kwh": 93.5149026,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T18:45:00Z",
+      "end_utc": "2026-12-12T19:00:00Z",
+      "start_local": "2026-12-12T19:45:00+01:00",
+      "end_local": "2026-12-12T20:00:00+01:00",
+      "price_per_mwh_eur": 260.96,
+      "price_per_kwh_eur": 0.26095999999999997,
+      "price_per_kwh": 96.14549279999999,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T19:00:00Z",
+      "end_utc": "2026-12-12T19:15:00Z",
+      "start_local": "2026-12-12T20:00:00+01:00",
+      "end_local": "2026-12-12T20:15:00+01:00",
+      "price_per_mwh_eur": 264.0,
+      "price_per_kwh_eur": 0.264,
+      "price_per_kwh": 97.26552000000001,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T19:15:00Z",
+      "end_utc": "2026-12-12T19:30:00Z",
+      "start_local": "2026-12-12T20:15:00+01:00",
+      "end_local": "2026-12-12T20:30:00+01:00",
+      "price_per_mwh_eur": 250.99,
+      "price_per_kwh_eur": 0.25099,
+      "price_per_kwh": 92.4722457,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T19:30:00Z",
+      "end_utc": "2026-12-12T19:45:00Z",
+      "start_local": "2026-12-12T20:30:00+01:00",
+      "end_local": "2026-12-12T20:45:00+01:00",
+      "price_per_mwh_eur": 240.26,
+      "price_per_kwh_eur": 0.24026,
+      "price_per_kwh": 88.51899180000001,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T19:45:00Z",
+      "end_utc": "2026-12-12T20:00:00Z",
+      "start_local": "2026-12-12T20:45:00+01:00",
+      "end_local": "2026-12-12T21:00:00+01:00",
+      "price_per_mwh_eur": 231.04,
+      "price_per_kwh_eur": 0.23104,
+      "price_per_kwh": 85.1220672,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T20:00:00Z",
+      "end_utc": "2026-12-12T20:15:00Z",
+      "start_local": "2026-12-12T21:00:00+01:00",
+      "end_local": "2026-12-12T21:15:00+01:00",
+      "price_per_mwh_eur": 261.27,
+      "price_per_kwh_eur": 0.26127,
+      "price_per_kwh": 96.2597061,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T20:15:00Z",
+      "end_utc": "2026-12-12T20:30:00Z",
+      "start_local": "2026-12-12T21:15:00+01:00",
+      "end_local": "2026-12-12T21:30:00+01:00",
+      "price_per_mwh_eur": 234.32,
+      "price_per_kwh_eur": 0.23432,
+      "price_per_kwh": 86.33051760000001,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T20:30:00Z",
+      "end_utc": "2026-12-12T20:45:00Z",
+      "start_local": "2026-12-12T21:30:00+01:00",
+      "end_local": "2026-12-12T21:45:00+01:00",
+      "price_per_mwh_eur": 229.4,
+      "price_per_kwh_eur": 0.2294,
+      "price_per_kwh": 84.517842,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T20:45:00Z",
+      "end_utc": "2026-12-12T21:00:00Z",
+      "start_local": "2026-12-12T21:45:00+01:00",
+      "end_local": "2026-12-12T22:00:00+01:00",
+      "price_per_mwh_eur": 214.99,
+      "price_per_kwh_eur": 0.21499000000000001,
+      "price_per_kwh": 79.2087657,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T21:00:00Z",
+      "end_utc": "2026-12-12T21:15:00Z",
+      "start_local": "2026-12-12T22:00:00+01:00",
+      "end_local": "2026-12-12T22:15:00+01:00",
+      "price_per_mwh_eur": 227.76,
+      "price_per_kwh_eur": 0.22776,
+      "price_per_kwh": 83.9136168,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T21:15:00Z",
+      "end_utc": "2026-12-12T21:30:00Z",
+      "start_local": "2026-12-12T22:15:00+01:00",
+      "end_local": "2026-12-12T22:30:00+01:00",
+      "price_per_mwh_eur": 221.75,
+      "price_per_kwh_eur": 0.22175,
+      "price_per_kwh": 81.6993525,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T21:30:00Z",
+      "end_utc": "2026-12-12T21:45:00Z",
+      "start_local": "2026-12-12T22:30:00+01:00",
+      "end_local": "2026-12-12T22:45:00+01:00",
+      "price_per_mwh_eur": 216.88,
+      "price_per_kwh_eur": 0.21688,
+      "price_per_kwh": 79.9050984,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T21:45:00Z",
+      "end_utc": "2026-12-12T22:00:00Z",
+      "start_local": "2026-12-12T22:45:00+01:00",
+      "end_local": "2026-12-12T23:00:00+01:00",
+      "price_per_mwh_eur": 207.76,
+      "price_per_kwh_eur": 0.20776,
+      "price_per_kwh": 76.5450168,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T22:00:00Z",
+      "end_utc": "2026-12-12T22:15:00Z",
+      "start_local": "2026-12-12T23:00:00+01:00",
+      "end_local": "2026-12-12T23:15:00+01:00",
+      "price_per_mwh_eur": 211.56,
+      "price_per_kwh_eur": 0.21156,
+      "price_per_kwh": 77.9450508,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T22:15:00Z",
+      "end_utc": "2026-12-12T22:30:00Z",
+      "start_local": "2026-12-12T23:15:00+01:00",
+      "end_local": "2026-12-12T23:30:00+01:00",
+      "price_per_mwh_eur": 203.24,
+      "price_per_kwh_eur": 0.20324,
+      "price_per_kwh": 74.8797132,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T22:30:00Z",
+      "end_utc": "2026-12-12T22:45:00Z",
+      "start_local": "2026-12-12T23:30:00+01:00",
+      "end_local": "2026-12-12T23:45:00+01:00",
+      "price_per_mwh_eur": 198.39,
+      "price_per_kwh_eur": 0.19838999999999998,
+      "price_per_kwh": 73.0928277,
+      "currency": "HUF"
+    },
+    {
+      "start_utc": "2026-12-12T22:45:00Z",
+      "end_utc": "2026-12-12T23:00:00Z",
+      "start_local": "2026-12-12T23:45:00+01:00",
+      "end_local": "2026-12-13T00:00:00+01:00",
+      "price_per_mwh_eur": 193.57,
+      "price_per_kwh_eur": 0.19357,
+      "price_per_kwh": 71.3169951,
       "currency": "HUF"
     }
   ],
@@ -1944,973 +1944,13 @@
       "eic_code": "10YHU-MAVIR----U",
       "prices": [
         {
-          "start_utc": "2026-12-09T23:00:00Z",
-          "end_utc": "2026-12-09T23:15:00Z",
-          "start_local": "2026-12-10T00:00:00+01:00",
-          "end_local": "2026-12-10T00:15:00+01:00",
-          "price_per_mwh_eur": 343.16,
-          "price_per_kwh_eur": 0.34316,
-          "price_per_kwh": 126.1559108,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-09T23:15:00Z",
-          "end_utc": "2026-12-09T23:30:00Z",
-          "start_local": "2026-12-10T00:15:00+01:00",
-          "end_local": "2026-12-10T00:30:00+01:00",
-          "price_per_mwh_eur": 361.36,
-          "price_per_kwh_eur": 0.36136,
-          "price_per_kwh": 132.84677680000001,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-09T23:30:00Z",
-          "end_utc": "2026-12-09T23:45:00Z",
-          "start_local": "2026-12-10T00:30:00+01:00",
-          "end_local": "2026-12-10T00:45:00+01:00",
-          "price_per_mwh_eur": 362.39,
-          "price_per_kwh_eur": 0.36239,
-          "price_per_kwh": 133.2254357,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-09T23:45:00Z",
-          "end_utc": "2026-12-10T00:00:00Z",
-          "start_local": "2026-12-10T00:45:00+01:00",
-          "end_local": "2026-12-10T01:00:00+01:00",
-          "price_per_mwh_eur": 369.42,
-          "price_per_kwh_eur": 0.36942,
-          "price_per_kwh": 135.8098746,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T00:00:00Z",
-          "end_utc": "2026-12-10T00:15:00Z",
-          "start_local": "2026-12-10T01:00:00+01:00",
-          "end_local": "2026-12-10T01:15:00+01:00",
-          "price_per_mwh_eur": 293.13,
-          "price_per_kwh_eur": 0.29313,
-          "price_per_kwh": 107.7633819,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T00:15:00Z",
-          "end_utc": "2026-12-10T00:30:00Z",
-          "start_local": "2026-12-10T01:15:00+01:00",
-          "end_local": "2026-12-10T01:30:00+01:00",
-          "price_per_mwh_eur": 278.87,
-          "price_per_kwh_eur": 0.27887,
-          "price_per_kwh": 102.52097810000001,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T00:30:00Z",
-          "end_utc": "2026-12-10T00:45:00Z",
-          "start_local": "2026-12-10T01:30:00+01:00",
-          "end_local": "2026-12-10T01:45:00+01:00",
-          "price_per_mwh_eur": 276.44,
-          "price_per_kwh_eur": 0.27644,
-          "price_per_kwh": 101.62763720000001,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T00:45:00Z",
-          "end_utc": "2026-12-10T01:00:00Z",
-          "start_local": "2026-12-10T01:45:00+01:00",
-          "end_local": "2026-12-10T02:00:00+01:00",
-          "price_per_mwh_eur": 279.99,
-          "price_per_kwh_eur": 0.27999,
-          "price_per_kwh": 102.93272370000001,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T01:00:00Z",
-          "end_utc": "2026-12-10T01:15:00Z",
-          "start_local": "2026-12-10T02:00:00+01:00",
-          "end_local": "2026-12-10T02:15:00+01:00",
-          "price_per_mwh_eur": 211.01,
-          "price_per_kwh_eur": 0.21101,
-          "price_per_kwh": 77.5736063,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T01:15:00Z",
-          "end_utc": "2026-12-10T01:30:00Z",
-          "start_local": "2026-12-10T02:15:00+01:00",
-          "end_local": "2026-12-10T02:30:00+01:00",
-          "price_per_mwh_eur": 200.55,
-          "price_per_kwh_eur": 0.20055,
-          "price_per_kwh": 73.7281965,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T01:30:00Z",
-          "end_utc": "2026-12-10T01:45:00Z",
-          "start_local": "2026-12-10T02:30:00+01:00",
-          "end_local": "2026-12-10T02:45:00+01:00",
-          "price_per_mwh_eur": 195.44,
-          "price_per_kwh_eur": 0.19544,
-          "price_per_kwh": 71.8496072,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T01:45:00Z",
-          "end_utc": "2026-12-10T02:00:00Z",
-          "start_local": "2026-12-10T02:45:00+01:00",
-          "end_local": "2026-12-10T03:00:00+01:00",
-          "price_per_mwh_eur": 196.23,
-          "price_per_kwh_eur": 0.19623,
-          "price_per_kwh": 72.14003489999999,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T02:00:00Z",
-          "end_utc": "2026-12-10T02:15:00Z",
-          "start_local": "2026-12-10T03:00:00+01:00",
-          "end_local": "2026-12-10T03:15:00+01:00",
-          "price_per_mwh_eur": 299.22,
-          "price_per_kwh_eur": 0.29922000000000004,
-          "price_per_kwh": 110.00224860000002,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T02:15:00Z",
-          "end_utc": "2026-12-10T02:30:00Z",
-          "start_local": "2026-12-10T03:15:00+01:00",
-          "end_local": "2026-12-10T03:30:00+01:00",
-          "price_per_mwh_eur": 288.19,
-          "price_per_kwh_eur": 0.28819,
-          "price_per_kwh": 105.9472897,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T02:30:00Z",
-          "end_utc": "2026-12-10T02:45:00Z",
-          "start_local": "2026-12-10T03:30:00+01:00",
-          "end_local": "2026-12-10T03:45:00+01:00",
-          "price_per_mwh_eur": 276.67,
-          "price_per_kwh_eur": 0.27667,
-          "price_per_kwh": 101.71219210000001,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T02:45:00Z",
-          "end_utc": "2026-12-10T03:00:00Z",
-          "start_local": "2026-12-10T03:45:00+01:00",
-          "end_local": "2026-12-10T04:00:00+01:00",
-          "price_per_mwh_eur": 267.86,
-          "price_per_kwh_eur": 0.26786,
-          "price_per_kwh": 98.4733718,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T03:00:00Z",
-          "end_utc": "2026-12-10T03:15:00Z",
-          "start_local": "2026-12-10T04:00:00+01:00",
-          "end_local": "2026-12-10T04:15:00+01:00",
-          "price_per_mwh_eur": 365.3,
-          "price_per_kwh_eur": 0.3653,
-          "price_per_kwh": 134.295239,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T03:15:00Z",
-          "end_utc": "2026-12-10T03:30:00Z",
-          "start_local": "2026-12-10T04:15:00+01:00",
-          "end_local": "2026-12-10T04:30:00+01:00",
-          "price_per_mwh_eur": 365.29,
-          "price_per_kwh_eur": 0.36529,
-          "price_per_kwh": 134.2915627,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T03:30:00Z",
-          "end_utc": "2026-12-10T03:45:00Z",
-          "start_local": "2026-12-10T04:30:00+01:00",
-          "end_local": "2026-12-10T04:45:00+01:00",
-          "price_per_mwh_eur": 332.49,
-          "price_per_kwh_eur": 0.33249,
-          "price_per_kwh": 122.2332987,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T03:45:00Z",
-          "end_utc": "2026-12-10T04:00:00Z",
-          "start_local": "2026-12-10T04:45:00+01:00",
-          "end_local": "2026-12-10T05:00:00+01:00",
-          "price_per_mwh_eur": 314.32,
-          "price_per_kwh_eur": 0.31432,
-          "price_per_kwh": 115.55346159999999,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T04:00:00Z",
-          "end_utc": "2026-12-10T04:15:00Z",
-          "start_local": "2026-12-10T05:00:00+01:00",
-          "end_local": "2026-12-10T05:15:00+01:00",
-          "price_per_mwh_eur": 192.53,
-          "price_per_kwh_eur": 0.19253,
-          "price_per_kwh": 70.7798039,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T04:15:00Z",
-          "end_utc": "2026-12-10T04:30:00Z",
-          "start_local": "2026-12-10T05:15:00+01:00",
-          "end_local": "2026-12-10T05:30:00+01:00",
-          "price_per_mwh_eur": 211.4,
-          "price_per_kwh_eur": 0.2114,
-          "price_per_kwh": 77.716982,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T04:30:00Z",
-          "end_utc": "2026-12-10T04:45:00Z",
-          "start_local": "2026-12-10T05:30:00+01:00",
-          "end_local": "2026-12-10T05:45:00+01:00",
-          "price_per_mwh_eur": 215.06,
-          "price_per_kwh_eur": 0.21506,
-          "price_per_kwh": 79.0625078,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T04:45:00Z",
-          "end_utc": "2026-12-10T05:00:00Z",
-          "start_local": "2026-12-10T05:45:00+01:00",
-          "end_local": "2026-12-10T06:00:00+01:00",
-          "price_per_mwh_eur": 228.17,
-          "price_per_kwh_eur": 0.22816999999999998,
-          "price_per_kwh": 83.8821371,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T05:00:00Z",
-          "end_utc": "2026-12-10T05:15:00Z",
-          "start_local": "2026-12-10T06:00:00+01:00",
-          "end_local": "2026-12-10T06:15:00+01:00",
-          "price_per_mwh_eur": 365.0,
-          "price_per_kwh_eur": 0.365,
-          "price_per_kwh": 134.18495,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T05:15:00Z",
-          "end_utc": "2026-12-10T05:30:00Z",
-          "start_local": "2026-12-10T06:15:00+01:00",
-          "end_local": "2026-12-10T06:30:00+01:00",
-          "price_per_mwh_eur": 483.48,
-          "price_per_kwh_eur": 0.48348,
-          "price_per_kwh": 177.7417524,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T05:30:00Z",
-          "end_utc": "2026-12-10T05:45:00Z",
-          "start_local": "2026-12-10T06:30:00+01:00",
-          "end_local": "2026-12-10T06:45:00+01:00",
-          "price_per_mwh_eur": 517.16,
-          "price_per_kwh_eur": 0.51716,
-          "price_per_kwh": 190.12353079999997,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T05:45:00Z",
-          "end_utc": "2026-12-10T06:00:00Z",
-          "start_local": "2026-12-10T06:45:00+01:00",
-          "end_local": "2026-12-10T07:00:00+01:00",
-          "price_per_mwh_eur": 569.79,
-          "price_per_kwh_eur": 0.56979,
-          "price_per_kwh": 209.4718977,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T06:00:00Z",
-          "end_utc": "2026-12-10T06:15:00Z",
-          "start_local": "2026-12-10T07:00:00+01:00",
-          "end_local": "2026-12-10T07:15:00+01:00",
-          "price_per_mwh_eur": 599.06,
-          "price_per_kwh_eur": 0.5990599999999999,
-          "price_per_kwh": 220.23242779999998,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T06:15:00Z",
-          "end_utc": "2026-12-10T06:30:00Z",
-          "start_local": "2026-12-10T07:15:00+01:00",
-          "end_local": "2026-12-10T07:30:00+01:00",
-          "price_per_mwh_eur": 608.28,
-          "price_per_kwh_eur": 0.6082799999999999,
-          "price_per_kwh": 223.62197639999997,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T06:30:00Z",
-          "end_utc": "2026-12-10T06:45:00Z",
-          "start_local": "2026-12-10T07:30:00+01:00",
-          "end_local": "2026-12-10T07:45:00+01:00",
-          "price_per_mwh_eur": 596.31,
-          "price_per_kwh_eur": 0.5963099999999999,
-          "price_per_kwh": 219.22144529999997,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T06:45:00Z",
-          "end_utc": "2026-12-10T07:00:00Z",
-          "start_local": "2026-12-10T07:45:00+01:00",
-          "end_local": "2026-12-10T08:00:00+01:00",
-          "price_per_mwh_eur": 543.7,
-          "price_per_kwh_eur": 0.5437000000000001,
-          "price_per_kwh": 199.88043100000002,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T07:00:00Z",
-          "end_utc": "2026-12-10T07:15:00Z",
-          "start_local": "2026-12-10T08:00:00+01:00",
-          "end_local": "2026-12-10T08:15:00+01:00",
-          "price_per_mwh_eur": 596.39,
-          "price_per_kwh_eur": 0.59639,
-          "price_per_kwh": 219.2508557,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T07:15:00Z",
-          "end_utc": "2026-12-10T07:30:00Z",
-          "start_local": "2026-12-10T08:15:00+01:00",
-          "end_local": "2026-12-10T08:30:00+01:00",
-          "price_per_mwh_eur": 739.07,
-          "price_per_kwh_eur": 0.73907,
-          "price_per_kwh": 271.7043041,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T07:30:00Z",
-          "end_utc": "2026-12-10T07:45:00Z",
-          "start_local": "2026-12-10T08:30:00+01:00",
-          "end_local": "2026-12-10T08:45:00+01:00",
-          "price_per_mwh_eur": 815.31,
-          "price_per_kwh_eur": 0.81531,
-          "price_per_kwh": 299.7324153,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T07:45:00Z",
-          "end_utc": "2026-12-10T08:00:00Z",
-          "start_local": "2026-12-10T08:45:00+01:00",
-          "end_local": "2026-12-10T09:00:00+01:00",
-          "price_per_mwh_eur": 894.1,
-          "price_per_kwh_eur": 0.8941,
-          "price_per_kwh": 328.697983,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T08:00:00Z",
-          "end_utc": "2026-12-10T08:15:00Z",
-          "start_local": "2026-12-10T09:00:00+01:00",
-          "end_local": "2026-12-10T09:15:00+01:00",
-          "price_per_mwh_eur": 842.23,
-          "price_per_kwh_eur": 0.84223,
-          "price_per_kwh": 309.6290149,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T08:15:00Z",
-          "end_utc": "2026-12-10T08:30:00Z",
-          "start_local": "2026-12-10T09:15:00+01:00",
-          "end_local": "2026-12-10T09:30:00+01:00",
-          "price_per_mwh_eur": 883.77,
-          "price_per_kwh_eur": 0.88377,
-          "price_per_kwh": 324.9003651,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T08:30:00Z",
-          "end_utc": "2026-12-10T08:45:00Z",
-          "start_local": "2026-12-10T09:30:00+01:00",
-          "end_local": "2026-12-10T09:45:00+01:00",
-          "price_per_mwh_eur": 830.15,
-          "price_per_kwh_eur": 0.8301499999999999,
-          "price_per_kwh": 305.1880445,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T08:45:00Z",
-          "end_utc": "2026-12-10T09:00:00Z",
-          "start_local": "2026-12-10T09:45:00+01:00",
-          "end_local": "2026-12-10T10:00:00+01:00",
-          "price_per_mwh_eur": 819.34,
-          "price_per_kwh_eur": 0.8193400000000001,
-          "price_per_kwh": 301.2139642,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T09:00:00Z",
-          "end_utc": "2026-12-10T09:15:00Z",
-          "start_local": "2026-12-10T10:00:00+01:00",
-          "end_local": "2026-12-10T10:15:00+01:00",
-          "price_per_mwh_eur": 789.68,
-          "price_per_kwh_eur": 0.7896799999999999,
-          "price_per_kwh": 290.31005839999995,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T09:15:00Z",
-          "end_utc": "2026-12-10T09:30:00Z",
-          "start_local": "2026-12-10T10:15:00+01:00",
-          "end_local": "2026-12-10T10:30:00+01:00",
-          "price_per_mwh_eur": 746.34,
-          "price_per_kwh_eur": 0.74634,
-          "price_per_kwh": 274.3769742,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T09:30:00Z",
-          "end_utc": "2026-12-10T09:45:00Z",
-          "start_local": "2026-12-10T10:30:00+01:00",
-          "end_local": "2026-12-10T10:45:00+01:00",
-          "price_per_mwh_eur": 815.91,
-          "price_per_kwh_eur": 0.8159099999999999,
-          "price_per_kwh": 299.95299329999995,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T09:45:00Z",
-          "end_utc": "2026-12-10T10:00:00Z",
-          "start_local": "2026-12-10T10:45:00+01:00",
-          "end_local": "2026-12-10T11:00:00+01:00",
-          "price_per_mwh_eur": 711.5,
-          "price_per_kwh_eur": 0.7115,
-          "price_per_kwh": 261.568745,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T10:00:00Z",
-          "end_utc": "2026-12-10T10:15:00Z",
-          "start_local": "2026-12-10T11:00:00+01:00",
-          "end_local": "2026-12-10T11:15:00+01:00",
-          "price_per_mwh_eur": 684.12,
-          "price_per_kwh_eur": 0.68412,
-          "price_per_kwh": 251.50303559999998,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T10:15:00Z",
-          "end_utc": "2026-12-10T10:30:00Z",
-          "start_local": "2026-12-10T11:15:00+01:00",
-          "end_local": "2026-12-10T11:30:00+01:00",
-          "price_per_mwh_eur": 682.21,
-          "price_per_kwh_eur": 0.68221,
-          "price_per_kwh": 250.80086229999998,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T10:30:00Z",
-          "end_utc": "2026-12-10T10:45:00Z",
-          "start_local": "2026-12-10T11:30:00+01:00",
-          "end_local": "2026-12-10T11:45:00+01:00",
-          "price_per_mwh_eur": 663.36,
-          "price_per_kwh_eur": 0.6633600000000001,
-          "price_per_kwh": 243.8710368,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T10:45:00Z",
-          "end_utc": "2026-12-10T11:00:00Z",
-          "start_local": "2026-12-10T11:45:00+01:00",
-          "end_local": "2026-12-10T12:00:00+01:00",
-          "price_per_mwh_eur": 640.35,
-          "price_per_kwh_eur": 0.64035,
-          "price_per_kwh": 235.4118705,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T11:00:00Z",
-          "end_utc": "2026-12-10T11:15:00Z",
-          "start_local": "2026-12-10T12:00:00+01:00",
-          "end_local": "2026-12-10T12:15:00+01:00",
-          "price_per_mwh_eur": 760.26,
-          "price_per_kwh_eur": 0.7602599999999999,
-          "price_per_kwh": 279.4943838,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T11:15:00Z",
-          "end_utc": "2026-12-10T11:30:00Z",
-          "start_local": "2026-12-10T12:15:00+01:00",
-          "end_local": "2026-12-10T12:30:00+01:00",
-          "price_per_mwh_eur": 705.13,
-          "price_per_kwh_eur": 0.70513,
-          "price_per_kwh": 259.2269419,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T11:30:00Z",
-          "end_utc": "2026-12-10T11:45:00Z",
-          "start_local": "2026-12-10T12:30:00+01:00",
-          "end_local": "2026-12-10T12:45:00+01:00",
-          "price_per_mwh_eur": 745.19,
-          "price_per_kwh_eur": 0.74519,
-          "price_per_kwh": 273.9541997,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T11:45:00Z",
-          "end_utc": "2026-12-10T12:00:00Z",
-          "start_local": "2026-12-10T12:45:00+01:00",
-          "end_local": "2026-12-10T13:00:00+01:00",
-          "price_per_mwh_eur": 741.49,
-          "price_per_kwh_eur": 0.74149,
-          "price_per_kwh": 272.5939687,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T12:00:00Z",
-          "end_utc": "2026-12-10T12:15:00Z",
-          "start_local": "2026-12-10T13:00:00+01:00",
-          "end_local": "2026-12-10T13:15:00+01:00",
-          "price_per_mwh_eur": 790.53,
-          "price_per_kwh_eur": 0.79053,
-          "price_per_kwh": 290.6225439,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T12:15:00Z",
-          "end_utc": "2026-12-10T12:30:00Z",
-          "start_local": "2026-12-10T13:15:00+01:00",
-          "end_local": "2026-12-10T13:30:00+01:00",
-          "price_per_mwh_eur": 699.07,
-          "price_per_kwh_eur": 0.6990700000000001,
-          "price_per_kwh": 256.9991041,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T12:30:00Z",
-          "end_utc": "2026-12-10T12:45:00Z",
-          "start_local": "2026-12-10T13:30:00+01:00",
-          "end_local": "2026-12-10T13:45:00+01:00",
-          "price_per_mwh_eur": 633.25,
-          "price_per_kwh_eur": 0.63325,
-          "price_per_kwh": 232.8016975,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T12:45:00Z",
-          "end_utc": "2026-12-10T13:00:00Z",
-          "start_local": "2026-12-10T13:45:00+01:00",
-          "end_local": "2026-12-10T14:00:00+01:00",
-          "price_per_mwh_eur": 668.27,
-          "price_per_kwh_eur": 0.66827,
-          "price_per_kwh": 245.6761001,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T13:00:00Z",
-          "end_utc": "2026-12-10T13:15:00Z",
-          "start_local": "2026-12-10T14:00:00+01:00",
-          "end_local": "2026-12-10T14:15:00+01:00",
-          "price_per_mwh_eur": 650.83,
-          "price_per_kwh_eur": 0.65083,
-          "price_per_kwh": 239.2646329,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T13:15:00Z",
-          "end_utc": "2026-12-10T13:30:00Z",
-          "start_local": "2026-12-10T14:15:00+01:00",
-          "end_local": "2026-12-10T14:30:00+01:00",
-          "price_per_mwh_eur": 795.76,
-          "price_per_kwh_eur": 0.79576,
-          "price_per_kwh": 292.5452488,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T13:30:00Z",
-          "end_utc": "2026-12-10T13:45:00Z",
-          "start_local": "2026-12-10T14:30:00+01:00",
-          "end_local": "2026-12-10T14:45:00+01:00",
-          "price_per_mwh_eur": 863.84,
-          "price_per_kwh_eur": 0.86384,
-          "price_per_kwh": 317.5734992,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T13:45:00Z",
-          "end_utc": "2026-12-10T14:00:00Z",
-          "start_local": "2026-12-10T14:45:00+01:00",
-          "end_local": "2026-12-10T15:00:00+01:00",
-          "price_per_mwh_eur": 644.09,
-          "price_per_kwh_eur": 0.64409,
-          "price_per_kwh": 236.78680670000003,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T14:00:00Z",
-          "end_utc": "2026-12-10T14:15:00Z",
-          "start_local": "2026-12-10T15:00:00+01:00",
-          "end_local": "2026-12-10T15:15:00+01:00",
-          "price_per_mwh_eur": 766.11,
-          "price_per_kwh_eur": 0.7661100000000001,
-          "price_per_kwh": 281.6450193,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T14:15:00Z",
-          "end_utc": "2026-12-10T14:30:00Z",
-          "start_local": "2026-12-10T15:15:00+01:00",
-          "end_local": "2026-12-10T15:30:00+01:00",
-          "price_per_mwh_eur": 584.28,
-          "price_per_kwh_eur": 0.58428,
-          "price_per_kwh": 214.7988564,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T14:30:00Z",
-          "end_utc": "2026-12-10T14:45:00Z",
-          "start_local": "2026-12-10T15:30:00+01:00",
-          "end_local": "2026-12-10T15:45:00+01:00",
-          "price_per_mwh_eur": 588.63,
-          "price_per_kwh_eur": 0.58863,
-          "price_per_kwh": 216.3980469,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T14:45:00Z",
-          "end_utc": "2026-12-10T15:00:00Z",
-          "start_local": "2026-12-10T15:45:00+01:00",
-          "end_local": "2026-12-10T16:00:00+01:00",
-          "price_per_mwh_eur": 621.34,
-          "price_per_kwh_eur": 0.62134,
-          "price_per_kwh": 228.4232242,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T15:00:00Z",
-          "end_utc": "2026-12-10T15:15:00Z",
-          "start_local": "2026-12-10T16:00:00+01:00",
-          "end_local": "2026-12-10T16:15:00+01:00",
-          "price_per_mwh_eur": 498.0,
-          "price_per_kwh_eur": 0.498,
-          "price_per_kwh": 183.07974,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T15:15:00Z",
-          "end_utc": "2026-12-10T15:30:00Z",
-          "start_local": "2026-12-10T16:15:00+01:00",
-          "end_local": "2026-12-10T16:30:00+01:00",
-          "price_per_mwh_eur": 489.97,
-          "price_per_kwh_eur": 0.48997,
-          "price_per_kwh": 180.12767110000001,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T15:30:00Z",
-          "end_utc": "2026-12-10T15:45:00Z",
-          "start_local": "2026-12-10T16:30:00+01:00",
-          "end_local": "2026-12-10T16:45:00+01:00",
-          "price_per_mwh_eur": 481.58,
-          "price_per_kwh_eur": 0.48158,
-          "price_per_kwh": 177.0432554,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T15:45:00Z",
-          "end_utc": "2026-12-10T16:00:00Z",
-          "start_local": "2026-12-10T16:45:00+01:00",
-          "end_local": "2026-12-10T17:00:00+01:00",
-          "price_per_mwh_eur": 422.9,
-          "price_per_kwh_eur": 0.4229,
-          "price_per_kwh": 155.470727,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T16:00:00Z",
-          "end_utc": "2026-12-10T16:15:00Z",
-          "start_local": "2026-12-10T17:00:00+01:00",
-          "end_local": "2026-12-10T17:15:00+01:00",
-          "price_per_mwh_eur": 431.69,
-          "price_per_kwh_eur": 0.43169,
-          "price_per_kwh": 158.7021947,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T16:15:00Z",
-          "end_utc": "2026-12-10T16:30:00Z",
-          "start_local": "2026-12-10T17:15:00+01:00",
-          "end_local": "2026-12-10T17:30:00+01:00",
-          "price_per_mwh_eur": 403.92,
-          "price_per_kwh_eur": 0.40392,
-          "price_per_kwh": 148.4931096,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T16:30:00Z",
-          "end_utc": "2026-12-10T16:45:00Z",
-          "start_local": "2026-12-10T17:30:00+01:00",
-          "end_local": "2026-12-10T17:45:00+01:00",
-          "price_per_mwh_eur": 499.3,
-          "price_per_kwh_eur": 0.4993,
-          "price_per_kwh": 183.557659,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T16:45:00Z",
-          "end_utc": "2026-12-10T17:00:00Z",
-          "start_local": "2026-12-10T17:45:00+01:00",
-          "end_local": "2026-12-10T18:00:00+01:00",
-          "price_per_mwh_eur": 557.37,
-          "price_per_kwh_eur": 0.55737,
-          "price_per_kwh": 204.9059331,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T17:00:00Z",
-          "end_utc": "2026-12-10T17:15:00Z",
-          "start_local": "2026-12-10T18:00:00+01:00",
-          "end_local": "2026-12-10T18:15:00+01:00",
-          "price_per_mwh_eur": 599.84,
-          "price_per_kwh_eur": 0.59984,
-          "price_per_kwh": 220.51917920000002,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T17:15:00Z",
-          "end_utc": "2026-12-10T17:30:00Z",
-          "start_local": "2026-12-10T18:15:00+01:00",
-          "end_local": "2026-12-10T18:30:00+01:00",
-          "price_per_mwh_eur": 595.67,
-          "price_per_kwh_eur": 0.5956699999999999,
-          "price_per_kwh": 218.98616209999997,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T17:30:00Z",
-          "end_utc": "2026-12-10T17:45:00Z",
-          "start_local": "2026-12-10T18:30:00+01:00",
-          "end_local": "2026-12-10T18:45:00+01:00",
-          "price_per_mwh_eur": 588.85,
-          "price_per_kwh_eur": 0.58885,
-          "price_per_kwh": 216.4789255,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T17:45:00Z",
-          "end_utc": "2026-12-10T18:00:00Z",
-          "start_local": "2026-12-10T18:45:00+01:00",
-          "end_local": "2026-12-10T19:00:00+01:00",
-          "price_per_mwh_eur": 603.51,
-          "price_per_kwh_eur": 0.60351,
-          "price_per_kwh": 221.86838129999998,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T18:00:00Z",
-          "end_utc": "2026-12-10T18:15:00Z",
-          "start_local": "2026-12-10T19:00:00+01:00",
-          "end_local": "2026-12-10T19:15:00+01:00",
-          "price_per_mwh_eur": 475.19,
-          "price_per_kwh_eur": 0.47519,
-          "price_per_kwh": 174.6940997,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T18:15:00Z",
-          "end_utc": "2026-12-10T18:30:00Z",
-          "start_local": "2026-12-10T19:15:00+01:00",
-          "end_local": "2026-12-10T19:30:00+01:00",
-          "price_per_mwh_eur": 492.0,
-          "price_per_kwh_eur": 0.492,
-          "price_per_kwh": 180.87395999999998,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T18:30:00Z",
-          "end_utc": "2026-12-10T18:45:00Z",
-          "start_local": "2026-12-10T19:30:00+01:00",
-          "end_local": "2026-12-10T19:45:00+01:00",
-          "price_per_mwh_eur": 477.0,
-          "price_per_kwh_eur": 0.477,
-          "price_per_kwh": 175.35951,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T18:45:00Z",
-          "end_utc": "2026-12-10T19:00:00Z",
-          "start_local": "2026-12-10T19:45:00+01:00",
-          "end_local": "2026-12-10T20:00:00+01:00",
-          "price_per_mwh_eur": 586.61,
-          "price_per_kwh_eur": 0.58661,
-          "price_per_kwh": 215.6554343,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T19:00:00Z",
-          "end_utc": "2026-12-10T19:15:00Z",
-          "start_local": "2026-12-10T20:00:00+01:00",
-          "end_local": "2026-12-10T20:15:00+01:00",
-          "price_per_mwh_eur": 630.07,
-          "price_per_kwh_eur": 0.63007,
-          "price_per_kwh": 231.6326341,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T19:15:00Z",
-          "end_utc": "2026-12-10T19:30:00Z",
-          "start_local": "2026-12-10T20:15:00+01:00",
-          "end_local": "2026-12-10T20:30:00+01:00",
-          "price_per_mwh_eur": 594.05,
-          "price_per_kwh_eur": 0.59405,
-          "price_per_kwh": 218.39060149999997,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T19:30:00Z",
-          "end_utc": "2026-12-10T19:45:00Z",
-          "start_local": "2026-12-10T20:30:00+01:00",
-          "end_local": "2026-12-10T20:45:00+01:00",
-          "price_per_mwh_eur": 588.62,
-          "price_per_kwh_eur": 0.58862,
-          "price_per_kwh": 216.3943706,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T19:45:00Z",
-          "end_utc": "2026-12-10T20:00:00Z",
-          "start_local": "2026-12-10T20:45:00+01:00",
-          "end_local": "2026-12-10T21:00:00+01:00",
-          "price_per_mwh_eur": 569.58,
-          "price_per_kwh_eur": 0.5695800000000001,
-          "price_per_kwh": 209.39469540000002,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T20:00:00Z",
-          "end_utc": "2026-12-10T20:15:00Z",
-          "start_local": "2026-12-10T21:00:00+01:00",
-          "end_local": "2026-12-10T21:15:00+01:00",
-          "price_per_mwh_eur": 549.24,
-          "price_per_kwh_eur": 0.5492400000000001,
-          "price_per_kwh": 201.91710120000002,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T20:15:00Z",
-          "end_utc": "2026-12-10T20:30:00Z",
-          "start_local": "2026-12-10T21:15:00+01:00",
-          "end_local": "2026-12-10T21:30:00+01:00",
-          "price_per_mwh_eur": 531.64,
-          "price_per_kwh_eur": 0.53164,
-          "price_per_kwh": 195.4468132,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T20:30:00Z",
-          "end_utc": "2026-12-10T20:45:00Z",
-          "start_local": "2026-12-10T21:30:00+01:00",
-          "end_local": "2026-12-10T21:45:00+01:00",
-          "price_per_mwh_eur": 412.71,
-          "price_per_kwh_eur": 0.41270999999999997,
-          "price_per_kwh": 151.7245773,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T20:45:00Z",
-          "end_utc": "2026-12-10T21:00:00Z",
-          "start_local": "2026-12-10T21:45:00+01:00",
-          "end_local": "2026-12-10T22:00:00+01:00",
-          "price_per_mwh_eur": 361.0,
-          "price_per_kwh_eur": 0.361,
-          "price_per_kwh": 132.71443,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T21:00:00Z",
-          "end_utc": "2026-12-10T21:15:00Z",
-          "start_local": "2026-12-10T22:00:00+01:00",
-          "end_local": "2026-12-10T22:15:00+01:00",
-          "price_per_mwh_eur": 361.56,
-          "price_per_kwh_eur": 0.36156,
-          "price_per_kwh": 132.9203028,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T21:15:00Z",
-          "end_utc": "2026-12-10T21:30:00Z",
-          "start_local": "2026-12-10T22:15:00+01:00",
-          "end_local": "2026-12-10T22:30:00+01:00",
-          "price_per_mwh_eur": 328.23,
-          "price_per_kwh_eur": 0.32823,
-          "price_per_kwh": 120.66719490000001,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T21:30:00Z",
-          "end_utc": "2026-12-10T21:45:00Z",
-          "start_local": "2026-12-10T22:30:00+01:00",
-          "end_local": "2026-12-10T22:45:00+01:00",
-          "price_per_mwh_eur": 304.71,
-          "price_per_kwh_eur": 0.30471,
-          "price_per_kwh": 112.02053729999999,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T21:45:00Z",
-          "end_utc": "2026-12-10T22:00:00Z",
-          "start_local": "2026-12-10T22:45:00+01:00",
-          "end_local": "2026-12-10T23:00:00+01:00",
-          "price_per_mwh_eur": 319.95,
-          "price_per_kwh_eur": 0.31995,
-          "price_per_kwh": 117.62321850000001,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T22:00:00Z",
-          "end_utc": "2026-12-10T22:15:00Z",
-          "start_local": "2026-12-10T23:00:00+01:00",
-          "end_local": "2026-12-10T23:15:00+01:00",
-          "price_per_mwh_eur": 328.32,
-          "price_per_kwh_eur": 0.32832,
-          "price_per_kwh": 120.7002816,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T22:15:00Z",
-          "end_utc": "2026-12-10T22:30:00Z",
-          "start_local": "2026-12-10T23:15:00+01:00",
-          "end_local": "2026-12-10T23:30:00+01:00",
-          "price_per_mwh_eur": 323.14,
-          "price_per_kwh_eur": 0.32314,
-          "price_per_kwh": 118.79595819999999,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T22:30:00Z",
-          "end_utc": "2026-12-10T22:45:00Z",
-          "start_local": "2026-12-10T23:30:00+01:00",
-          "end_local": "2026-12-10T23:45:00+01:00",
-          "price_per_mwh_eur": 294.86,
-          "price_per_kwh_eur": 0.29486,
-          "price_per_kwh": 108.3993818,
-          "currency": "HUF"
-        },
-        {
-          "start_utc": "2026-12-10T22:45:00Z",
-          "end_utc": "2026-12-10T23:00:00Z",
-          "start_local": "2026-12-10T23:45:00+01:00",
-          "end_local": "2026-12-11T00:00:00+01:00",
-          "price_per_mwh_eur": 253.67,
-          "price_per_kwh_eur": 0.25367,
-          "price_per_kwh": 93.2567021,
-          "currency": "HUF"
-        },
-        {
           "start_utc": "2026-12-10T23:00:00Z",
           "end_utc": "2026-12-10T23:15:00Z",
           "start_local": "2026-12-11T00:00:00+01:00",
           "end_local": "2026-12-11T00:15:00+01:00",
           "price_per_mwh_eur": 295.83,
           "price_per_kwh_eur": 0.29583,
-          "price_per_kwh": 108.75598289999999,
+          "price_per_kwh": 108.9926469,
           "currency": "HUF"
         },
         {
@@ -2920,7 +1960,7 @@
           "end_local": "2026-12-11T00:30:00+01:00",
           "price_per_mwh_eur": 260.65,
           "price_per_kwh_eur": 0.26065,
-          "price_per_kwh": 95.82275949999999,
+          "price_per_kwh": 96.0312795,
           "currency": "HUF"
         },
         {
@@ -2930,7 +1970,7 @@
           "end_local": "2026-12-11T00:45:00+01:00",
           "price_per_mwh_eur": 225.49,
           "price_per_kwh_eur": 0.22549,
-          "price_per_kwh": 82.89688869999999,
+          "price_per_kwh": 83.0772807,
           "currency": "HUF"
         },
         {
@@ -2940,7 +1980,7 @@
           "end_local": "2026-12-11T01:00:00+01:00",
           "price_per_mwh_eur": 220.27,
           "price_per_kwh_eur": 0.22027000000000002,
-          "price_per_kwh": 80.9778601,
+          "price_per_kwh": 81.15407610000001,
           "currency": "HUF"
         },
         {
@@ -2950,7 +1990,7 @@
           "end_local": "2026-12-11T01:15:00+01:00",
           "price_per_mwh_eur": 258.94,
           "price_per_kwh_eur": 0.25894,
-          "price_per_kwh": 95.1941122,
+          "price_per_kwh": 95.4012642,
           "currency": "HUF"
         },
         {
@@ -2960,7 +2000,7 @@
           "end_local": "2026-12-11T01:30:00+01:00",
           "price_per_mwh_eur": 249.54,
           "price_per_kwh_eur": 0.24953999999999998,
-          "price_per_kwh": 91.7383902,
+          "price_per_kwh": 91.93802219999999,
           "currency": "HUF"
         },
         {
@@ -2970,7 +2010,7 @@
           "end_local": "2026-12-11T01:45:00+01:00",
           "price_per_mwh_eur": 229.7,
           "price_per_kwh_eur": 0.2297,
-          "price_per_kwh": 84.444611,
+          "price_per_kwh": 84.628371,
           "currency": "HUF"
         },
         {
@@ -2980,7 +2020,7 @@
           "end_local": "2026-12-11T02:00:00+01:00",
           "price_per_mwh_eur": 209.96,
           "price_per_kwh_eur": 0.20996,
-          "price_per_kwh": 77.1875948,
+          "price_per_kwh": 77.3555628,
           "currency": "HUF"
         },
         {
@@ -2990,7 +2030,7 @@
           "end_local": "2026-12-11T02:15:00+01:00",
           "price_per_mwh_eur": 207.41,
           "price_per_kwh_eur": 0.20740999999999998,
-          "price_per_kwh": 76.25013829999999,
+          "price_per_kwh": 76.4160663,
           "currency": "HUF"
         },
         {
@@ -3000,7 +2040,7 @@
           "end_local": "2026-12-11T02:30:00+01:00",
           "price_per_mwh_eur": 206.35,
           "price_per_kwh_eur": 0.20635,
-          "price_per_kwh": 75.8604505,
+          "price_per_kwh": 76.0255305,
           "currency": "HUF"
         },
         {
@@ -3010,7 +2050,7 @@
           "end_local": "2026-12-11T02:45:00+01:00",
           "price_per_mwh_eur": 194.31,
           "price_per_kwh_eur": 0.19431,
-          "price_per_kwh": 71.43418530000001,
+          "price_per_kwh": 71.5896333,
           "currency": "HUF"
         },
         {
@@ -3020,7 +2060,7 @@
           "end_local": "2026-12-11T03:00:00+01:00",
           "price_per_mwh_eur": 194.99,
           "price_per_kwh_eur": 0.19499,
-          "price_per_kwh": 71.6841737,
+          "price_per_kwh": 71.8401657,
           "currency": "HUF"
         },
         {
@@ -3030,7 +2070,7 @@
           "end_local": "2026-12-11T03:15:00+01:00",
           "price_per_mwh_eur": 187.26,
           "price_per_kwh_eur": 0.18725999999999998,
-          "price_per_kwh": 68.8423938,
+          "price_per_kwh": 68.99220179999999,
           "currency": "HUF"
         },
         {
@@ -3040,7 +2080,7 @@
           "end_local": "2026-12-11T03:30:00+01:00",
           "price_per_mwh_eur": 190.01,
           "price_per_kwh_eur": 0.19000999999999998,
-          "price_per_kwh": 69.8533763,
+          "price_per_kwh": 70.00538429999999,
           "currency": "HUF"
         },
         {
@@ -3050,7 +2090,7 @@
           "end_local": "2026-12-11T03:45:00+01:00",
           "price_per_mwh_eur": 190.0,
           "price_per_kwh_eur": 0.19,
-          "price_per_kwh": 69.8497,
+          "price_per_kwh": 70.0017,
           "currency": "HUF"
         },
         {
@@ -3060,7 +2100,7 @@
           "end_local": "2026-12-11T04:00:00+01:00",
           "price_per_mwh_eur": 190.09,
           "price_per_kwh_eur": 0.19009,
-          "price_per_kwh": 69.8827867,
+          "price_per_kwh": 70.0348587,
           "currency": "HUF"
         },
         {
@@ -3070,7 +2110,7 @@
           "end_local": "2026-12-11T04:15:00+01:00",
           "price_per_mwh_eur": 167.84,
           "price_per_kwh_eur": 0.16784000000000002,
-          "price_per_kwh": 61.70301920000001,
+          "price_per_kwh": 61.83729120000001,
           "currency": "HUF"
         },
         {
@@ -3080,7 +2120,7 @@
           "end_local": "2026-12-11T04:30:00+01:00",
           "price_per_mwh_eur": 185.36,
           "price_per_kwh_eur": 0.18536000000000002,
-          "price_per_kwh": 68.14389680000001,
+          "price_per_kwh": 68.29218480000002,
           "currency": "HUF"
         },
         {
@@ -3090,7 +2130,7 @@
           "end_local": "2026-12-11T04:45:00+01:00",
           "price_per_mwh_eur": 183.88,
           "price_per_kwh_eur": 0.18388,
-          "price_per_kwh": 67.5998044,
+          "price_per_kwh": 67.7469084,
           "currency": "HUF"
         },
         {
@@ -3100,7 +2140,7 @@
           "end_local": "2026-12-11T05:00:00+01:00",
           "price_per_mwh_eur": 200.56,
           "price_per_kwh_eur": 0.20056000000000002,
-          "price_per_kwh": 73.7318728,
+          "price_per_kwh": 73.89232080000001,
           "currency": "HUF"
         },
         {
@@ -3110,7 +2150,7 @@
           "end_local": "2026-12-11T05:15:00+01:00",
           "price_per_mwh_eur": 226.04,
           "price_per_kwh_eur": 0.22604,
-          "price_per_kwh": 83.09908519999999,
+          "price_per_kwh": 83.2799172,
           "currency": "HUF"
         },
         {
@@ -3120,7 +2160,7 @@
           "end_local": "2026-12-11T05:30:00+01:00",
           "price_per_mwh_eur": 240.01,
           "price_per_kwh_eur": 0.24001,
-          "price_per_kwh": 88.2348763,
+          "price_per_kwh": 88.4268843,
           "currency": "HUF"
         },
         {
@@ -3130,7 +2170,7 @@
           "end_local": "2026-12-11T05:45:00+01:00",
           "price_per_mwh_eur": 251.86,
           "price_per_kwh_eur": 0.25186000000000003,
-          "price_per_kwh": 92.59129180000001,
+          "price_per_kwh": 92.7927798,
           "currency": "HUF"
         },
         {
@@ -3140,7 +2180,7 @@
           "end_local": "2026-12-11T06:00:00+01:00",
           "price_per_mwh_eur": 305.62,
           "price_per_kwh_eur": 0.30562,
-          "price_per_kwh": 112.3550806,
+          "price_per_kwh": 112.5995766,
           "currency": "HUF"
         },
         {
@@ -3150,7 +2190,7 @@
           "end_local": "2026-12-11T06:15:00+01:00",
           "price_per_mwh_eur": 330.64,
           "price_per_kwh_eur": 0.33064,
-          "price_per_kwh": 121.55318319999999,
+          "price_per_kwh": 121.8176952,
           "currency": "HUF"
         },
         {
@@ -3160,7 +2200,7 @@
           "end_local": "2026-12-11T06:30:00+01:00",
           "price_per_mwh_eur": 408.7,
           "price_per_kwh_eur": 0.4087,
-          "price_per_kwh": 150.250381,
+          "price_per_kwh": 150.57734100000002,
           "currency": "HUF"
         },
         {
@@ -3170,7 +2210,7 @@
           "end_local": "2026-12-11T06:45:00+01:00",
           "price_per_mwh_eur": 477.69,
           "price_per_kwh_eur": 0.47769,
-          "price_per_kwh": 175.6131747,
+          "price_per_kwh": 175.9953267,
           "currency": "HUF"
         },
         {
@@ -3180,7 +2220,7 @@
           "end_local": "2026-12-11T07:00:00+01:00",
           "price_per_mwh_eur": 368.39,
           "price_per_kwh_eur": 0.36839,
-          "price_per_kwh": 135.4312157,
+          "price_per_kwh": 135.7259277,
           "currency": "HUF"
         },
         {
@@ -3190,7 +2230,7 @@
           "end_local": "2026-12-11T07:15:00+01:00",
           "price_per_mwh_eur": 369.65,
           "price_per_kwh_eur": 0.36965,
-          "price_per_kwh": 135.8944295,
+          "price_per_kwh": 136.1901495,
           "currency": "HUF"
         },
         {
@@ -3200,7 +2240,7 @@
           "end_local": "2026-12-11T07:30:00+01:00",
           "price_per_mwh_eur": 300.08,
           "price_per_kwh_eur": 0.30007999999999996,
-          "price_per_kwh": 110.31841039999998,
+          "price_per_kwh": 110.55847439999998,
           "currency": "HUF"
         },
         {
@@ -3210,7 +2250,7 @@
           "end_local": "2026-12-11T07:45:00+01:00",
           "price_per_mwh_eur": 298.33,
           "price_per_kwh_eur": 0.29833,
-          "price_per_kwh": 109.6750579,
+          "price_per_kwh": 109.9137219,
           "currency": "HUF"
         },
         {
@@ -3220,7 +2260,7 @@
           "end_local": "2026-12-11T08:00:00+01:00",
           "price_per_mwh_eur": 298.94,
           "price_per_kwh_eur": 0.29894,
-          "price_per_kwh": 109.8993122,
+          "price_per_kwh": 110.1384642,
           "currency": "HUF"
         },
         {
@@ -3230,7 +2270,7 @@
           "end_local": "2026-12-11T08:15:00+01:00",
           "price_per_mwh_eur": 295.43,
           "price_per_kwh_eur": 0.29543,
-          "price_per_kwh": 108.6089309,
+          "price_per_kwh": 108.8452749,
           "currency": "HUF"
         },
         {
@@ -3240,7 +2280,7 @@
           "end_local": "2026-12-11T08:30:00+01:00",
           "price_per_mwh_eur": 285.83,
           "price_per_kwh_eur": 0.28583,
-          "price_per_kwh": 105.0796829,
+          "price_per_kwh": 105.30834689999999,
           "currency": "HUF"
         },
         {
@@ -3250,7 +2290,7 @@
           "end_local": "2026-12-11T08:45:00+01:00",
           "price_per_mwh_eur": 274.34,
           "price_per_kwh_eur": 0.27434,
-          "price_per_kwh": 100.85561419999999,
+          "price_per_kwh": 101.07508619999999,
           "currency": "HUF"
         },
         {
@@ -3260,7 +2300,7 @@
           "end_local": "2026-12-11T09:00:00+01:00",
           "price_per_mwh_eur": 222.37,
           "price_per_kwh_eur": 0.22237,
-          "price_per_kwh": 81.7498831,
+          "price_per_kwh": 81.92777910000001,
           "currency": "HUF"
         },
         {
@@ -3270,7 +2310,7 @@
           "end_local": "2026-12-11T09:15:00+01:00",
           "price_per_mwh_eur": 276.92,
           "price_per_kwh_eur": 0.27692,
-          "price_per_kwh": 101.8040996,
+          "price_per_kwh": 102.0256356,
           "currency": "HUF"
         },
         {
@@ -3280,7 +2320,7 @@
           "end_local": "2026-12-11T09:30:00+01:00",
           "price_per_mwh_eur": 251.9,
           "price_per_kwh_eur": 0.2519,
-          "price_per_kwh": 92.605997,
+          "price_per_kwh": 92.807517,
           "currency": "HUF"
         },
         {
@@ -3290,7 +2330,7 @@
           "end_local": "2026-12-11T09:45:00+01:00",
           "price_per_mwh_eur": 248.36,
           "price_per_kwh_eur": 0.24836000000000003,
-          "price_per_kwh": 91.30458680000001,
+          "price_per_kwh": 91.50327480000001,
           "currency": "HUF"
         },
         {
@@ -3300,7 +2340,7 @@
           "end_local": "2026-12-11T10:00:00+01:00",
           "price_per_mwh_eur": 227.87,
           "price_per_kwh_eur": 0.22787000000000002,
-          "price_per_kwh": 83.7718481,
+          "price_per_kwh": 83.95414410000001,
           "currency": "HUF"
         },
         {
@@ -3310,7 +2350,7 @@
           "end_local": "2026-12-11T10:15:00+01:00",
           "price_per_mwh_eur": 260.35,
           "price_per_kwh_eur": 0.26035,
-          "price_per_kwh": 95.71247050000001,
+          "price_per_kwh": 95.92075050000001,
           "currency": "HUF"
         },
         {
@@ -3320,7 +2360,7 @@
           "end_local": "2026-12-11T10:30:00+01:00",
           "price_per_mwh_eur": 229.51,
           "price_per_kwh_eur": 0.22951,
-          "price_per_kwh": 84.3747613,
+          "price_per_kwh": 84.5583693,
           "currency": "HUF"
         },
         {
@@ -3330,7 +2370,7 @@
           "end_local": "2026-12-11T10:45:00+01:00",
           "price_per_mwh_eur": 230.16,
           "price_per_kwh_eur": 0.23016,
-          "price_per_kwh": 84.6137208,
+          "price_per_kwh": 84.7978488,
           "currency": "HUF"
         },
         {
@@ -3340,7 +2380,7 @@
           "end_local": "2026-12-11T11:00:00+01:00",
           "price_per_mwh_eur": 223.44,
           "price_per_kwh_eur": 0.22344,
-          "price_per_kwh": 82.1432472,
+          "price_per_kwh": 82.32199920000001,
           "currency": "HUF"
         },
         {
@@ -3350,7 +2390,7 @@
           "end_local": "2026-12-11T11:15:00+01:00",
           "price_per_mwh_eur": 228.88,
           "price_per_kwh_eur": 0.22888,
-          "price_per_kwh": 84.1431544,
+          "price_per_kwh": 84.3262584,
           "currency": "HUF"
         },
         {
@@ -3360,7 +2400,7 @@
           "end_local": "2026-12-11T11:30:00+01:00",
           "price_per_mwh_eur": 245.19,
           "price_per_kwh_eur": 0.24519,
-          "price_per_kwh": 90.13919969999999,
+          "price_per_kwh": 90.3353517,
           "currency": "HUF"
         },
         {
@@ -3370,7 +2410,7 @@
           "end_local": "2026-12-11T11:45:00+01:00",
           "price_per_mwh_eur": 235.32,
           "price_per_kwh_eur": 0.23532,
-          "price_per_kwh": 86.5106916,
+          "price_per_kwh": 86.6989476,
           "currency": "HUF"
         },
         {
@@ -3380,7 +2420,7 @@
           "end_local": "2026-12-11T12:00:00+01:00",
           "price_per_mwh_eur": 235.36,
           "price_per_kwh_eur": 0.23536,
-          "price_per_kwh": 86.52539680000001,
+          "price_per_kwh": 86.71368480000001,
           "currency": "HUF"
         },
         {
@@ -3390,7 +2430,7 @@
           "end_local": "2026-12-11T12:15:00+01:00",
           "price_per_mwh_eur": 235.0,
           "price_per_kwh_eur": 0.235,
-          "price_per_kwh": 86.39304999999999,
+          "price_per_kwh": 86.58104999999999,
           "currency": "HUF"
         },
         {
@@ -3400,7 +2440,7 @@
           "end_local": "2026-12-11T12:30:00+01:00",
           "price_per_mwh_eur": 229.38,
           "price_per_kwh_eur": 0.22938,
-          "price_per_kwh": 84.3269694,
+          "price_per_kwh": 84.5104734,
           "currency": "HUF"
         },
         {
@@ -3410,7 +2450,7 @@
           "end_local": "2026-12-11T12:45:00+01:00",
           "price_per_mwh_eur": 250.93,
           "price_per_kwh_eur": 0.25093,
-          "price_per_kwh": 92.2493959,
+          "price_per_kwh": 92.4501399,
           "currency": "HUF"
         },
         {
@@ -3420,7 +2460,7 @@
           "end_local": "2026-12-11T13:00:00+01:00",
           "price_per_mwh_eur": 254.25,
           "price_per_kwh_eur": 0.25425,
-          "price_per_kwh": 93.46992749999998,
+          "price_per_kwh": 93.6733275,
           "currency": "HUF"
         },
         {
@@ -3430,7 +2470,7 @@
           "end_local": "2026-12-11T13:15:00+01:00",
           "price_per_mwh_eur": 236.81,
           "price_per_kwh_eur": 0.23681,
-          "price_per_kwh": 87.0584603,
+          "price_per_kwh": 87.2479083,
           "currency": "HUF"
         },
         {
@@ -3440,7 +2480,7 @@
           "end_local": "2026-12-11T13:30:00+01:00",
           "price_per_mwh_eur": 255.07,
           "price_per_kwh_eur": 0.25507,
-          "price_per_kwh": 93.7713841,
+          "price_per_kwh": 93.97544010000001,
           "currency": "HUF"
         },
         {
@@ -3450,7 +2490,7 @@
           "end_local": "2026-12-11T13:45:00+01:00",
           "price_per_mwh_eur": 255.59,
           "price_per_kwh_eur": 0.25559,
-          "price_per_kwh": 93.96255169999999,
+          "price_per_kwh": 94.1670237,
           "currency": "HUF"
         },
         {
@@ -3460,7 +2500,7 @@
           "end_local": "2026-12-11T14:00:00+01:00",
           "price_per_mwh_eur": 272.4,
           "price_per_kwh_eur": 0.2724,
-          "price_per_kwh": 100.142412,
+          "price_per_kwh": 100.360332,
           "currency": "HUF"
         },
         {
@@ -3470,7 +2510,7 @@
           "end_local": "2026-12-11T14:15:00+01:00",
           "price_per_mwh_eur": 215.65,
           "price_per_kwh_eur": 0.21565,
-          "price_per_kwh": 79.2794095,
+          "price_per_kwh": 79.4519295,
           "currency": "HUF"
         },
         {
@@ -3480,7 +2520,7 @@
           "end_local": "2026-12-11T14:30:00+01:00",
           "price_per_mwh_eur": 234.39,
           "price_per_kwh_eur": 0.23439,
-          "price_per_kwh": 86.16879569999999,
+          "price_per_kwh": 86.3563077,
           "currency": "HUF"
         },
         {
@@ -3490,7 +2530,7 @@
           "end_local": "2026-12-11T14:45:00+01:00",
           "price_per_mwh_eur": 276.11,
           "price_per_kwh_eur": 0.27611,
-          "price_per_kwh": 101.5063193,
+          "price_per_kwh": 101.7272073,
           "currency": "HUF"
         },
         {
@@ -3500,7 +2540,7 @@
           "end_local": "2026-12-11T15:00:00+01:00",
           "price_per_mwh_eur": 287.11,
           "price_per_kwh_eur": 0.28711000000000003,
-          "price_per_kwh": 105.5502493,
+          "price_per_kwh": 105.77993730000001,
           "currency": "HUF"
         },
         {
@@ -3510,7 +2550,7 @@
           "end_local": "2026-12-11T15:15:00+01:00",
           "price_per_mwh_eur": 239.92,
           "price_per_kwh_eur": 0.23992,
-          "price_per_kwh": 88.2017896,
+          "price_per_kwh": 88.3937256,
           "currency": "HUF"
         },
         {
@@ -3520,7 +2560,7 @@
           "end_local": "2026-12-11T15:30:00+01:00",
           "price_per_mwh_eur": 254.96,
           "price_per_kwh_eur": 0.25496,
-          "price_per_kwh": 93.7309448,
+          "price_per_kwh": 93.9349128,
           "currency": "HUF"
         },
         {
@@ -3530,7 +2570,7 @@
           "end_local": "2026-12-11T15:45:00+01:00",
           "price_per_mwh_eur": 296.64,
           "price_per_kwh_eur": 0.29663999999999996,
-          "price_per_kwh": 109.05376319999998,
+          "price_per_kwh": 109.29107519999998,
           "currency": "HUF"
         },
         {
@@ -3540,7 +2580,7 @@
           "end_local": "2026-12-11T16:00:00+01:00",
           "price_per_mwh_eur": 319.72,
           "price_per_kwh_eur": 0.31972,
-          "price_per_kwh": 117.5386636,
+          "price_per_kwh": 117.7944396,
           "currency": "HUF"
         },
         {
@@ -3550,7 +2590,7 @@
           "end_local": "2026-12-11T16:15:00+01:00",
           "price_per_mwh_eur": 302.57,
           "price_per_kwh_eur": 0.30257,
-          "price_per_kwh": 111.2338091,
+          "price_per_kwh": 111.47586510000001,
           "currency": "HUF"
         },
         {
@@ -3560,7 +2600,7 @@
           "end_local": "2026-12-11T16:30:00+01:00",
           "price_per_mwh_eur": 303.89,
           "price_per_kwh_eur": 0.30389,
-          "price_per_kwh": 111.71908069999999,
+          "price_per_kwh": 111.9621927,
           "currency": "HUF"
         },
         {
@@ -3570,7 +2610,7 @@
           "end_local": "2026-12-11T16:45:00+01:00",
           "price_per_mwh_eur": 300.83,
           "price_per_kwh_eur": 0.30083,
-          "price_per_kwh": 110.59413289999999,
+          "price_per_kwh": 110.8347969,
           "currency": "HUF"
         },
         {
@@ -3580,7 +2620,7 @@
           "end_local": "2026-12-11T17:00:00+01:00",
           "price_per_mwh_eur": 298.22,
           "price_per_kwh_eur": 0.29822000000000004,
-          "price_per_kwh": 109.63461860000001,
+          "price_per_kwh": 109.87319460000002,
           "currency": "HUF"
         },
         {
@@ -3590,7 +2630,7 @@
           "end_local": "2026-12-11T17:15:00+01:00",
           "price_per_mwh_eur": 293.22,
           "price_per_kwh_eur": 0.29322000000000004,
-          "price_per_kwh": 107.79646860000001,
+          "price_per_kwh": 108.03104460000002,
           "currency": "HUF"
         },
         {
@@ -3600,7 +2640,7 @@
           "end_local": "2026-12-11T17:30:00+01:00",
           "price_per_mwh_eur": 292.92,
           "price_per_kwh_eur": 0.29292,
-          "price_per_kwh": 107.6861796,
+          "price_per_kwh": 107.9205156,
           "currency": "HUF"
         },
         {
@@ -3610,7 +2650,7 @@
           "end_local": "2026-12-11T17:45:00+01:00",
           "price_per_mwh_eur": 296.71,
           "price_per_kwh_eur": 0.29671,
-          "price_per_kwh": 109.07949729999999,
+          "price_per_kwh": 109.31686529999999,
           "currency": "HUF"
         },
         {
@@ -3620,7 +2660,7 @@
           "end_local": "2026-12-11T18:00:00+01:00",
           "price_per_mwh_eur": 264.73,
           "price_per_kwh_eur": 0.26473,
-          "price_per_kwh": 97.3226899,
+          "price_per_kwh": 97.53447390000001,
           "currency": "HUF"
         },
         {
@@ -3630,7 +2670,7 @@
           "end_local": "2026-12-11T18:15:00+01:00",
           "price_per_mwh_eur": 308.92,
           "price_per_kwh_eur": 0.30892000000000003,
-          "price_per_kwh": 113.5682596,
+          "price_per_kwh": 113.81539560000002,
           "currency": "HUF"
         },
         {
@@ -3640,7 +2680,7 @@
           "end_local": "2026-12-11T18:30:00+01:00",
           "price_per_mwh_eur": 315.14,
           "price_per_kwh_eur": 0.31514,
-          "price_per_kwh": 115.85491819999999,
+          "price_per_kwh": 116.1070302,
           "currency": "HUF"
         },
         {
@@ -3650,7 +2690,7 @@
           "end_local": "2026-12-11T18:45:00+01:00",
           "price_per_mwh_eur": 349.93,
           "price_per_kwh_eur": 0.34993,
-          "price_per_kwh": 128.6447659,
+          "price_per_kwh": 128.9247099,
           "currency": "HUF"
         },
         {
@@ -3660,7 +2700,7 @@
           "end_local": "2026-12-11T19:00:00+01:00",
           "price_per_mwh_eur": 383.61,
           "price_per_kwh_eur": 0.38361,
-          "price_per_kwh": 141.0265443,
+          "price_per_kwh": 141.3334323,
           "currency": "HUF"
         },
         {
@@ -3670,7 +2710,7 @@
           "end_local": "2026-12-11T19:15:00+01:00",
           "price_per_mwh_eur": 314.2,
           "price_per_kwh_eur": 0.3142,
-          "price_per_kwh": 115.509346,
+          "price_per_kwh": 115.760706,
           "currency": "HUF"
         },
         {
@@ -3680,7 +2720,7 @@
           "end_local": "2026-12-11T19:30:00+01:00",
           "price_per_mwh_eur": 399.61,
           "price_per_kwh_eur": 0.39961,
-          "price_per_kwh": 146.9086243,
+          "price_per_kwh": 147.2283123,
           "currency": "HUF"
         },
         {
@@ -3690,7 +2730,7 @@
           "end_local": "2026-12-11T19:45:00+01:00",
           "price_per_mwh_eur": 400.12,
           "price_per_kwh_eur": 0.40012000000000003,
-          "price_per_kwh": 147.09611560000002,
+          "price_per_kwh": 147.41621160000003,
           "currency": "HUF"
         },
         {
@@ -3700,7 +2740,7 @@
           "end_local": "2026-12-11T20:00:00+01:00",
           "price_per_mwh_eur": 366.35,
           "price_per_kwh_eur": 0.36635,
-          "price_per_kwh": 134.6812505,
+          "price_per_kwh": 134.9743305,
           "currency": "HUF"
         },
         {
@@ -3710,7 +2750,7 @@
           "end_local": "2026-12-11T20:15:00+01:00",
           "price_per_mwh_eur": 318.91,
           "price_per_kwh_eur": 0.31891,
-          "price_per_kwh": 117.24088330000001,
+          "price_per_kwh": 117.4960113,
           "currency": "HUF"
         },
         {
@@ -3720,7 +2760,7 @@
           "end_local": "2026-12-11T20:30:00+01:00",
           "price_per_mwh_eur": 325.87,
           "price_per_kwh_eur": 0.32587,
-          "price_per_kwh": 119.7995881,
+          "price_per_kwh": 120.0602841,
           "currency": "HUF"
         },
         {
@@ -3730,7 +2770,7 @@
           "end_local": "2026-12-11T20:45:00+01:00",
           "price_per_mwh_eur": 322.82,
           "price_per_kwh_eur": 0.32282,
-          "price_per_kwh": 118.6783166,
+          "price_per_kwh": 118.9365726,
           "currency": "HUF"
         },
         {
@@ -3740,7 +2780,7 @@
           "end_local": "2026-12-11T21:00:00+01:00",
           "price_per_mwh_eur": 297.86,
           "price_per_kwh_eur": 0.29786,
-          "price_per_kwh": 109.5022718,
+          "price_per_kwh": 109.74055980000001,
           "currency": "HUF"
         },
         {
@@ -3750,7 +2790,7 @@
           "end_local": "2026-12-11T21:15:00+01:00",
           "price_per_mwh_eur": 420.7,
           "price_per_kwh_eur": 0.42069999999999996,
-          "price_per_kwh": 154.66194099999998,
+          "price_per_kwh": 154.99850099999998,
           "currency": "HUF"
         },
         {
@@ -3760,7 +2800,7 @@
           "end_local": "2026-12-11T21:30:00+01:00",
           "price_per_mwh_eur": 364.83,
           "price_per_kwh_eur": 0.36483,
-          "price_per_kwh": 134.12245289999998,
+          "price_per_kwh": 134.4143169,
           "currency": "HUF"
         },
         {
@@ -3770,7 +2810,7 @@
           "end_local": "2026-12-11T21:45:00+01:00",
           "price_per_mwh_eur": 319.99,
           "price_per_kwh_eur": 0.31999,
-          "price_per_kwh": 117.6379237,
+          "price_per_kwh": 117.89391570000001,
           "currency": "HUF"
         },
         {
@@ -3780,7 +2820,7 @@
           "end_local": "2026-12-11T22:00:00+01:00",
           "price_per_mwh_eur": 281.47,
           "price_per_kwh_eur": 0.28147000000000005,
-          "price_per_kwh": 103.47681610000002,
+          "price_per_kwh": 103.70199210000003,
           "currency": "HUF"
         },
         {
@@ -3790,7 +2830,7 @@
           "end_local": "2026-12-11T22:15:00+01:00",
           "price_per_mwh_eur": 243.55,
           "price_per_kwh_eur": 0.24355000000000002,
-          "price_per_kwh": 89.5362865,
+          "price_per_kwh": 89.7311265,
           "currency": "HUF"
         },
         {
@@ -3800,7 +2840,7 @@
           "end_local": "2026-12-11T22:30:00+01:00",
           "price_per_mwh_eur": 234.4,
           "price_per_kwh_eur": 0.2344,
-          "price_per_kwh": 86.172472,
+          "price_per_kwh": 86.359992,
           "currency": "HUF"
         },
         {
@@ -3810,7 +2850,7 @@
           "end_local": "2026-12-11T22:45:00+01:00",
           "price_per_mwh_eur": 223.02,
           "price_per_kwh_eur": 0.22302000000000002,
-          "price_per_kwh": 81.98884260000001,
+          "price_per_kwh": 82.16725860000001,
           "currency": "HUF"
         },
         {
@@ -3820,7 +2860,7 @@
           "end_local": "2026-12-11T23:00:00+01:00",
           "price_per_mwh_eur": 217.87,
           "price_per_kwh_eur": 0.21787,
-          "price_per_kwh": 80.0955481,
+          "price_per_kwh": 80.2698441,
           "currency": "HUF"
         },
         {
@@ -3830,7 +2870,7 @@
           "end_local": "2026-12-11T23:15:00+01:00",
           "price_per_mwh_eur": 229.67,
           "price_per_kwh_eur": 0.22966999999999999,
-          "price_per_kwh": 84.4335821,
+          "price_per_kwh": 84.61731809999999,
           "currency": "HUF"
         },
         {
@@ -3840,7 +2880,7 @@
           "end_local": "2026-12-11T23:30:00+01:00",
           "price_per_mwh_eur": 217.85,
           "price_per_kwh_eur": 0.21785,
-          "price_per_kwh": 80.0881955,
+          "price_per_kwh": 80.2624755,
           "currency": "HUF"
         },
         {
@@ -3850,7 +2890,7 @@
           "end_local": "2026-12-11T23:45:00+01:00",
           "price_per_mwh_eur": 208.1,
           "price_per_kwh_eur": 0.2081,
-          "price_per_kwh": 76.503803,
+          "price_per_kwh": 76.670283,
           "currency": "HUF"
         },
         {
@@ -3860,7 +2900,967 @@
           "end_local": "2026-12-12T00:00:00+01:00",
           "price_per_mwh_eur": 204.38,
           "price_per_kwh_eur": 0.20438,
-          "price_per_kwh": 75.1362194,
+          "price_per_kwh": 75.2997234,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-11T23:00:00Z",
+          "end_utc": "2026-12-11T23:15:00Z",
+          "start_local": "2026-12-12T00:00:00+01:00",
+          "end_local": "2026-12-12T00:15:00+01:00",
+          "price_per_mwh_eur": 218.4,
+          "price_per_kwh_eur": 0.2184,
+          "price_per_kwh": 80.465112,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-11T23:15:00Z",
+          "end_utc": "2026-12-11T23:30:00Z",
+          "start_local": "2026-12-12T00:15:00+01:00",
+          "end_local": "2026-12-12T00:30:00+01:00",
+          "price_per_mwh_eur": 215.65,
+          "price_per_kwh_eur": 0.21565,
+          "price_per_kwh": 79.4519295,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-11T23:30:00Z",
+          "end_utc": "2026-12-11T23:45:00Z",
+          "start_local": "2026-12-12T00:30:00+01:00",
+          "end_local": "2026-12-12T00:45:00+01:00",
+          "price_per_mwh_eur": 216.65,
+          "price_per_kwh_eur": 0.21665,
+          "price_per_kwh": 79.82035950000001,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-11T23:45:00Z",
+          "end_utc": "2026-12-12T00:00:00Z",
+          "start_local": "2026-12-12T00:45:00+01:00",
+          "end_local": "2026-12-12T01:00:00+01:00",
+          "price_per_mwh_eur": 220.12,
+          "price_per_kwh_eur": 0.22012,
+          "price_per_kwh": 81.0988116,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T00:00:00Z",
+          "end_utc": "2026-12-12T00:15:00Z",
+          "start_local": "2026-12-12T01:00:00+01:00",
+          "end_local": "2026-12-12T01:15:00+01:00",
+          "price_per_mwh_eur": 198.83,
+          "price_per_kwh_eur": 0.19883,
+          "price_per_kwh": 73.2549369,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T00:15:00Z",
+          "end_utc": "2026-12-12T00:30:00Z",
+          "start_local": "2026-12-12T01:15:00+01:00",
+          "end_local": "2026-12-12T01:30:00+01:00",
+          "price_per_mwh_eur": 193.27,
+          "price_per_kwh_eur": 0.19327,
+          "price_per_kwh": 71.2064661,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T00:30:00Z",
+          "end_utc": "2026-12-12T00:45:00Z",
+          "start_local": "2026-12-12T01:30:00+01:00",
+          "end_local": "2026-12-12T01:45:00+01:00",
+          "price_per_mwh_eur": 194.38,
+          "price_per_kwh_eur": 0.19438,
+          "price_per_kwh": 71.6154234,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T00:45:00Z",
+          "end_utc": "2026-12-12T01:00:00Z",
+          "start_local": "2026-12-12T01:45:00+01:00",
+          "end_local": "2026-12-12T02:00:00+01:00",
+          "price_per_mwh_eur": 189.93,
+          "price_per_kwh_eur": 0.18993000000000002,
+          "price_per_kwh": 69.9759099,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T01:00:00Z",
+          "end_utc": "2026-12-12T01:15:00Z",
+          "start_local": "2026-12-12T02:00:00+01:00",
+          "end_local": "2026-12-12T02:15:00+01:00",
+          "price_per_mwh_eur": 197.99,
+          "price_per_kwh_eur": 0.19799,
+          "price_per_kwh": 72.9454557,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T01:15:00Z",
+          "end_utc": "2026-12-12T01:30:00Z",
+          "start_local": "2026-12-12T02:15:00+01:00",
+          "end_local": "2026-12-12T02:30:00+01:00",
+          "price_per_mwh_eur": 201.64,
+          "price_per_kwh_eur": 0.20163999999999999,
+          "price_per_kwh": 74.2902252,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T01:30:00Z",
+          "end_utc": "2026-12-12T01:45:00Z",
+          "start_local": "2026-12-12T02:30:00+01:00",
+          "end_local": "2026-12-12T02:45:00+01:00",
+          "price_per_mwh_eur": 201.99,
+          "price_per_kwh_eur": 0.20199,
+          "price_per_kwh": 74.4191757,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T01:45:00Z",
+          "end_utc": "2026-12-12T02:00:00Z",
+          "start_local": "2026-12-12T02:45:00+01:00",
+          "end_local": "2026-12-12T03:00:00+01:00",
+          "price_per_mwh_eur": 198.38,
+          "price_per_kwh_eur": 0.19838,
+          "price_per_kwh": 73.0891434,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T02:00:00Z",
+          "end_utc": "2026-12-12T02:15:00Z",
+          "start_local": "2026-12-12T03:00:00+01:00",
+          "end_local": "2026-12-12T03:15:00+01:00",
+          "price_per_mwh_eur": 181.5,
+          "price_per_kwh_eur": 0.1815,
+          "price_per_kwh": 66.870045,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T02:15:00Z",
+          "end_utc": "2026-12-12T02:30:00Z",
+          "start_local": "2026-12-12T03:15:00+01:00",
+          "end_local": "2026-12-12T03:30:00+01:00",
+          "price_per_mwh_eur": 177.85,
+          "price_per_kwh_eur": 0.17785,
+          "price_per_kwh": 65.5252755,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T02:30:00Z",
+          "end_utc": "2026-12-12T02:45:00Z",
+          "start_local": "2026-12-12T03:30:00+01:00",
+          "end_local": "2026-12-12T03:45:00+01:00",
+          "price_per_mwh_eur": 176.87,
+          "price_per_kwh_eur": 0.17687,
+          "price_per_kwh": 65.1642141,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T02:45:00Z",
+          "end_utc": "2026-12-12T03:00:00Z",
+          "start_local": "2026-12-12T03:45:00+01:00",
+          "end_local": "2026-12-12T04:00:00+01:00",
+          "price_per_mwh_eur": 173.95,
+          "price_per_kwh_eur": 0.17395,
+          "price_per_kwh": 64.0883985,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T03:00:00Z",
+          "end_utc": "2026-12-12T03:15:00Z",
+          "start_local": "2026-12-12T04:00:00+01:00",
+          "end_local": "2026-12-12T04:15:00+01:00",
+          "price_per_mwh_eur": 169.82,
+          "price_per_kwh_eur": 0.16982,
+          "price_per_kwh": 62.5667826,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T03:15:00Z",
+          "end_utc": "2026-12-12T03:30:00Z",
+          "start_local": "2026-12-12T04:15:00+01:00",
+          "end_local": "2026-12-12T04:30:00+01:00",
+          "price_per_mwh_eur": 166.08,
+          "price_per_kwh_eur": 0.16608,
+          "price_per_kwh": 61.188854400000004,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T03:30:00Z",
+          "end_utc": "2026-12-12T03:45:00Z",
+          "start_local": "2026-12-12T04:30:00+01:00",
+          "end_local": "2026-12-12T04:45:00+01:00",
+          "price_per_mwh_eur": 167.7,
+          "price_per_kwh_eur": 0.1677,
+          "price_per_kwh": 61.785711,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T03:45:00Z",
+          "end_utc": "2026-12-12T04:00:00Z",
+          "start_local": "2026-12-12T04:45:00+01:00",
+          "end_local": "2026-12-12T05:00:00+01:00",
+          "price_per_mwh_eur": 165.91,
+          "price_per_kwh_eur": 0.16591,
+          "price_per_kwh": 61.126221300000005,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T04:00:00Z",
+          "end_utc": "2026-12-12T04:15:00Z",
+          "start_local": "2026-12-12T05:00:00+01:00",
+          "end_local": "2026-12-12T05:15:00+01:00",
+          "price_per_mwh_eur": 172.9,
+          "price_per_kwh_eur": 0.1729,
+          "price_per_kwh": 63.701547,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T04:15:00Z",
+          "end_utc": "2026-12-12T04:30:00Z",
+          "start_local": "2026-12-12T05:15:00+01:00",
+          "end_local": "2026-12-12T05:30:00+01:00",
+          "price_per_mwh_eur": 166.15,
+          "price_per_kwh_eur": 0.16615,
+          "price_per_kwh": 61.2146445,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T04:30:00Z",
+          "end_utc": "2026-12-12T04:45:00Z",
+          "start_local": "2026-12-12T05:30:00+01:00",
+          "end_local": "2026-12-12T05:45:00+01:00",
+          "price_per_mwh_eur": 166.08,
+          "price_per_kwh_eur": 0.16608,
+          "price_per_kwh": 61.188854400000004,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T04:45:00Z",
+          "end_utc": "2026-12-12T05:00:00Z",
+          "start_local": "2026-12-12T05:45:00+01:00",
+          "end_local": "2026-12-12T06:00:00+01:00",
+          "price_per_mwh_eur": 168.0,
+          "price_per_kwh_eur": 0.168,
+          "price_per_kwh": 61.896240000000006,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T05:00:00Z",
+          "end_utc": "2026-12-12T05:15:00Z",
+          "start_local": "2026-12-12T06:00:00+01:00",
+          "end_local": "2026-12-12T06:15:00+01:00",
+          "price_per_mwh_eur": 163.9,
+          "price_per_kwh_eur": 0.16390000000000002,
+          "price_per_kwh": 60.38567700000001,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T05:15:00Z",
+          "end_utc": "2026-12-12T05:30:00Z",
+          "start_local": "2026-12-12T06:15:00+01:00",
+          "end_local": "2026-12-12T06:30:00+01:00",
+          "price_per_mwh_eur": 163.63,
+          "price_per_kwh_eur": 0.16363,
+          "price_per_kwh": 60.2862009,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T05:30:00Z",
+          "end_utc": "2026-12-12T05:45:00Z",
+          "start_local": "2026-12-12T06:30:00+01:00",
+          "end_local": "2026-12-12T06:45:00+01:00",
+          "price_per_mwh_eur": 167.4,
+          "price_per_kwh_eur": 0.1674,
+          "price_per_kwh": 61.675182,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T05:45:00Z",
+          "end_utc": "2026-12-12T06:00:00Z",
+          "start_local": "2026-12-12T06:45:00+01:00",
+          "end_local": "2026-12-12T07:00:00+01:00",
+          "price_per_mwh_eur": 180.99,
+          "price_per_kwh_eur": 0.18099,
+          "price_per_kwh": 66.6821457,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T06:00:00Z",
+          "end_utc": "2026-12-12T06:15:00Z",
+          "start_local": "2026-12-12T07:00:00+01:00",
+          "end_local": "2026-12-12T07:15:00+01:00",
+          "price_per_mwh_eur": 210.98,
+          "price_per_kwh_eur": 0.21098,
+          "price_per_kwh": 77.7313614,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T06:15:00Z",
+          "end_utc": "2026-12-12T06:30:00Z",
+          "start_local": "2026-12-12T07:15:00+01:00",
+          "end_local": "2026-12-12T07:30:00+01:00",
+          "price_per_mwh_eur": 212.87,
+          "price_per_kwh_eur": 0.21287,
+          "price_per_kwh": 78.4276941,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T06:30:00Z",
+          "end_utc": "2026-12-12T06:45:00Z",
+          "start_local": "2026-12-12T07:30:00+01:00",
+          "end_local": "2026-12-12T07:45:00+01:00",
+          "price_per_mwh_eur": 230.0,
+          "price_per_kwh_eur": 0.23,
+          "price_per_kwh": 84.7389,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T06:45:00Z",
+          "end_utc": "2026-12-12T07:00:00Z",
+          "start_local": "2026-12-12T07:45:00+01:00",
+          "end_local": "2026-12-12T08:00:00+01:00",
+          "price_per_mwh_eur": 224.23,
+          "price_per_kwh_eur": 0.22422999999999998,
+          "price_per_kwh": 82.6130589,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T07:00:00Z",
+          "end_utc": "2026-12-12T07:15:00Z",
+          "start_local": "2026-12-12T08:00:00+01:00",
+          "end_local": "2026-12-12T08:15:00+01:00",
+          "price_per_mwh_eur": 244.76,
+          "price_per_kwh_eur": 0.24475999999999998,
+          "price_per_kwh": 90.17692679999999,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T07:15:00Z",
+          "end_utc": "2026-12-12T07:30:00Z",
+          "start_local": "2026-12-12T08:15:00+01:00",
+          "end_local": "2026-12-12T08:30:00+01:00",
+          "price_per_mwh_eur": 235.91,
+          "price_per_kwh_eur": 0.23591,
+          "price_per_kwh": 86.9163213,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T07:30:00Z",
+          "end_utc": "2026-12-12T07:45:00Z",
+          "start_local": "2026-12-12T08:30:00+01:00",
+          "end_local": "2026-12-12T08:45:00+01:00",
+          "price_per_mwh_eur": 216.97,
+          "price_per_kwh_eur": 0.21697,
+          "price_per_kwh": 79.9382571,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T07:45:00Z",
+          "end_utc": "2026-12-12T08:00:00Z",
+          "start_local": "2026-12-12T08:45:00+01:00",
+          "end_local": "2026-12-12T09:00:00+01:00",
+          "price_per_mwh_eur": 215.56,
+          "price_per_kwh_eur": 0.21556,
+          "price_per_kwh": 79.4187708,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T08:00:00Z",
+          "end_utc": "2026-12-12T08:15:00Z",
+          "start_local": "2026-12-12T09:00:00+01:00",
+          "end_local": "2026-12-12T09:15:00+01:00",
+          "price_per_mwh_eur": 220.0,
+          "price_per_kwh_eur": 0.22,
+          "price_per_kwh": 81.05460000000001,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T08:15:00Z",
+          "end_utc": "2026-12-12T08:30:00Z",
+          "start_local": "2026-12-12T09:15:00+01:00",
+          "end_local": "2026-12-12T09:30:00+01:00",
+          "price_per_mwh_eur": 214.91,
+          "price_per_kwh_eur": 0.21491,
+          "price_per_kwh": 79.1792913,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T08:30:00Z",
+          "end_utc": "2026-12-12T08:45:00Z",
+          "start_local": "2026-12-12T09:30:00+01:00",
+          "end_local": "2026-12-12T09:45:00+01:00",
+          "price_per_mwh_eur": 211.26,
+          "price_per_kwh_eur": 0.21126,
+          "price_per_kwh": 77.8345218,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T08:45:00Z",
+          "end_utc": "2026-12-12T09:00:00Z",
+          "start_local": "2026-12-12T09:45:00+01:00",
+          "end_local": "2026-12-12T10:00:00+01:00",
+          "price_per_mwh_eur": 199.48,
+          "price_per_kwh_eur": 0.19948,
+          "price_per_kwh": 73.49441639999999,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T09:00:00Z",
+          "end_utc": "2026-12-12T09:15:00Z",
+          "start_local": "2026-12-12T10:00:00+01:00",
+          "end_local": "2026-12-12T10:15:00+01:00",
+          "price_per_mwh_eur": 210.86,
+          "price_per_kwh_eur": 0.21086000000000002,
+          "price_per_kwh": 77.68714980000001,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T09:15:00Z",
+          "end_utc": "2026-12-12T09:30:00Z",
+          "start_local": "2026-12-12T10:15:00+01:00",
+          "end_local": "2026-12-12T10:30:00+01:00",
+          "price_per_mwh_eur": 200.08,
+          "price_per_kwh_eur": 0.20008,
+          "price_per_kwh": 73.7154744,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T09:30:00Z",
+          "end_utc": "2026-12-12T09:45:00Z",
+          "start_local": "2026-12-12T10:30:00+01:00",
+          "end_local": "2026-12-12T10:45:00+01:00",
+          "price_per_mwh_eur": 197.22,
+          "price_per_kwh_eur": 0.19722,
+          "price_per_kwh": 72.6617646,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T09:45:00Z",
+          "end_utc": "2026-12-12T10:00:00Z",
+          "start_local": "2026-12-12T10:45:00+01:00",
+          "end_local": "2026-12-12T11:00:00+01:00",
+          "price_per_mwh_eur": 184.45,
+          "price_per_kwh_eur": 0.18444999999999998,
+          "price_per_kwh": 67.9569135,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T10:00:00Z",
+          "end_utc": "2026-12-12T10:15:00Z",
+          "start_local": "2026-12-12T11:00:00+01:00",
+          "end_local": "2026-12-12T11:15:00+01:00",
+          "price_per_mwh_eur": 190.5,
+          "price_per_kwh_eur": 0.1905,
+          "price_per_kwh": 70.18591500000001,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T10:15:00Z",
+          "end_utc": "2026-12-12T10:30:00Z",
+          "start_local": "2026-12-12T11:15:00+01:00",
+          "end_local": "2026-12-12T11:30:00+01:00",
+          "price_per_mwh_eur": 187.53,
+          "price_per_kwh_eur": 0.18753,
+          "price_per_kwh": 69.09167790000001,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T10:30:00Z",
+          "end_utc": "2026-12-12T10:45:00Z",
+          "start_local": "2026-12-12T11:30:00+01:00",
+          "end_local": "2026-12-12T11:45:00+01:00",
+          "price_per_mwh_eur": 186.11,
+          "price_per_kwh_eur": 0.18611000000000003,
+          "price_per_kwh": 68.56850730000001,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T10:45:00Z",
+          "end_utc": "2026-12-12T11:00:00Z",
+          "start_local": "2026-12-12T11:45:00+01:00",
+          "end_local": "2026-12-12T12:00:00+01:00",
+          "price_per_mwh_eur": 178.19,
+          "price_per_kwh_eur": 0.17819,
+          "price_per_kwh": 65.65054169999999,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T11:00:00Z",
+          "end_utc": "2026-12-12T11:15:00Z",
+          "start_local": "2026-12-12T12:00:00+01:00",
+          "end_local": "2026-12-12T12:15:00+01:00",
+          "price_per_mwh_eur": 185.92,
+          "price_per_kwh_eur": 0.18591999999999997,
+          "price_per_kwh": 68.49850559999999,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T11:15:00Z",
+          "end_utc": "2026-12-12T11:30:00Z",
+          "start_local": "2026-12-12T12:15:00+01:00",
+          "end_local": "2026-12-12T12:30:00+01:00",
+          "price_per_mwh_eur": 183.32,
+          "price_per_kwh_eur": 0.18331999999999998,
+          "price_per_kwh": 67.5405876,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T11:30:00Z",
+          "end_utc": "2026-12-12T11:45:00Z",
+          "start_local": "2026-12-12T12:30:00+01:00",
+          "end_local": "2026-12-12T12:45:00+01:00",
+          "price_per_mwh_eur": 182.66,
+          "price_per_kwh_eur": 0.18266,
+          "price_per_kwh": 67.2974238,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T11:45:00Z",
+          "end_utc": "2026-12-12T12:00:00Z",
+          "start_local": "2026-12-12T12:45:00+01:00",
+          "end_local": "2026-12-12T13:00:00+01:00",
+          "price_per_mwh_eur": 177.62,
+          "price_per_kwh_eur": 0.17762,
+          "price_per_kwh": 65.4405366,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T12:00:00Z",
+          "end_utc": "2026-12-12T12:15:00Z",
+          "start_local": "2026-12-12T13:00:00+01:00",
+          "end_local": "2026-12-12T13:15:00+01:00",
+          "price_per_mwh_eur": 177.0,
+          "price_per_kwh_eur": 0.177,
+          "price_per_kwh": 65.21211,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T12:15:00Z",
+          "end_utc": "2026-12-12T12:30:00Z",
+          "start_local": "2026-12-12T13:15:00+01:00",
+          "end_local": "2026-12-12T13:30:00+01:00",
+          "price_per_mwh_eur": 177.52,
+          "price_per_kwh_eur": 0.17752,
+          "price_per_kwh": 65.40369360000001,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T12:30:00Z",
+          "end_utc": "2026-12-12T12:45:00Z",
+          "start_local": "2026-12-12T13:30:00+01:00",
+          "end_local": "2026-12-12T13:45:00+01:00",
+          "price_per_mwh_eur": 179.0,
+          "price_per_kwh_eur": 0.179,
+          "price_per_kwh": 65.94897,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T12:45:00Z",
+          "end_utc": "2026-12-12T13:00:00Z",
+          "start_local": "2026-12-12T13:45:00+01:00",
+          "end_local": "2026-12-12T14:00:00+01:00",
+          "price_per_mwh_eur": 177.4,
+          "price_per_kwh_eur": 0.1774,
+          "price_per_kwh": 65.359482,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T13:00:00Z",
+          "end_utc": "2026-12-12T13:15:00Z",
+          "start_local": "2026-12-12T14:00:00+01:00",
+          "end_local": "2026-12-12T14:15:00+01:00",
+          "price_per_mwh_eur": 184.0,
+          "price_per_kwh_eur": 0.184,
+          "price_per_kwh": 67.79112,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T13:15:00Z",
+          "end_utc": "2026-12-12T13:30:00Z",
+          "start_local": "2026-12-12T14:15:00+01:00",
+          "end_local": "2026-12-12T14:30:00+01:00",
+          "price_per_mwh_eur": 203.99,
+          "price_per_kwh_eur": 0.20399,
+          "price_per_kwh": 75.1560357,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T13:30:00Z",
+          "end_utc": "2026-12-12T13:45:00Z",
+          "start_local": "2026-12-12T14:30:00+01:00",
+          "end_local": "2026-12-12T14:45:00+01:00",
+          "price_per_mwh_eur": 223.01,
+          "price_per_kwh_eur": 0.22300999999999999,
+          "price_per_kwh": 82.1635743,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T13:45:00Z",
+          "end_utc": "2026-12-12T14:00:00Z",
+          "start_local": "2026-12-12T14:45:00+01:00",
+          "end_local": "2026-12-12T15:00:00+01:00",
+          "price_per_mwh_eur": 285.02,
+          "price_per_kwh_eur": 0.28502,
+          "price_per_kwh": 105.0099186,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T14:00:00Z",
+          "end_utc": "2026-12-12T14:15:00Z",
+          "start_local": "2026-12-12T15:00:00+01:00",
+          "end_local": "2026-12-12T15:15:00+01:00",
+          "price_per_mwh_eur": 235.68,
+          "price_per_kwh_eur": 0.23568,
+          "price_per_kwh": 86.8315824,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T14:15:00Z",
+          "end_utc": "2026-12-12T14:30:00Z",
+          "start_local": "2026-12-12T15:15:00+01:00",
+          "end_local": "2026-12-12T15:30:00+01:00",
+          "price_per_mwh_eur": 249.98,
+          "price_per_kwh_eur": 0.24997999999999998,
+          "price_per_kwh": 92.1001314,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T14:30:00Z",
+          "end_utc": "2026-12-12T14:45:00Z",
+          "start_local": "2026-12-12T15:30:00+01:00",
+          "end_local": "2026-12-12T15:45:00+01:00",
+          "price_per_mwh_eur": 253.16,
+          "price_per_kwh_eur": 0.25316,
+          "price_per_kwh": 93.2717388,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T14:45:00Z",
+          "end_utc": "2026-12-12T15:00:00Z",
+          "start_local": "2026-12-12T15:45:00+01:00",
+          "end_local": "2026-12-12T16:00:00+01:00",
+          "price_per_mwh_eur": 270.8,
+          "price_per_kwh_eur": 0.2708,
+          "price_per_kwh": 99.770844,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T15:00:00Z",
+          "end_utc": "2026-12-12T15:15:00Z",
+          "start_local": "2026-12-12T16:00:00+01:00",
+          "end_local": "2026-12-12T16:15:00+01:00",
+          "price_per_mwh_eur": 294.55,
+          "price_per_kwh_eur": 0.29455000000000003,
+          "price_per_kwh": 108.52105650000001,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T15:15:00Z",
+          "end_utc": "2026-12-12T15:30:00Z",
+          "start_local": "2026-12-12T16:15:00+01:00",
+          "end_local": "2026-12-12T16:30:00+01:00",
+          "price_per_mwh_eur": 298.2,
+          "price_per_kwh_eur": 0.29819999999999997,
+          "price_per_kwh": 109.86582599999998,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T15:30:00Z",
+          "end_utc": "2026-12-12T15:45:00Z",
+          "start_local": "2026-12-12T16:30:00+01:00",
+          "end_local": "2026-12-12T16:45:00+01:00",
+          "price_per_mwh_eur": 296.02,
+          "price_per_kwh_eur": 0.29602,
+          "price_per_kwh": 109.0626486,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T15:45:00Z",
+          "end_utc": "2026-12-12T16:00:00Z",
+          "start_local": "2026-12-12T16:45:00+01:00",
+          "end_local": "2026-12-12T17:00:00+01:00",
+          "price_per_mwh_eur": 262.67,
+          "price_per_kwh_eur": 0.26267,
+          "price_per_kwh": 96.77550810000001,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T16:00:00Z",
+          "end_utc": "2026-12-12T16:15:00Z",
+          "start_local": "2026-12-12T17:00:00+01:00",
+          "end_local": "2026-12-12T17:15:00+01:00",
+          "price_per_mwh_eur": 292.31,
+          "price_per_kwh_eur": 0.29231,
+          "price_per_kwh": 107.69577330000001,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T16:15:00Z",
+          "end_utc": "2026-12-12T16:30:00Z",
+          "start_local": "2026-12-12T17:15:00+01:00",
+          "end_local": "2026-12-12T17:30:00+01:00",
+          "price_per_mwh_eur": 268.4,
+          "price_per_kwh_eur": 0.26839999999999997,
+          "price_per_kwh": 98.88661199999999,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T16:30:00Z",
+          "end_utc": "2026-12-12T16:45:00Z",
+          "start_local": "2026-12-12T17:30:00+01:00",
+          "end_local": "2026-12-12T17:45:00+01:00",
+          "price_per_mwh_eur": 266.43,
+          "price_per_kwh_eur": 0.26643,
+          "price_per_kwh": 98.1608049,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T16:45:00Z",
+          "end_utc": "2026-12-12T17:00:00Z",
+          "start_local": "2026-12-12T17:45:00+01:00",
+          "end_local": "2026-12-12T18:00:00+01:00",
+          "price_per_mwh_eur": 264.01,
+          "price_per_kwh_eur": 0.26400999999999997,
+          "price_per_kwh": 97.26920429999998,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T17:00:00Z",
+          "end_utc": "2026-12-12T17:15:00Z",
+          "start_local": "2026-12-12T18:00:00+01:00",
+          "end_local": "2026-12-12T18:15:00+01:00",
+          "price_per_mwh_eur": 267.43,
+          "price_per_kwh_eur": 0.26743,
+          "price_per_kwh": 98.5292349,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T17:15:00Z",
+          "end_utc": "2026-12-12T17:30:00Z",
+          "start_local": "2026-12-12T18:15:00+01:00",
+          "end_local": "2026-12-12T18:30:00+01:00",
+          "price_per_mwh_eur": 267.22,
+          "price_per_kwh_eur": 0.26722,
+          "price_per_kwh": 98.45186460000001,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T17:30:00Z",
+          "end_utc": "2026-12-12T17:45:00Z",
+          "start_local": "2026-12-12T18:30:00+01:00",
+          "end_local": "2026-12-12T18:45:00+01:00",
+          "price_per_mwh_eur": 267.98,
+          "price_per_kwh_eur": 0.26798,
+          "price_per_kwh": 98.7318714,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T17:45:00Z",
+          "end_utc": "2026-12-12T18:00:00Z",
+          "start_local": "2026-12-12T18:45:00+01:00",
+          "end_local": "2026-12-12T19:00:00+01:00",
+          "price_per_mwh_eur": 263.08,
+          "price_per_kwh_eur": 0.26308,
+          "price_per_kwh": 96.92656439999999,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T18:00:00Z",
+          "end_utc": "2026-12-12T18:15:00Z",
+          "start_local": "2026-12-12T19:00:00+01:00",
+          "end_local": "2026-12-12T19:15:00+01:00",
+          "price_per_mwh_eur": 266.89,
+          "price_per_kwh_eur": 0.26688999999999996,
+          "price_per_kwh": 98.33028269999998,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T18:15:00Z",
+          "end_utc": "2026-12-12T18:30:00Z",
+          "start_local": "2026-12-12T19:15:00+01:00",
+          "end_local": "2026-12-12T19:30:00+01:00",
+          "price_per_mwh_eur": 268.52,
+          "price_per_kwh_eur": 0.26852,
+          "price_per_kwh": 98.9308236,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T18:30:00Z",
+          "end_utc": "2026-12-12T18:45:00Z",
+          "start_local": "2026-12-12T19:30:00+01:00",
+          "end_local": "2026-12-12T19:45:00+01:00",
+          "price_per_mwh_eur": 253.82,
+          "price_per_kwh_eur": 0.25382,
+          "price_per_kwh": 93.5149026,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T18:45:00Z",
+          "end_utc": "2026-12-12T19:00:00Z",
+          "start_local": "2026-12-12T19:45:00+01:00",
+          "end_local": "2026-12-12T20:00:00+01:00",
+          "price_per_mwh_eur": 260.96,
+          "price_per_kwh_eur": 0.26095999999999997,
+          "price_per_kwh": 96.14549279999999,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T19:00:00Z",
+          "end_utc": "2026-12-12T19:15:00Z",
+          "start_local": "2026-12-12T20:00:00+01:00",
+          "end_local": "2026-12-12T20:15:00+01:00",
+          "price_per_mwh_eur": 264.0,
+          "price_per_kwh_eur": 0.264,
+          "price_per_kwh": 97.26552000000001,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T19:15:00Z",
+          "end_utc": "2026-12-12T19:30:00Z",
+          "start_local": "2026-12-12T20:15:00+01:00",
+          "end_local": "2026-12-12T20:30:00+01:00",
+          "price_per_mwh_eur": 250.99,
+          "price_per_kwh_eur": 0.25099,
+          "price_per_kwh": 92.4722457,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T19:30:00Z",
+          "end_utc": "2026-12-12T19:45:00Z",
+          "start_local": "2026-12-12T20:30:00+01:00",
+          "end_local": "2026-12-12T20:45:00+01:00",
+          "price_per_mwh_eur": 240.26,
+          "price_per_kwh_eur": 0.24026,
+          "price_per_kwh": 88.51899180000001,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T19:45:00Z",
+          "end_utc": "2026-12-12T20:00:00Z",
+          "start_local": "2026-12-12T20:45:00+01:00",
+          "end_local": "2026-12-12T21:00:00+01:00",
+          "price_per_mwh_eur": 231.04,
+          "price_per_kwh_eur": 0.23104,
+          "price_per_kwh": 85.1220672,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T20:00:00Z",
+          "end_utc": "2026-12-12T20:15:00Z",
+          "start_local": "2026-12-12T21:00:00+01:00",
+          "end_local": "2026-12-12T21:15:00+01:00",
+          "price_per_mwh_eur": 261.27,
+          "price_per_kwh_eur": 0.26127,
+          "price_per_kwh": 96.2597061,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T20:15:00Z",
+          "end_utc": "2026-12-12T20:30:00Z",
+          "start_local": "2026-12-12T21:15:00+01:00",
+          "end_local": "2026-12-12T21:30:00+01:00",
+          "price_per_mwh_eur": 234.32,
+          "price_per_kwh_eur": 0.23432,
+          "price_per_kwh": 86.33051760000001,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T20:30:00Z",
+          "end_utc": "2026-12-12T20:45:00Z",
+          "start_local": "2026-12-12T21:30:00+01:00",
+          "end_local": "2026-12-12T21:45:00+01:00",
+          "price_per_mwh_eur": 229.4,
+          "price_per_kwh_eur": 0.2294,
+          "price_per_kwh": 84.517842,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T20:45:00Z",
+          "end_utc": "2026-12-12T21:00:00Z",
+          "start_local": "2026-12-12T21:45:00+01:00",
+          "end_local": "2026-12-12T22:00:00+01:00",
+          "price_per_mwh_eur": 214.99,
+          "price_per_kwh_eur": 0.21499000000000001,
+          "price_per_kwh": 79.2087657,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T21:00:00Z",
+          "end_utc": "2026-12-12T21:15:00Z",
+          "start_local": "2026-12-12T22:00:00+01:00",
+          "end_local": "2026-12-12T22:15:00+01:00",
+          "price_per_mwh_eur": 227.76,
+          "price_per_kwh_eur": 0.22776,
+          "price_per_kwh": 83.9136168,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T21:15:00Z",
+          "end_utc": "2026-12-12T21:30:00Z",
+          "start_local": "2026-12-12T22:15:00+01:00",
+          "end_local": "2026-12-12T22:30:00+01:00",
+          "price_per_mwh_eur": 221.75,
+          "price_per_kwh_eur": 0.22175,
+          "price_per_kwh": 81.6993525,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T21:30:00Z",
+          "end_utc": "2026-12-12T21:45:00Z",
+          "start_local": "2026-12-12T22:30:00+01:00",
+          "end_local": "2026-12-12T22:45:00+01:00",
+          "price_per_mwh_eur": 216.88,
+          "price_per_kwh_eur": 0.21688,
+          "price_per_kwh": 79.9050984,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T21:45:00Z",
+          "end_utc": "2026-12-12T22:00:00Z",
+          "start_local": "2026-12-12T22:45:00+01:00",
+          "end_local": "2026-12-12T23:00:00+01:00",
+          "price_per_mwh_eur": 207.76,
+          "price_per_kwh_eur": 0.20776,
+          "price_per_kwh": 76.5450168,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T22:00:00Z",
+          "end_utc": "2026-12-12T22:15:00Z",
+          "start_local": "2026-12-12T23:00:00+01:00",
+          "end_local": "2026-12-12T23:15:00+01:00",
+          "price_per_mwh_eur": 211.56,
+          "price_per_kwh_eur": 0.21156,
+          "price_per_kwh": 77.9450508,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T22:15:00Z",
+          "end_utc": "2026-12-12T22:30:00Z",
+          "start_local": "2026-12-12T23:15:00+01:00",
+          "end_local": "2026-12-12T23:30:00+01:00",
+          "price_per_mwh_eur": 203.24,
+          "price_per_kwh_eur": 0.20324,
+          "price_per_kwh": 74.8797132,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T22:30:00Z",
+          "end_utc": "2026-12-12T22:45:00Z",
+          "start_local": "2026-12-12T23:30:00+01:00",
+          "end_local": "2026-12-12T23:45:00+01:00",
+          "price_per_mwh_eur": 198.39,
+          "price_per_kwh_eur": 0.19838999999999998,
+          "price_per_kwh": 73.0928277,
+          "currency": "HUF"
+        },
+        {
+          "start_utc": "2026-12-12T22:45:00Z",
+          "end_utc": "2026-12-12T23:00:00Z",
+          "start_local": "2026-12-12T23:45:00+01:00",
+          "end_local": "2026-12-13T00:00:00+01:00",
+          "price_per_mwh_eur": 193.57,
+          "price_per_kwh_eur": 0.19357,
+          "price_per_kwh": 71.3169951,
           "currency": "HUF"
         }
       ]
