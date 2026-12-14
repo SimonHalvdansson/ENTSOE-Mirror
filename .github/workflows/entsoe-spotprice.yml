@@ -1,6 +1,9 @@
 name: ENTSOE Spotprice
 
 on:
+  push:
+    branches: [main]
+    paths: [energy_mix.py]
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
@@ -35,15 +38,22 @@ jobs:
       - name: Publish compact feed
         run: python compact_feed.py
 
+      - name: Fetch reported generation
+        continue-on-error: true
+        timeout-minutes: 6
+        env:
+          ENTSOE_API_KEY: ${{ secrets.ENTSOE_API_KEY }}
+        run: python energy_mix.py
+
       - name: Commit and push updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data data-v2
+          if [ -f generation.json ]; then git add generation.json; fi
           if git diff --cached --quiet; then
             echo "No data changes to commit."
             exit 0
           fi
           git commit -m "Update ENTSOE spotprice data"
           git push
-

@@ -36,3 +36,17 @@ Run `python compact_feed.py` to regenerate and report raw and per-file gzip
 sizes on the same snapshots. `python compact_feed.py --check` checks the
 committed output without rewriting it. The live website also falls back to the
 legacy feed if v2 is unavailable or invalid, not when a valid area is empty.
+
+## Reported generation
+
+`generation.json` contains `{"version":1,"areas":{"NO1":{"start":...,"mw":{"B12":...}}}}`.
+Keys are bidding-zone codes. Each area reports mean MW by ENTSO-E production type for
+a completed UTC hour beginning at `start` (Unix seconds). The hourly job queries
+[actual generation by type](https://transparencyplatform.zendesk.com/hc/en-us/articles/16648290299284)
+(A75/A16), excluding storage consumption. It uses the newest full hour shared by the
+reported types. Unreported types are unknown. This describes local generation and
+does not account for imports, exports or individual supply contracts.
+
+Updates can lag prices. A failed zone keeps its last timestamp. Clients should hide
+data older than eight hours after the reported hour ends. Missing zones have no recent
+report. Run `python -m unittest test_energy_mix` to test the parser offline.
