@@ -5784,9 +5784,17 @@
           "price_per_kwh": 19.3404612,
           "currency": "RSD"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19"
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "HTTP Error 599: status code 599"
+  ],
+  "error": "No areas fetched successfully for RS."
 }

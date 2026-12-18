@@ -3863,9 +3863,16 @@
           "price_per_kwh": 48.60884399999999,
           "currency": "HUF"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-17",
+        "2026-12-18"
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "HTTP Error 599: status code 599"
+  ],
+  "error": "No areas fetched successfully for HU."
 }

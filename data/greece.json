@@ -3944,11 +3944,19 @@
           "currency": "EUR"
         }
       ],
+      "error": "The read operation timed out",
+      "retained_dates": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19"
+      ],
       "incomplete_dates": [
         "2026-12-19"
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "The read operation timed out"
+  ],
+  "error": "No areas fetched successfully for GR."
 }

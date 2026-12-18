@@ -5783,6 +5783,12 @@
           "price_per_kwh": 1.5409069999999998,
           "currency": "NOK"
         }
+      ],
+      "error": "The read operation timed out",
+      "retained_dates": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19"
       ]
     },
     {
@@ -8669,6 +8675,12 @@
           "price_per_kwh": 1.5067739999999998,
           "currency": "NOK"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19"
       ]
     },
     {
@@ -11555,6 +11567,12 @@
           "price_per_kwh": 1.4081199999999998,
           "currency": "NOK"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19"
       ]
     },
     {
@@ -14441,6 +14459,12 @@
           "price_per_kwh": 0.30580599999999997,
           "currency": "NOK"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19"
       ]
     },
     {
@@ -17327,9 +17351,21 @@
           "price_per_kwh": 1.535985,
           "currency": "NOK"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19"
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "The read operation timed out",
+    "HTTP Error 599: status code 599",
+    "HTTP Error 599: status code 599",
+    "HTTP Error 599: status code 599",
+    "HTTP Error 599: status code 599"
+  ],
+  "error": "No areas fetched successfully for NO."
 }
