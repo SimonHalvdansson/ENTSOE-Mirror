@@ -3863,9 +3863,16 @@
           "price_per_kwh": 0.628685195,
           "currency": "PLN"
         }
+      ],
+      "error": "The read operation timed out",
+      "retained_dates": [
+        "2026-12-18",
+        "2026-12-19"
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "The read operation timed out"
+  ],
+  "error": "No areas fetched successfully for PL."
 }
