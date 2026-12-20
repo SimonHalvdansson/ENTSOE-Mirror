@@ -3864,12 +3864,20 @@
           "currency": "RON"
         }
       ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21"
+      ],
       "incomplete_dates": [
         "2026-12-19",
         "2026-12-20"
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "HTTP Error 599: status code 599"
+  ],
+  "error": "No areas fetched successfully for RO."
 }

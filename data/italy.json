@@ -5783,6 +5783,12 @@
           "price_per_kwh": 0.15296,
           "currency": "EUR"
         }
+      ],
+      "error": "The read operation timed out",
+      "retained_dates": [
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21"
       ]
     },
     {
@@ -8669,6 +8675,12 @@
           "price_per_kwh": 0.15296,
           "currency": "EUR"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21"
       ]
     },
     {
@@ -23102,6 +23114,9 @@
       ]
     }
   ],
-  "errors": [],
+  "errors": [
+    "The read operation timed out",
+    "HTTP Error 599: status code 599"
+  ],
   "error": null
 }
