@@ -3,9 +3,9 @@
   "country_code": "SK",
   "display_name": "Slovakia",
   "timezone": "Europe/Bratislava",
-  "target_date_local": "2026-12-20",
-  "window_start_local": "2026-12-19T00:00:00+01:00",
-  "window_end_local": "2026-12-22T00:00:00+01:00",
+  "target_date_local": "2026-12-21",
+  "window_start_local": "2026-12-20T00:00:00+01:00",
+  "window_end_local": "2026-12-23T00:00:00+01:00",
   "currency": "EUR",
   "exchange_rate": {
     "base": "EUR",
@@ -3863,9 +3863,16 @@
           "price_per_kwh": 0.15296,
           "currency": "EUR"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-20",
+        "2026-12-21"
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "HTTP Error 599: status code 599"
+  ],
+  "error": "No areas fetched successfully for SK."
 }
