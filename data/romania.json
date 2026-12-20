@@ -2024,6 +2024,12 @@
           "currency": "RON"
         }
       ],
+      "error": "The read operation timed out",
+      "retained_dates": [
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21"
+      ],
       "incomplete_dates": [
         "2026-12-19",
         "2026-12-20",
@@ -2031,6 +2037,8 @@
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "The read operation timed out"
+  ],
+  "error": "No areas fetched successfully for RO."
 }
