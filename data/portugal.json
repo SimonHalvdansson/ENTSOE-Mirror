@@ -5704,11 +5704,19 @@
           "currency": "EUR"
         }
       ],
+      "error": "The read operation timed out",
+      "retained_dates": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
       "incomplete_dates": [
         "2026-12-24"
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "The read operation timed out"
+  ],
+  "error": "No areas fetched successfully for PT."
 }
