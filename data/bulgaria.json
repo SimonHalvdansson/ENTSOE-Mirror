@@ -3944,11 +3944,19 @@
           "currency": "EUR"
         }
       ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
       "incomplete_dates": [
         "2026-12-24"
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "HTTP Error 599: status code 599"
+  ],
+  "error": "No areas fetched successfully for BG."
 }
