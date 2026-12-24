@@ -7715,6 +7715,11 @@
           "price_per_kwh": 1.226975,
           "currency": "NOK"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     {
@@ -11570,6 +11575,8 @@
       ]
     }
   ],
-  "errors": [],
+  "errors": [
+    "HTTP Error 599: status code 599"
+  ],
   "error": null
 }
