@@ -1936,6 +1936,46 @@
       "price_per_kwh_eur": 0.07701999999999999,
       "price_per_kwh": 0.07701999999999999,
       "currency": "EUR"
+    },
+    {
+      "start_utc": "2026-12-25T22:00:00Z",
+      "end_utc": "2026-12-25T22:15:00Z",
+      "start_local": "2026-12-26T00:00:00+02:00",
+      "end_local": "2026-12-26T00:15:00+02:00",
+      "price_per_mwh_eur": 97.0,
+      "price_per_kwh_eur": 0.097,
+      "price_per_kwh": 0.097,
+      "currency": "EUR"
+    },
+    {
+      "start_utc": "2026-12-25T22:15:00Z",
+      "end_utc": "2026-12-25T22:30:00Z",
+      "start_local": "2026-12-26T00:15:00+02:00",
+      "end_local": "2026-12-26T00:30:00+02:00",
+      "price_per_mwh_eur": 83.31,
+      "price_per_kwh_eur": 0.08331000000000001,
+      "price_per_kwh": 0.08331000000000001,
+      "currency": "EUR"
+    },
+    {
+      "start_utc": "2026-12-25T22:30:00Z",
+      "end_utc": "2026-12-25T22:45:00Z",
+      "start_local": "2026-12-26T00:30:00+02:00",
+      "end_local": "2026-12-26T00:45:00+02:00",
+      "price_per_mwh_eur": 77.01,
+      "price_per_kwh_eur": 0.07701000000000001,
+      "price_per_kwh": 0.07701000000000001,
+      "currency": "EUR"
+    },
+    {
+      "start_utc": "2026-12-25T22:45:00Z",
+      "end_utc": "2026-12-25T23:00:00Z",
+      "start_local": "2026-12-26T00:45:00+02:00",
+      "end_local": "2026-12-26T01:00:00+02:00",
+      "price_per_mwh_eur": 36.29,
+      "price_per_kwh_eur": 0.036289999999999996,
+      "price_per_kwh": 0.036289999999999996,
+      "currency": "EUR"
     }
   ],
   "areas": [
@@ -3862,17 +3902,53 @@
           "price_per_kwh_eur": 0.07701999999999999,
           "price_per_kwh": 0.07701999999999999,
           "currency": "EUR"
+        },
+        {
+          "start_utc": "2026-12-25T22:00:00Z",
+          "end_utc": "2026-12-25T22:15:00Z",
+          "start_local": "2026-12-26T00:00:00+02:00",
+          "end_local": "2026-12-26T00:15:00+02:00",
+          "price_per_mwh_eur": 97.0,
+          "price_per_kwh_eur": 0.097,
+          "price_per_kwh": 0.097,
+          "currency": "EUR"
+        },
+        {
+          "start_utc": "2026-12-25T22:15:00Z",
+          "end_utc": "2026-12-25T22:30:00Z",
+          "start_local": "2026-12-26T00:15:00+02:00",
+          "end_local": "2026-12-26T00:30:00+02:00",
+          "price_per_mwh_eur": 83.31,
+          "price_per_kwh_eur": 0.08331000000000001,
+          "price_per_kwh": 0.08331000000000001,
+          "currency": "EUR"
+        },
+        {
+          "start_utc": "2026-12-25T22:30:00Z",
+          "end_utc": "2026-12-25T22:45:00Z",
+          "start_local": "2026-12-26T00:30:00+02:00",
+          "end_local": "2026-12-26T00:45:00+02:00",
+          "price_per_mwh_eur": 77.01,
+          "price_per_kwh_eur": 0.07701000000000001,
+          "price_per_kwh": 0.07701000000000001,
+          "currency": "EUR"
+        },
+        {
+          "start_utc": "2026-12-25T22:45:00Z",
+          "end_utc": "2026-12-25T23:00:00Z",
+          "start_local": "2026-12-26T00:45:00+02:00",
+          "end_local": "2026-12-26T01:00:00+02:00",
+          "price_per_mwh_eur": 36.29,
+          "price_per_kwh_eur": 0.036289999999999996,
+          "price_per_kwh": 0.036289999999999996,
+          "currency": "EUR"
         }
       ],
-      "error": "The read operation timed out",
-      "retained_dates": [
-        "2026-12-24",
-        "2026-12-25"
+      "incomplete_dates": [
+        "2026-12-26"
       ]
     }
   ],
-  "errors": [
-    "The read operation timed out"
-  ],
-  "error": "No areas fetched successfully for EE."
+  "errors": [],
+  "error": null
 }
