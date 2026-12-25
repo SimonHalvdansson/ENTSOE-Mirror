@@ -3784,11 +3784,18 @@
           "currency": "EUR"
         }
       ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-24",
+        "2026-12-25"
+      ],
       "incomplete_dates": [
         "2026-12-25"
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "HTTP Error 599: status code 599"
+  ],
+  "error": "No areas fetched successfully for PT."
 }

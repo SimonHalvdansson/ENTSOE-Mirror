@@ -3863,6 +3863,11 @@
           "price_per_kwh": 0.18014514,
           "currency": "SEK"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-24",
+        "2026-12-25"
       ]
     },
     {
@@ -5789,6 +5794,11 @@
           "price_per_kwh": 0.16002912,
           "currency": "SEK"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-24",
+        "2026-12-25"
       ]
     },
     {
@@ -7715,6 +7725,11 @@
           "price_per_kwh": 0.0781041,
           "currency": "SEK"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-24",
+        "2026-12-25"
       ]
     },
     {
@@ -9641,9 +9656,19 @@
           "price_per_kwh": 0.04854816,
           "currency": "SEK"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-24",
+        "2026-12-25"
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "HTTP Error 599: status code 599",
+    "HTTP Error 599: status code 599",
+    "HTTP Error 599: status code 599",
+    "HTTP Error 599: status code 599"
+  ],
+  "error": "No areas fetched successfully for SE."
 }

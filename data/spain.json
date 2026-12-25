@@ -3863,9 +3863,16 @@
           "price_per_kwh": 0.1415,
           "currency": "EUR"
         }
+      ],
+      "error": "The read operation timed out",
+      "retained_dates": [
+        "2026-12-24",
+        "2026-12-25"
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "The read operation timed out"
+  ],
+  "error": "No areas fetched successfully for ES."
 }
