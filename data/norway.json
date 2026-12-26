@@ -8669,6 +8669,12 @@
           "price_per_kwh": 1.11449464,
           "currency": "NOK"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
       ]
     },
     {
@@ -14441,6 +14447,12 @@
           "price_per_kwh": 0.27182535999999996,
           "currency": "NOK"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
       ]
     },
     {
@@ -17327,9 +17339,19 @@
           "price_per_kwh": 1.5663283199999998,
           "currency": "NOK"
         }
+      ],
+      "error": "The read operation timed out",
+      "retained_dates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
       ]
     }
   ],
-  "errors": [],
+  "errors": [
+    "HTTP Error 599: status code 599",
+    "HTTP Error 599: status code 599",
+    "The read operation timed out"
+  ],
   "error": null
 }
