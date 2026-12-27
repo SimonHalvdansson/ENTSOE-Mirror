@@ -3863,6 +3863,11 @@
           "price_per_kwh": 0.03214164,
           "currency": "DKK"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-26",
+        "2026-12-27"
       ]
     },
     {
@@ -5789,9 +5794,17 @@
           "price_per_kwh": 0.01607082,
           "currency": "DKK"
         }
+      ],
+      "error": "HTTP Error 599: status code 599",
+      "retained_dates": [
+        "2026-12-26",
+        "2026-12-27"
       ]
     }
   ],
-  "errors": [],
-  "error": null
+  "errors": [
+    "HTTP Error 599: status code 599",
+    "HTTP Error 599: status code 599"
+  ],
+  "error": "No areas fetched successfully for DK."
 }
