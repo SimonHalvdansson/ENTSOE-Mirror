@@ -1936,6 +1936,46 @@
       "price_per_kwh_eur": 0.05601,
       "price_per_kwh": 0.05601,
       "currency": "EUR"
+    },
+    {
+      "start_utc": "2026-12-31T22:00:00Z",
+      "end_utc": "2026-12-31T22:15:00Z",
+      "start_local": "2027-01-01T00:00:00+02:00",
+      "end_local": "2027-01-01T00:15:00+02:00",
+      "price_per_mwh_eur": 58.69,
+      "price_per_kwh_eur": 0.05869,
+      "price_per_kwh": 0.05869,
+      "currency": "EUR"
+    },
+    {
+      "start_utc": "2026-12-31T22:15:00Z",
+      "end_utc": "2026-12-31T22:30:00Z",
+      "start_local": "2027-01-01T00:15:00+02:00",
+      "end_local": "2027-01-01T00:30:00+02:00",
+      "price_per_mwh_eur": 45.27,
+      "price_per_kwh_eur": 0.045270000000000005,
+      "price_per_kwh": 0.045270000000000005,
+      "currency": "EUR"
+    },
+    {
+      "start_utc": "2026-12-31T22:30:00Z",
+      "end_utc": "2026-12-31T22:45:00Z",
+      "start_local": "2027-01-01T00:30:00+02:00",
+      "end_local": "2027-01-01T00:45:00+02:00",
+      "price_per_mwh_eur": 38.91,
+      "price_per_kwh_eur": 0.03890999999999999,
+      "price_per_kwh": 0.03890999999999999,
+      "currency": "EUR"
+    },
+    {
+      "start_utc": "2026-12-31T22:45:00Z",
+      "end_utc": "2026-12-31T23:00:00Z",
+      "start_local": "2027-01-01T00:45:00+02:00",
+      "end_local": "2027-01-01T01:00:00+02:00",
+      "price_per_mwh_eur": 32.32,
+      "price_per_kwh_eur": 0.03232,
+      "price_per_kwh": 0.03232,
+      "currency": "EUR"
     }
   ],
   "areas": [
@@ -3862,17 +3902,53 @@
           "price_per_kwh_eur": 0.05601,
           "price_per_kwh": 0.05601,
           "currency": "EUR"
+        },
+        {
+          "start_utc": "2026-12-31T22:00:00Z",
+          "end_utc": "2026-12-31T22:15:00Z",
+          "start_local": "2027-01-01T00:00:00+02:00",
+          "end_local": "2027-01-01T00:15:00+02:00",
+          "price_per_mwh_eur": 58.69,
+          "price_per_kwh_eur": 0.05869,
+          "price_per_kwh": 0.05869,
+          "currency": "EUR"
+        },
+        {
+          "start_utc": "2026-12-31T22:15:00Z",
+          "end_utc": "2026-12-31T22:30:00Z",
+          "start_local": "2027-01-01T00:15:00+02:00",
+          "end_local": "2027-01-01T00:30:00+02:00",
+          "price_per_mwh_eur": 45.27,
+          "price_per_kwh_eur": 0.045270000000000005,
+          "price_per_kwh": 0.045270000000000005,
+          "currency": "EUR"
+        },
+        {
+          "start_utc": "2026-12-31T22:30:00Z",
+          "end_utc": "2026-12-31T22:45:00Z",
+          "start_local": "2027-01-01T00:30:00+02:00",
+          "end_local": "2027-01-01T00:45:00+02:00",
+          "price_per_mwh_eur": 38.91,
+          "price_per_kwh_eur": 0.03890999999999999,
+          "price_per_kwh": 0.03890999999999999,
+          "currency": "EUR"
+        },
+        {
+          "start_utc": "2026-12-31T22:45:00Z",
+          "end_utc": "2026-12-31T23:00:00Z",
+          "start_local": "2027-01-01T00:45:00+02:00",
+          "end_local": "2027-01-01T01:00:00+02:00",
+          "price_per_mwh_eur": 32.32,
+          "price_per_kwh_eur": 0.03232,
+          "price_per_kwh": 0.03232,
+          "currency": "EUR"
         }
       ],
-      "error": "HTTP Error 599: status code 599",
-      "retained_dates": [
-        "2026-12-30",
-        "2026-12-31"
+      "incomplete_dates": [
+        "2027-01-01"
       ]
     }
   ],
-  "errors": [
-    "HTTP Error 599: status code 599"
-  ],
-  "error": "No areas fetched successfully for LV."
+  "errors": [],
+  "error": null
 }
